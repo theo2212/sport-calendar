@@ -2162,37 +2162,37 @@
  "espn-rugby-604425": {
   "event": {
    "all_day": false,
-   "description": "🏆 Top 14",
+   "description": "🏆 Top 14\nStatut : FT",
    "duration_min": 120,
    "location": "Stade Chaban-Delmas, Bordeaux",
    "sport": "rugby",
    "start": "2026-11-28T13:30:00+00:00",
-   "state": "pre",
-   "title": "🏉 Bordeaux Begles – Montpellier Herault",
+   "state": "post",
+   "title": "🏉 Bordeaux Begles 40–10 Montpellier Herault ✅",
    "uid": "espn-rugby-604425",
    "url": "https://www.espn.com/rugby/match/_/gameId/604425/league/270559"
   },
-  "hash": "c06b581f523e79d08674d93d75d55ccca3eacf85",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "0cd0667157805e90d1ec3bf4a6dba61018e477bc",
+  "modified": "2026-11-28T21:46:31.763757+00:00",
+  "seq": 1,
   "sport": "rugby"
  },
  "espn-rugby-604428": {
   "event": {
    "all_day": false,
-   "description": "🏆 Top 14",
+   "description": "🏆 Top 14\nStatut : Second Half",
    "duration_min": 120,
    "location": "Matmut Stadium de Gerland, Lyon",
    "sport": "rugby",
    "start": "2026-11-28T20:00:00+00:00",
-   "state": "pre",
-   "title": "🏉 Lyon – Stade Toulousain",
+   "state": "in",
+   "title": "🏉 🔴 Lyon 35–22 Stade Toulousain",
    "uid": "espn-rugby-604428",
    "url": "https://www.espn.com/rugby/match/_/gameId/604428/league/270559"
   },
-  "hash": "321af9562d7903fdbea28629fa4adfd71228d4f8",
-  "modified": "2026-11-22T03:08:13.177273+00:00",
-  "seq": 0,
+  "hash": "902a4806a7c867e830fbee70c05bf3dc3518b24b",
+  "modified": "2026-11-28T21:46:31.763757+00:00",
+  "seq": 1,
   "sport": "rugby"
  },
  "espn-rugby-604436": {
@@ -2990,19 +2990,19 @@
  "ibu-BT2627SWRLCP01MXRL": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)",
+   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)\n\nPodium :\n🥇 🇳🇴 NORWAY\n🥈 🇳🇴 JOHANSEN M.\n🥉 🇳🇴 KIRKEEIDE M.\n\n🇫🇷 Français :\n2e – FRANCE\n2e – SIMON J.\n2e – MICHELON O.",
    "duration_min": 60,
    "location": "Biathlon Stadium Kontiolahti",
    "sport": "biathlon",
    "start": "2026-11-28T14:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Relais mixte 4x6km – Kontiolahti",
+   "state": "post",
+   "title": "🎿 Relais mixte 4x6km – Kontiolahti · 🥇 🇳🇴 NORWAY",
    "uid": "ibu-BT2627SWRLCP01MXRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP01MXRL"
   },
-  "hash": "e5334b6f152e3272ccb9348d190945aa63bd5896",
-  "modified": "2026-11-22T04:01:26.671777+00:00",
-  "seq": 0,
+  "hash": "bebed963b796a3d343d86e271c4faa9a8615ed6e",
+  "modified": "2026-11-28T21:46:31.763757+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP01MXSR": {
