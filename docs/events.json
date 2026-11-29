@@ -3049,14 +3049,14 @@
    "location": "Biathlon Stadium Kontiolahti",
    "sport": "biathlon",
    "start": "2026-11-29T12:00:00+00:00",
-   "state": "pre",
-   "title": "🎿 Hommes 10km Sprint – Kontiolahti",
+   "state": "in",
+   "title": "🎿 🔴 Hommes 10km Sprint – Kontiolahti",
    "uid": "ibu-BT2627SWRLCP01SMSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP01SMSP"
   },
-  "hash": "573492af2b0fa5ef23dea1d81ad692b535d6a4c7",
-  "modified": "2026-11-22T04:01:26.671777+00:00",
-  "seq": 0,
+  "hash": "02496c9dc732625edfa7ac0c334ee539b6f642d3",
+  "modified": "2026-11-29T13:29:35.454753+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP01SWIN": {
@@ -4322,7 +4322,7 @@
  "tsdb-2631027": {
   "event": {
    "all_day": false,
-   "description": "🏆 Nations Championship\nJournée 7",
+   "description": "🏆 Nations Championship\nJournée 200",
    "duration_min": 120,
    "location": "Twickenham Stadium",
    "sport": "rugby",
@@ -4332,9 +4332,9 @@
    "uid": "tsdb-2631027",
    "url": ""
   },
-  "hash": "29d0bdd11fba5d688b65dccaf6a0bbc0176e56c9",
-  "modified": "2026-11-23T14:49:55.391625+00:00",
-  "seq": 0,
+  "hash": "751315ac3cdc5ac7e4264d0fcc387c33f58ec5ba",
+  "modified": "2026-11-29T13:29:35.454753+00:00",
+  "seq": 1,
   "sport": "rugby"
  }
 }
