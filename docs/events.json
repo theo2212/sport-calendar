@@ -2180,19 +2180,19 @@
  "espn-rugby-604428": {
   "event": {
    "all_day": false,
-   "description": "🏆 Top 14\nStatut : Second Half",
+   "description": "🏆 Top 14\nStatut : FT",
    "duration_min": 120,
    "location": "Matmut Stadium de Gerland, Lyon",
    "sport": "rugby",
    "start": "2026-11-28T20:00:00+00:00",
-   "state": "in",
-   "title": "🏉 🔴 Lyon 35–22 Stade Toulousain",
+   "state": "post",
+   "title": "🏉 Lyon 35–22 Stade Toulousain ❌",
    "uid": "espn-rugby-604428",
    "url": "https://www.espn.com/rugby/match/_/gameId/604428/league/270559"
   },
-  "hash": "902a4806a7c867e830fbee70c05bf3dc3518b24b",
-  "modified": "2026-11-28T21:46:31.763757+00:00",
-  "seq": 1,
+  "hash": "25bacb4cfca60ae22346822a8941f64fc95b3087",
+  "modified": "2026-11-29T03:05:39.093942+00:00",
+  "seq": 2,
   "sport": "rugby"
  },
  "espn-rugby-604436": {
