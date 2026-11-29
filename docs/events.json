@@ -334,11 +334,11 @@
    "state": "pre",
    "title": "🏀 Spurs – Celtics",
    "uid": "espn-basket-401910052",
-   "url": "https://www.espn.com/nba/game/_/gameId/401910052/celtics-spurs"
+   "url": "https://www.espn.com/nba/game?gameId=401910052"
   },
-  "hash": "23c0e8841107c256bafc7ada2cbfe11a45d97a41",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "8fc6d711f7018c46efa853ca94a2219567315155",
+  "modified": "2026-11-29T21:49:05.930787+00:00",
+  "seq": 1,
   "sport": "basket"
  },
  "espn-basket-401910066": {
@@ -1784,19 +1784,19 @@
  "espn-foot-401876393": {
   "event": {
    "all_day": false,
-   "description": "🏆 French Ligue 1",
+   "description": "🏆 French Ligue 1\nStatut : Full Time",
    "duration_min": 120,
    "location": "Stade de l'Abbé-Deschamps, Auxerre",
    "sport": "foot",
    "start": "2026-11-29T14:00:00+00:00",
-   "state": "pre",
-   "title": "⚽ Auxerre – Marseille",
+   "state": "post",
+   "title": "⚽ Auxerre 0–2 Marseille ✅",
    "uid": "espn-foot-401876393",
    "url": "https://www.espn.com/soccer/match/_/gameId/401876393/marseille-aj-auxerre"
   },
-  "hash": "0669922957db9a4c3c0a7209defdddbb9cba5724",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "80500e8e7daba3a9205f554e1cfad037e15b8d69",
+  "modified": "2026-11-29T21:49:05.930787+00:00",
+  "seq": 1,
   "sport": "foot"
  },
  "espn-foot-401876400": {
@@ -2738,19 +2738,19 @@
  "f1-2026-22": {
   "event": {
    "all_day": false,
-   "description": "🏆 Formule 1 2026 – manche 22\nLusail International Circuit",
+   "description": "🏆 Formule 1 2026 – manche 22\nLusail International Circuit\n\nPodium :\n🥇 Antonelli (Mercedes)\n🥈 Russell (Mercedes)\n🥉 Piastri (McLaren)",
    "duration_min": 120,
    "location": "Lusail, Qatar",
    "sport": "f1",
    "start": "2026-11-29T16:00:00+00:00",
-   "state": "pre",
-   "title": "🏎️ GP Qatar",
+   "state": "post",
+   "title": "🏎️ GP Qatar · 🏆 Antonelli (Mercedes)",
    "uid": "f1-2026-22",
    "url": "https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix"
   },
-  "hash": "2e959b16b8ee83c1911c11498ba0cde5d2a4504f",
-  "modified": "2026-11-22T02:47:37.266512+00:00",
-  "seq": 0,
+  "hash": "a0d4e670f24b51e76efcbe6dc9b32d23e72eaead",
+  "modified": "2026-11-29T21:49:05.930787+00:00",
+  "seq": 1,
   "sport": "f1"
  },
  "f1-2026-23": {
@@ -3044,19 +3044,19 @@
  "ibu-BT2627SWRLCP01SMSP": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)",
+   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)\n\nPodium :\n🥇 🇫🇷 PERROT E.\n🥈 🇺🇸 WRIGHT C.\n🥉 🇸🇪 SAMUELSSON S.\n\n🇫🇷 Français :\n1e – PERROT E.\n7e – PATUREL G.\n16e – LOMBARDOT O.",
    "duration_min": 60,
    "location": "Biathlon Stadium Kontiolahti",
    "sport": "biathlon",
    "start": "2026-11-29T12:00:00+00:00",
-   "state": "in",
-   "title": "🎿 🔴 Hommes 10km Sprint – Kontiolahti",
+   "state": "post",
+   "title": "🎿 Hommes 10km Sprint – Kontiolahti · 🥇 🇫🇷 PERROT E.",
    "uid": "ibu-BT2627SWRLCP01SMSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP01SMSP"
   },
-  "hash": "02496c9dc732625edfa7ac0c334ee539b6f642d3",
-  "modified": "2026-11-29T13:29:35.454753+00:00",
-  "seq": 1,
+  "hash": "c3e35a1d5414a511322d78e2ea4ed314b9016f65",
+  "modified": "2026-11-29T21:49:05.930787+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP01SWIN": {
@@ -3080,19 +3080,19 @@
  "ibu-BT2627SWRLCP01SWSP": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)",
+   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)\n\nPodium :\n🥇 🇸🇪 OEBERG E.\n🥈 🇫🇷 BRAISAZ-BOUCHET\n🥉 🇵🇱 ZUK K.\n\n🇫🇷 Français :\n2e – BRAISAZ-BOUCHET\n4e – MICHELON O.\n8e – GUIGONNAT G.",
    "duration_min": 60,
    "location": "Biathlon Stadium Kontiolahti",
    "sport": "biathlon",
    "start": "2026-11-29T15:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Femmes 7.5km Sprint – Kontiolahti",
+   "state": "post",
+   "title": "🎿 Femmes 7.5km Sprint – Kontiolahti · 🥇 🇸🇪 OEBERG E.",
    "uid": "ibu-BT2627SWRLCP01SWSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP01SWSP"
   },
-  "hash": "16eb68c806c5458aed7275a55316de6c936f23bd",
-  "modified": "2026-11-22T04:01:26.671777+00:00",
-  "seq": 0,
+  "hash": "fd9d58508dc2318ad25032928760c2c4f0e902b4",
+  "modified": "2026-11-29T21:49:05.930787+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP02SMPU": {
@@ -4327,14 +4327,14 @@
    "location": "Twickenham Stadium",
    "sport": "rugby",
    "start": "2026-11-29T16:40:00+00:00",
-   "state": "pre",
-   "title": "🏉 France Rugby – South Africa Rugby",
+   "state": "post",
+   "title": "🏉 France Rugby 40–34 South Africa Rugby ✅",
    "uid": "tsdb-2631027",
    "url": ""
   },
-  "hash": "751315ac3cdc5ac7e4264d0fcc387c33f58ec5ba",
-  "modified": "2026-11-29T13:29:35.454753+00:00",
-  "seq": 1,
+  "hash": "548bb8ab7f2fb45991b2803bfee08bb68cfe1ac2",
+  "modified": "2026-11-29T21:49:05.930787+00:00",
+  "seq": 2,
   "sport": "rugby"
  }
 }
