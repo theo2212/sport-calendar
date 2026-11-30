@@ -61,7 +61,7 @@
     "matchs": 21
    },
    "Bordeaux": {
-    "matchs": 20
+    "matchs": 19
    },
    "France": {
     "matchs": 0
@@ -76,7 +76,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 43
+  "nb_evenements": 42
  },
  "hand": {
   "equipes": {
@@ -145,12 +145,12 @@
   "nb_evenements": 5
  },
  "_resume": {
-  "genere_le": "2026-11-30T03:30:01.055896+00:00",
-  "total": 243,
+  "genere_le": "2026-11-30T15:39:15.750532+00:00",
+  "total": 242,
   "par_sport": {
    "foot": 34,
    "basket": 76,
-   "rugby": 43,
+   "rugby": 42,
    "hand": 4,
    "flechettes": 3,
    "esport": 8,

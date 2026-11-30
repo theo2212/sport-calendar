@@ -2087,24 +2087,6 @@
   "seq": 0,
   "sport": "rugby"
  },
- "espn-rugby-604411": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Top 14\nStatut : FT",
-   "duration_min": 120,
-   "location": "Stade Chaban-Delmas, Bordeaux",
-   "sport": "rugby",
-   "start": "2026-10-31T15:35:00+00:00",
-   "state": "post",
-   "title": "🏉 Bordeaux Begles 19–14 Bayonne ✅",
-   "uid": "espn-rugby-604411",
-   "url": "https://www.espn.com/rugby/match/_/gameId/604411/league/270559"
-  },
-  "hash": "05aa81f57c447c9a5e47b9be10882c767e3df064",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
-  "sport": "rugby"
- },
  "espn-rugby-604416": {
   "event": {
    "all_day": false,
