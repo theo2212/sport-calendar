@@ -326,19 +326,19 @@
  "espn-basket-401910052": {
   "event": {
    "all_day": false,
-   "description": "🏆 Regular Season",
+   "description": "🏆 Regular Season\nStatut : Final",
    "duration_min": 150,
    "location": "Frost Bank Center, San Antonio",
    "sport": "basket",
    "start": "2026-11-29T21:00:00+00:00",
-   "state": "pre",
-   "title": "🏀 Spurs – Celtics",
+   "state": "post",
+   "title": "🏀 Spurs 126–105 Celtics ✅",
    "uid": "espn-basket-401910052",
-   "url": "https://www.espn.com/nba/game?gameId=401910052"
+   "url": "https://www.espn.com/nba/game/_/gameId/401910052/celtics-spurs"
   },
-  "hash": "8fc6d711f7018c46efa853ca94a2219567315155",
-  "modified": "2026-11-29T21:49:05.930787+00:00",
-  "seq": 1,
+  "hash": "39940b35621527a9b3798ea7ddeb54c0c0ced355",
+  "modified": "2026-11-30T03:30:01.055896+00:00",
+  "seq": 2,
   "sport": "basket"
  },
  "espn-basket-401910066": {
@@ -2681,6 +2681,42 @@
   "seq": 0,
   "sport": "rugby"
  },
+ "espn-rugby-604532": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Top 14\n⏰ Horaire à confirmer",
+   "duration_min": 120,
+   "location": "Matmut Stadium de Gerland, Lyon",
+   "sport": "rugby",
+   "start": "2027-05-29T00:00:00+00:00",
+   "state": "pre",
+   "title": "🏉 Lyon – Bordeaux Begles",
+   "uid": "espn-rugby-604532",
+   "url": "https://www.espn.com/rugby/match/_/gameId/604532/league/270559"
+  },
+  "hash": "4273669227f52e15b9986fa8998102eb958a8426",
+  "modified": "2026-11-30T03:30:01.055896+00:00",
+  "seq": 0,
+  "sport": "rugby"
+ },
+ "espn-rugby-604535": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Top 14\n⏰ Horaire à confirmer",
+   "duration_min": 120,
+   "location": "Stade Ernest-Wallon, Toulouse",
+   "sport": "rugby",
+   "start": "2027-05-29T00:00:00+00:00",
+   "state": "pre",
+   "title": "🏉 Stade Toulousain – Stade Francais Paris",
+   "uid": "espn-rugby-604535",
+   "url": "https://www.espn.com/rugby/match/_/gameId/604535/league/270559"
+  },
+  "hash": "893c8592b7054c0de82e86f53e2be875a1a1e7c8",
+  "modified": "2026-11-30T03:30:01.055896+00:00",
+  "seq": 0,
+  "sport": "rugby"
+ },
  "f1-2026-19": {
   "event": {
    "all_day": false,
@@ -4229,24 +4265,6 @@
   "seq": 0,
   "sport": "flechettes"
  },
- "tsdb-2449615": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Nations Championship\nJournée 6",
-   "duration_min": 120,
-   "location": "Stade de France",
-   "sport": "rugby",
-   "start": "2026-11-21T20:10:00+00:00",
-   "state": "post",
-   "title": "🏉 France Rugby 45–17 Argentina Rugby ✅",
-   "uid": "tsdb-2449615",
-   "url": ""
-  },
-  "hash": "009e54ad5404817861a516dca68810b6378e0d94",
-  "modified": "2026-11-22T12:40:09.738222+00:00",
-  "seq": 1,
-  "sport": "rugby"
- },
  "tsdb-2457890": {
   "event": {
    "all_day": false,
@@ -4264,6 +4282,24 @@
   "modified": "2026-11-22T03:08:13.177273+00:00",
   "seq": 0,
   "sport": "hand"
+ },
+ "tsdb-2465532": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Six Nations Championship\nJournée 1",
+   "duration_min": 120,
+   "location": "Stade de France",
+   "sport": "rugby",
+   "start": "2027-02-06T16:40:00+00:00",
+   "state": "pre",
+   "title": "🏉 France Rugby – Wales Rugby",
+   "uid": "tsdb-2465532",
+   "url": ""
+  },
+  "hash": "7403e93788e02157490b8839f59a0aed9f37371a",
+  "modified": "2026-11-30T03:30:01.055896+00:00",
+  "seq": 0,
+  "sport": "rugby"
  },
  "tsdb-2489018": {
   "event": {
@@ -4283,24 +4319,6 @@
   "seq": 0,
   "sport": "hand"
  },
- "tsdb-2602928": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 French LNH Division 1\nJournée 12",
-   "duration_min": 90,
-   "location": "Stades de Flandres",
-   "sport": "hand",
-   "start": "2026-11-29T16:00:00+00:00",
-   "state": "pre",
-   "title": "🤾 Dunkerque Handball Grand Littoral – Paris Saint-Germain Handball",
-   "uid": "tsdb-2602928",
-   "url": ""
-  },
-  "hash": "e813dfb5ac7a3f786cf32649b7fa42f1dbf88e83",
-  "modified": "2026-11-27T08:44:40.773635+00:00",
-  "seq": 0,
-  "sport": "hand"
- },
  "tsdb-2626010": {
   "event": {
    "all_day": false,
@@ -4316,6 +4334,24 @@
   },
   "hash": "39ecb7918ac29ecba953347f711b55f3637bd4d3",
   "modified": "2026-11-23T02:53:19.283864+00:00",
+  "seq": 0,
+  "sport": "hand"
+ },
+ "tsdb-2626017": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 EHF Champions League\nJournée 0",
+   "duration_min": 90,
+   "location": "Max-Schmeling-Halle",
+   "sport": "hand",
+   "start": "2026-12-03T17:45:00+00:00",
+   "state": "pre",
+   "title": "🤾 Füchse Berlin – Paris Saint-Germain Handball",
+   "uid": "tsdb-2626017",
+   "url": ""
+  },
+  "hash": "66fec6cfa3bbb8ae148dfdfaaaf077e95890117e",
+  "modified": "2026-11-30T03:30:01.055896+00:00",
   "seq": 0,
   "sport": "hand"
  },
