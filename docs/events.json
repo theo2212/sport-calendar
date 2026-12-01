@@ -125,24 +125,6 @@
   "seq": 0,
   "sport": "basket"
  },
- "espn-basket-401909901": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Regular Season\nStatut : Final",
-   "duration_min": 150,
-   "location": "Frost Bank Center, San Antonio",
-   "sport": "basket",
-   "start": "2026-11-01T00:00:00+00:00",
-   "state": "post",
-   "title": "🏀 Spurs 121–111 Timberwolves ✅",
-   "uid": "espn-basket-401909901",
-   "url": "https://www.espn.com/nba/game/_/gameId/401909901/timberwolves-spurs"
-  },
-  "hash": "80f6754666badc76c649f516959007aa87727551",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
-  "sport": "basket"
- },
  "espn-basket-401909917": {
   "event": {
    "all_day": false,
@@ -344,19 +326,19 @@
  "espn-basket-401910066": {
   "event": {
    "all_day": false,
-   "description": "🏆 Regular Season",
+   "description": "🏆 Regular Season\nStatut : Final",
    "duration_min": 150,
    "location": "Fiserv Forum, Milwaukee",
    "sport": "basket",
    "start": "2026-12-01T01:00:00+00:00",
-   "state": "pre",
-   "title": "🏀 Bucks – Spurs",
+   "state": "post",
+   "title": "🏀 Bucks 132–125 Spurs ❌",
    "uid": "espn-basket-401910066",
    "url": "https://www.espn.com/nba/game/_/gameId/401910066/spurs-bucks"
   },
-  "hash": "fd1a9841960efecb67b20e4d6ca77c9848ee1bab",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "ea8a1ab49db4f30b8fb4d4f862fae841ca531255",
+  "modified": "2026-12-01T06:59:11.317243+00:00",
+  "seq": 1,
   "sport": "basket"
  },
  "espn-basket-401910088": {
@@ -1403,6 +1385,24 @@
   "seq": 0,
   "sport": "foot"
  },
+ "espn-foot-401876192": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 French Ligue 1\n⏰ Horaire à confirmer",
+   "duration_min": 120,
+   "location": "Stade Vélodrome, Marseille",
+   "sport": "foot",
+   "start": "2027-05-29T18:00:00+00:00",
+   "state": "pre",
+   "title": "⚽ Marseille – Lorient",
+   "uid": "espn-foot-401876192",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401876192/lorient-marseille"
+  },
+  "hash": "8d40a8e38239d4a646a3f1549a73973949983f54",
+  "modified": "2026-12-01T06:59:11.317243+00:00",
+  "seq": 0,
+  "sport": "foot"
+ },
  "espn-foot-401876199": {
   "event": {
    "all_day": false,
@@ -1979,6 +1979,24 @@
   "seq": 0,
   "sport": "foot"
  },
+ "espn-foot-401937566": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Coupe de France\n⏰ Horaire à confirmer",
+   "duration_min": 120,
+   "location": "",
+   "sport": "foot",
+   "start": "2026-12-19T20:00:00+00:00",
+   "state": "pre",
+   "title": "⚽ Castanet – Marseille",
+   "uid": "espn-foot-401937566",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401937566/marseille-castanet"
+  },
+  "hash": "791e395b836951bec71c428620de28a04713e193",
+  "modified": "2026-12-01T06:59:11.317243+00:00",
+  "seq": 0,
+  "sport": "foot"
+ },
  "espn-rugby-604260": {
   "event": {
    "all_day": false,
@@ -2252,37 +2270,37 @@
  "espn-rugby-604447": {
   "event": {
    "all_day": false,
-   "description": "🏆 Top 14\n⏰ Horaire à confirmer",
+   "description": "🏆 Top 14",
    "duration_min": 120,
    "location": "Stade Pierre Fabre, Castres",
    "sport": "rugby",
-   "start": "2026-12-26T00:00:00+00:00",
+   "start": "2026-12-27T15:00:00+00:00",
    "state": "pre",
    "title": "🏉 Castres Olympique – Bordeaux Begles",
    "uid": "espn-rugby-604447",
    "url": "https://www.espn.com/rugby/match/_/gameId/604447/league/270559"
   },
-  "hash": "6352dfc0d3c6b80157a8fde56efe9d11195992a8",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "ba530422ccc828b283adf9acfb15bdf2c584c661",
+  "modified": "2026-12-01T06:59:11.317243+00:00",
+  "seq": 1,
   "sport": "rugby"
  },
  "espn-rugby-604451": {
   "event": {
    "all_day": false,
-   "description": "🏆 Top 14\n⏰ Horaire à confirmer",
+   "description": "🏆 Top 14",
    "duration_min": 120,
-   "location": "Stade Ernest-Wallon, Toulouse",
+   "location": "Stadium de Toulouse, Toulouse",
    "sport": "rugby",
-   "start": "2026-12-26T00:00:00+00:00",
+   "start": "2026-12-27T20:05:00+00:00",
    "state": "pre",
    "title": "🏉 Stade Toulousain – Toulon",
    "uid": "espn-rugby-604451",
    "url": "https://www.espn.com/rugby/match/_/gameId/604451/league/270559"
   },
-  "hash": "a57dcd380870545ec4e4e0be7a9ac9bf960adc38",
-  "modified": "2026-11-22T03:08:13.177273+00:00",
-  "seq": 0,
+  "hash": "407903c186bd144c9ffee348cc15f2a976787f5a",
+  "modified": "2026-12-01T06:59:11.317243+00:00",
+  "seq": 1,
   "sport": "rugby"
  },
  "espn-rugby-604452": {
@@ -4244,6 +4262,24 @@
   },
   "hash": "165888c3568f6163f6b03cf86525f4deba3f8d17",
   "modified": "2026-11-22T04:17:44.898899+00:00",
+  "seq": 0,
+  "sport": "flechettes"
+ },
+ "pdc-518512": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 2026/27 World Championship",
+   "duration_min": 150,
+   "location": "Alexandra Palace, London",
+   "sport": "flechettes",
+   "start": "2026-12-11T19:00:00+00:00",
+   "state": "pre",
+   "title": "🎯 L. Littler – C. Kist",
+   "uid": "pdc-518512",
+   "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship"
+  },
+  "hash": "c62f61818bfc47dda6b01168b6e791cba7e340c7",
+  "modified": "2026-12-01T06:59:11.317243+00:00",
   "seq": 0,
   "sport": "flechettes"
  },

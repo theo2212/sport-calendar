@@ -3,7 +3,7 @@
   "par_equipe": {
    "Marseille": {
     "trouve": "Marseille (id 176, fra.1)",
-    "matchs": 30
+    "matchs": 32
    },
    "France": {
     "trouve": "France (id 478, uefa.nations)",
@@ -11,24 +11,24 @@
    }
   },
   "ok": true,
-  "nb_evenements": 34
+  "nb_evenements": 36
  },
  "basket": {
   "par_equipe": {
    "Spurs": {
     "trouve": "San Antonio Spurs (id 24, nba)",
-    "matchs": 76
+    "matchs": 75
    }
   },
   "ok": true,
-  "nb_evenements": 76
+  "nb_evenements": 75
  },
  "rugby": {
   "ligues": {
    "270559": {
     "requetes": 91,
     "erreurs": 0,
-    "matchs_vus": 127
+    "matchs_vus": 122
    },
    "271937": {
     "requetes": 94,
@@ -48,7 +48,7 @@
    "289234": {
     "requetes": 93,
     "erreurs": 0,
-    "matchs_vus": 3
+    "matchs_vus": 2
    },
    "164205": {
     "requetes": 91,
@@ -96,11 +96,11 @@
   "joueurs": {
    "Luke Littler": {
     "trouve": "Luke Littler (id 40676)",
-    "matchs": 3
+    "matchs": 4
    }
   },
   "ok": true,
-  "nb_evenements": 3
+  "nb_evenements": 4
  },
  "esport": {
   "jeux": {
@@ -145,14 +145,14 @@
   "nb_evenements": 5
  },
  "_resume": {
-  "genere_le": "2026-11-30T15:39:15.750532+00:00",
-  "total": 242,
+  "genere_le": "2026-12-01T06:59:11.317243+00:00",
+  "total": 244,
   "par_sport": {
-   "foot": 34,
-   "basket": 76,
+   "foot": 36,
+   "basket": 75,
    "rugby": 42,
    "hand": 4,
-   "flechettes": 3,
+   "flechettes": 4,
    "esport": 8,
    "biathlon": 70,
    "f1": 5
