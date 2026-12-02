@@ -26,12 +26,12 @@ WIKIS = {
 _last_call = [0.0]
 
 
-def _parse_page(wiki: str) -> str:
+def _parse_page(wiki: str, page: str = "Liquipedia:Matches") -> str:
     wait = 31 - (time.time() - _last_call[0])
     if wait > 0:
         time.sleep(wait)
     data = get_json(f"https://liquipedia.net/{wiki}/api.php",
-                    {"action": "parse", "page": "Liquipedia:Matches", "format": "json", "prop": "text"},
+                    {"action": "parse", "page": page, "format": "json", "prop": "text", "redirects": "true"},
                     headers={"User-Agent": UA, "Accept-Encoding": "gzip"}, retries=1)
     _last_call[0] = time.time()
     return data["parse"]["text"]["*"]
@@ -55,14 +55,17 @@ def fetch(teams: list[dict], start: datetime, end: datetime, log: dict) -> list[
     now = datetime.now(timezone.utc)
     for wiki, (tag, specs) in wanted.items():
         info = log["jeux"].setdefault(wiki, {})
-        try:
-            html = _parse_page(wiki)
-        except Exception as exc:
-            info["erreur"] = str(exc)
-            continue
-        soup = BeautifulSoup(html, "html.parser")
-        cards = soup.find_all("div", class_=_cls("match-ticker-card"))
-        info["matchs_sur_la_page"] = len(cards)
+        cards = []
+        pages = ["Liquipedia:Matches"] + [s.get("page") or s["nom"].replace(" ", "_") for s in specs]
+        for page in pages:
+            try:
+                soup = BeautifulSoup(_parse_page(wiki, page), "html.parser")
+            except Exception as exc:
+                info.setdefault("erreurs", []).append(f"{page}: {exc}"[:200])
+                continue
+            found_cards = soup.find_all("div", class_=_cls("match-ticker-card"))
+            info[f"cartes_{page}"] = len(found_cards)
+            cards += found_cards
         n = 0
         for card in cards:
             tobj = card.find(attrs={"data-timestamp": True})
@@ -75,7 +78,7 @@ def fetch(teams: list[dict], start: datetime, end: datetime, log: dict) -> list[
             if not (start <= st <= end):
                 continue
             opps = card.find_all("div", class_=_cls("match-ticker-card__opponent"))
-            if len(opps) < 2:
+            if not opps:
                 continue
             names, scores = [], []
             for o in opps[:2]:
@@ -84,6 +87,9 @@ def fetch(teams: list[dict], start: datetime, end: datetime, log: dict) -> list[
                 kids = [d for d in o.find_all("div", recursive=False)]
                 sc = kids[-1].get_text(strip=True) if len(kids) > 1 else ""
                 scores.append(sc)
+            while len(names) < 2:
+                names.append("À déterminer"); scores.append("")
+            names = [("À déterminer" if norm(x) in ("tbd", "") else x) for x in names]
             spec = next((s for s in specs if matches(s["match"], *names)), None)
             if not spec:
                 continue
