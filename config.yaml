@@ -38,6 +38,8 @@ flechettes:
 esport:
   - nom: Gentle Mates
     jeux: [Call of Duty, Rocket League, Valorant]
+  - nom: Vitality
+    jeux: [Counter Strike]
 
 biathlon: tout   # toutes les courses de Coupe du monde ("non" pour désactiver)
 f1: gp           # uniquement les Grands Prix ("non" pour désactiver)
