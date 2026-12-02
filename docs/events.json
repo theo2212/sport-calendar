@@ -4175,6 +4175,24 @@
   "seq": 0,
   "sport": "esport"
  },
+ "lq-counterstrike-1796288400-team_vitalit-astralis": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nRound 2 - Bo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-03T09:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CS2] Team Vitality – Astralis",
+   "uid": "lq-counterstrike-1796288400-team_vitalit-astralis",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "373cf42620526d6e432d082e3e5c62fcd81c2099",
+  "modified": "2026-12-02T15:49:05.871734+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
  "pdc-516967": {
   "event": {
    "all_day": false,
