@@ -3,7 +3,7 @@
   "par_equipe": {
    "Marseille": {
     "trouve": "Marseille (id 176, fra.1)",
-    "matchs": 32
+    "matchs": 31
    },
    "France": {
     "trouve": "France (id 478, uefa.nations)",
@@ -11,7 +11,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 36
+  "nb_evenements": 35
  },
  "basket": {
   "par_equipe": {
@@ -26,39 +26,39 @@
  "rugby": {
   "ligues": {
    "270559": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
-    "matchs_vus": 122
+    "matchs_vus": 120
    },
    "271937": {
-    "requetes": 94,
+    "requetes": 93,
     "erreurs": 0,
     "matchs_vus": 36
    },
    "272073": {
-    "requetes": 94,
+    "requetes": 93,
     "erreurs": 0,
     "matchs_vus": 27
    },
    "180659": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
     "matchs_vus": 0
    },
    "289234": {
-    "requetes": 93,
+    "requetes": 92,
     "erreurs": 0,
     "matchs_vus": 2
    },
    "164205": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
     "matchs_vus": 0
    }
   },
   "par_equipe": {
    "Toulouse": {
-    "matchs": 21
+    "matchs": 20
    },
    "Bordeaux": {
     "matchs": 19
@@ -76,7 +76,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 42
+  "nb_evenements": 41
  },
  "hand": {
   "equipes": {
@@ -105,7 +105,7 @@
  "esport": {
   "jeux": {
    "callofduty": {
-    "matchs_sur_la_page": 70,
+    "matchs_sur_la_page": 100,
     "matchs_suivis": 8
    },
    "rocketleague": {
@@ -142,20 +142,20 @@
   "2026": 23,
   "2027": 0,
   "ok": true,
-  "nb_evenements": 5
+  "nb_evenements": 4
  },
  "_resume": {
-  "genere_le": "2026-12-01T06:59:11.317243+00:00",
-  "total": 244,
+  "genere_le": "2026-12-02T05:53:33.446435+00:00",
+  "total": 241,
   "par_sport": {
-   "foot": 36,
+   "foot": 35,
    "basket": 75,
-   "rugby": 42,
+   "rugby": 41,
    "hand": 4,
    "flechettes": 4,
    "esport": 8,
    "biathlon": 70,
-   "f1": 5
+   "f1": 4
   },
   "sources_en_panne": []
  }

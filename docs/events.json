@@ -1835,24 +1835,6 @@
   "seq": 0,
   "sport": "foot"
  },
- "espn-foot-401876417": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 French Ligue 1\nStatut : Full Time",
-   "duration_min": 120,
-   "location": "Stade Vélodrome, Marseille",
-   "sport": "foot",
-   "start": "2026-11-01T19:45:00+00:00",
-   "state": "post",
-   "title": "⚽ Marseille 2–0 Toulouse ✅",
-   "uid": "espn-foot-401876417",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401876417/toulouse-marseille"
-  },
-  "hash": "2261bc5a1016e882d9489be74362c2bb7f658815",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
-  "sport": "foot"
- },
  "espn-foot-401915429": {
   "event": {
    "all_day": false,
@@ -2101,24 +2083,6 @@
    "url": "https://www.espn.com/rugby/match/_/gameId/604292/league/271937"
   },
   "hash": "4f955edf587fb3587a8ba9c26e8fa3b621036da7",
-  "modified": "2026-11-22T03:08:13.177273+00:00",
-  "seq": 0,
-  "sport": "rugby"
- },
- "espn-rugby-604416": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Top 14\nStatut : FT",
-   "duration_min": 120,
-   "location": "Stade du Hameau, Pau",
-   "sport": "rugby",
-   "start": "2026-11-01T20:05:00+00:00",
-   "state": "post",
-   "title": "🏉 Pau 34–14 Stade Toulousain ❌",
-   "uid": "espn-rugby-604416",
-   "url": "https://www.espn.com/rugby/match/_/gameId/604416/league/270559"
-  },
-  "hash": "39895e033b88296cd2e1f7b8ef312eb3bc2d55a6",
   "modified": "2026-11-22T03:08:13.177273+00:00",
   "seq": 0,
   "sport": "rugby"
@@ -2716,24 +2680,6 @@
   "modified": "2026-11-30T03:30:01.055896+00:00",
   "seq": 0,
   "sport": "rugby"
- },
- "f1-2026-19": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Formule 1 2026 – manche 19\nAutódromo Hermanos Rodríguez\n\nPodium :\n🥇 Verstappen (Red Bull)\n🥈 Hamilton (Ferrari)\n🥉 Antonelli (Mercedes)",
-   "duration_min": 120,
-   "location": "Mexico City, Mexico",
-   "sport": "f1",
-   "start": "2026-11-01T20:00:00+00:00",
-   "state": "post",
-   "title": "🏎️ GP Mexico · 🏆 Verstappen (Red Bull)",
-   "uid": "f1-2026-19",
-   "url": "https://en.wikipedia.org/wiki/2026_Mexico_City_Grand_Prix"
-  },
-  "hash": "e032399496ebcc8db0af2de9f8f75b8f236a58c8",
-  "modified": "2026-11-22T03:08:13.177273+00:00",
-  "seq": 1,
-  "sport": "f1"
  },
  "f1-2026-20": {
   "event": {
@@ -4272,15 +4218,15 @@
    "duration_min": 150,
    "location": "Alexandra Palace, London",
    "sport": "flechettes",
-   "start": "2026-12-11T19:00:00+00:00",
+   "start": "2026-12-11T21:15:00+00:00",
    "state": "pre",
    "title": "🎯 L. Littler – C. Kist",
    "uid": "pdc-518512",
    "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship"
   },
-  "hash": "c62f61818bfc47dda6b01168b6e791cba7e340c7",
-  "modified": "2026-12-01T06:59:11.317243+00:00",
-  "seq": 0,
+  "hash": "2b69fa2620bb1cc87324520d776ca4e88d38d573",
+  "modified": "2026-12-02T05:53:33.446435+00:00",
+  "seq": 1,
   "sport": "flechettes"
  },
  "tsdb-2457890": {
