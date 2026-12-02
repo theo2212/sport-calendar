@@ -4157,6 +4157,24 @@
   "seq": 0,
   "sport": "esport"
  },
+ "lq-counterstrike-1796203800-team_vitalit-g2_esports": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nRound 1 - Bo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-02T09:30:00+00:00",
+   "state": "post",
+   "title": "🎮 [CS2] Team Vitality 1–2 G2 Esports ❌",
+   "uid": "lq-counterstrike-1796203800-team_vitalit-g2_esports",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "f5f9ed71edb632fa1cebe9dc05304b0d470a2902",
+  "modified": "2026-12-02T13:55:28.116447+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
  "pdc-516967": {
   "event": {
    "all_day": false,

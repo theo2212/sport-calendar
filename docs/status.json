@@ -109,16 +109,20 @@
     "matchs_suivis": 8
    },
    "rocketleague": {
-    "matchs_sur_la_page": 67,
+    "matchs_sur_la_page": 62,
     "matchs_suivis": 0
    },
    "valorant": {
     "matchs_sur_la_page": 100,
     "matchs_suivis": 0
+   },
+   "counterstrike": {
+    "matchs_sur_la_page": 64,
+    "matchs_suivis": 1
    }
   },
   "ok": true,
-  "nb_evenements": 8
+  "nb_evenements": 9
  },
  "biathlon": {
   "saison": "2627",
@@ -145,15 +149,15 @@
   "nb_evenements": 4
  },
  "_resume": {
-  "genere_le": "2026-12-02T05:53:33.446435+00:00",
-  "total": 241,
+  "genere_le": "2026-12-02T13:55:28.116447+00:00",
+  "total": 242,
   "par_sport": {
    "foot": 35,
    "basket": 75,
    "rugby": 41,
    "hand": 4,
    "flechettes": 4,
-   "esport": 8,
+   "esport": 9,
    "biathlon": 70,
    "f1": 4
   },
