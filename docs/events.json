@@ -125,24 +125,6 @@
   "seq": 0,
   "sport": "basket"
  },
- "espn-basket-401909917": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Regular Season\nStatut : Final",
-   "duration_min": 150,
-   "location": "Frost Bank Center, San Antonio",
-   "sport": "basket",
-   "start": "2026-11-03T01:30:00+00:00",
-   "state": "post",
-   "title": "🏀 Spurs 119–97 Jazz ✅",
-   "uid": "espn-basket-401909917",
-   "url": "https://www.espn.com/nba/game/_/gameId/401909917/jazz-spurs"
-  },
-  "hash": "ebe79b13a43665d0d66d5f9dd9b99321e3e5e9e0",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
-  "sport": "basket"
- },
  "espn-basket-401909933": {
   "event": {
    "all_day": false,
@@ -344,19 +326,19 @@
  "espn-basket-401910088": {
   "event": {
    "all_day": false,
-   "description": "🏆 Regular Season",
+   "description": "🏆 Regular Season\nStatut : Final",
    "duration_min": 150,
    "location": "Frost Bank Center, San Antonio",
    "sport": "basket",
    "start": "2026-12-03T01:00:00+00:00",
-   "state": "pre",
-   "title": "🏀 Spurs – Raptors",
+   "state": "post",
+   "title": "🏀 Spurs 120–109 Raptors ✅",
    "uid": "espn-basket-401910088",
    "url": "https://www.espn.com/nba/game/_/gameId/401910088/raptors-spurs"
   },
-  "hash": "0fb453c05f4eaf508ff565c60747aec5313119c4",
-  "modified": "2026-11-28T13:11:31.907014+00:00",
-  "seq": 1,
+  "hash": "6a84afa8bddc55ae9ab99484891e3d0433e85ffe",
+  "modified": "2026-12-03T07:43:02.522105+00:00",
+  "seq": 2,
   "sport": "basket"
  },
  "espn-basket-401910102": {
@@ -1964,19 +1946,19 @@
  "espn-foot-401937566": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe de France\n⏰ Horaire à confirmer",
+   "description": "🏆 Coupe de France",
    "duration_min": 120,
    "location": "",
    "sport": "foot",
-   "start": "2026-12-19T20:00:00+00:00",
+   "start": "2026-12-20T13:45:00+00:00",
    "state": "pre",
    "title": "⚽ Castanet – Marseille",
    "uid": "espn-foot-401937566",
    "url": "https://www.espn.com/soccer/match/_/gameId/401937566/marseille-castanet"
   },
-  "hash": "791e395b836951bec71c428620de28a04713e193",
-  "modified": "2026-12-01T06:59:11.317243+00:00",
-  "seq": 0,
+  "hash": "6a33a0df99f31c0d09674a4ad85d470a2072c5ef",
+  "modified": "2026-12-03T07:43:02.522105+00:00",
+  "seq": 1,
   "sport": "foot"
  },
  "espn-rugby-604260": {
@@ -4327,14 +4309,14 @@
    "location": "Stade Pierre-de-Coubertin Paris",
    "sport": "hand",
    "start": "2026-11-26T19:45:00+00:00",
-   "state": "pre",
-   "title": "🤾 Paris Saint-Germain Handball – Wisła Płock",
+   "state": "post",
+   "title": "🤾 Paris Saint-Germain Handball 29–29 Wisła Płock 🤝",
    "uid": "tsdb-2626010",
    "url": ""
   },
-  "hash": "39ecb7918ac29ecba953347f711b55f3637bd4d3",
-  "modified": "2026-11-23T02:53:19.283864+00:00",
-  "seq": 0,
+  "hash": "9da2805a64a99defe0c4a2a27322f51cd71cc10e",
+  "modified": "2026-12-03T07:43:02.522105+00:00",
+  "seq": 1,
   "sport": "hand"
  },
  "tsdb-2626017": {
