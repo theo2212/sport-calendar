@@ -1948,7 +1948,7 @@
    "all_day": false,
    "description": "🏆 Coupe de France",
    "duration_min": 120,
-   "location": "",
+   "location": "Stadium Municipal de Toulouse, Toulouse",
    "sport": "foot",
    "start": "2026-12-20T13:45:00+00:00",
    "state": "pre",
@@ -1956,9 +1956,9 @@
    "uid": "espn-foot-401937566",
    "url": "https://www.espn.com/soccer/match/_/gameId/401937566/marseille-castanet"
   },
-  "hash": "6a33a0df99f31c0d09674a4ad85d470a2072c5ef",
-  "modified": "2026-12-03T07:43:02.522105+00:00",
-  "seq": 1,
+  "hash": "929e226f014c75d27bc9906017cc8f7bddeef96b",
+  "modified": "2026-12-04T06:51:55.327067+00:00",
+  "seq": 2,
   "sport": "foot"
  },
  "espn-rugby-604260": {
@@ -3995,186 +3995,6 @@
   "seq": 0,
   "sport": "biathlon"
  },
- "lq-callofduty-1793995200-paris_gentle-cloud9_new_y": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Monster Launch Inv '27\nGroup D - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-11-06T20:00:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Paris Gentle Mates 3–0 Cloud9 New York ✅",
-   "uid": "lq-callofduty-1793995200-paris_gentle-cloud9_new_y",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "48f4163481802c7f1a22bcf648d2aeadcc132f7f",
-  "modified": "2026-11-23T02:53:19.283864+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-callofduty-1794009600-los_angeles_-paris_gentle": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Monster Launch Inv '27\nGroup D - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-11-07T00:00:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Los Angeles Thieves 2–3 Paris Gentle Mates ✅",
-   "uid": "lq-callofduty-1794009600-los_angeles_-paris_gentle",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "2c516a8cd22ce1b2586e68046bf59df70f5fa6d2",
-  "modified": "2026-11-23T02:53:19.283864+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-callofduty-1794074400-paris_gentle-g2_minnesota": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-11-07T18:00:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Paris Gentle Mates 3–0 G2 Minnesota ✅",
-   "uid": "lq-callofduty-1794074400-paris_gentle-g2_minnesota",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "2a47ffbe83722ee8a5a39f815d0b802e66e56eeb",
-  "modified": "2026-11-23T02:53:19.283864+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-callofduty-1794082800-faze_vegas-paris_gentle": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-11-07T20:20:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] FaZe Vegas 1–3 Paris Gentle Mates ✅",
-   "uid": "lq-callofduty-1794082800-faze_vegas-paris_gentle",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "6595519e5236fac156a751389d8557e98503702a",
-  "modified": "2026-11-23T02:53:19.283864+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-callofduty-1794168600-toronto_koi-paris_gentle": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-11-08T20:10:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Toronto KOI 3–1 Paris Gentle Mates ❌",
-   "uid": "lq-callofduty-1794168600-toronto_koi-paris_gentle",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "d271067ab39b8830521460d30f1eb939c6a8c2a6",
-  "modified": "2026-11-23T02:53:19.283864+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-callofduty-1794174600-paris_gentle-cloud9_new_y": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-11-08T21:50:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Paris Gentle Mates 3–1 Cloud9 New York ✅",
-   "uid": "lq-callofduty-1794174600-paris_gentle-cloud9_new_y",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "9f258bf146c81a00382d5a4117900038b5a62a7c",
-  "modified": "2026-11-23T02:53:19.283864+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-callofduty-1794182400-toronto_koi-paris_gentle": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo7",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-11-09T00:00:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Toronto KOI 4–1 Paris Gentle Mates ❌",
-   "uid": "lq-callofduty-1794182400-toronto_koi-paris_gentle",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "575fc557837ccc7d403ec6e2a2e5e4cd9e326d7f",
-  "modified": "2026-11-23T02:53:19.283864+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-callofduty-1796407200-paris_gentle-huntsmen": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-04T18:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [CoD] Paris Gentle Mates – Huntsmen",
-   "uid": "lq-callofduty-1796407200-paris_gentle-huntsmen",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "78f8fbcf6b329940c7befc40c97701d87cf2d201",
-  "modified": "2026-11-25T21:47:28.392426+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-counterstrike-1796203800-team_vitalit-g2_esports": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 PGL Major Singapore 2026\nRound 1 - Bo3",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-02T09:30:00+00:00",
-   "state": "post",
-   "title": "🎮 [CS2] Team Vitality 1–2 G2 Esports ❌",
-   "uid": "lq-counterstrike-1796203800-team_vitalit-g2_esports",
-   "url": "https://liquipedia.net/counterstrike/"
-  },
-  "hash": "f5f9ed71edb632fa1cebe9dc05304b0d470a2902",
-  "modified": "2026-12-02T13:55:28.116447+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-counterstrike-1796288400-team_vitalit-astralis": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 PGL Major Singapore 2026\nRound 2 - Bo3",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-03T09:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [CS2] Team Vitality – Astralis",
-   "uid": "lq-counterstrike-1796288400-team_vitalit-astralis",
-   "url": "https://liquipedia.net/counterstrike/"
-  },
-  "hash": "373cf42620526d6e432d082e3e5c62fcd81c2099",
-  "modified": "2026-12-02T15:49:05.871734+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
  "pdc-516967": {
   "event": {
    "all_day": false,
@@ -4301,6 +4121,24 @@
   "seq": 0,
   "sport": "hand"
  },
+ "tsdb-2602935": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 French LNH Division 1\nJournée 13",
+   "duration_min": 90,
+   "location": "Stade Pierre-de-Coubertin Paris",
+   "sport": "hand",
+   "start": "2026-12-06T16:00:00+00:00",
+   "state": "pre",
+   "title": "🤾 Paris Saint-Germain Handball – Sélestat Alsace Handball",
+   "uid": "tsdb-2602935",
+   "url": ""
+  },
+  "hash": "f2ff18a25c7c1c6b9d7ea13838960db900c45f58",
+  "modified": "2026-12-04T06:51:55.327067+00:00",
+  "seq": 0,
+  "sport": "hand"
+ },
  "tsdb-2626010": {
   "event": {
    "all_day": false,
@@ -4317,24 +4155,6 @@
   "hash": "9da2805a64a99defe0c4a2a27322f51cd71cc10e",
   "modified": "2026-12-03T07:43:02.522105+00:00",
   "seq": 1,
-  "sport": "hand"
- },
- "tsdb-2626017": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 EHF Champions League\nJournée 0",
-   "duration_min": 90,
-   "location": "Max-Schmeling-Halle",
-   "sport": "hand",
-   "start": "2026-12-03T17:45:00+00:00",
-   "state": "pre",
-   "title": "🤾 Füchse Berlin – Paris Saint-Germain Handball",
-   "uid": "tsdb-2626017",
-   "url": ""
-  },
-  "hash": "66fec6cfa3bbb8ae148dfdfaaaf077e95890117e",
-  "modified": "2026-11-30T03:30:01.055896+00:00",
-  "seq": 0,
   "sport": "hand"
  },
  "tsdb-2631027": {
