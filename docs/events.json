@@ -3098,19 +3098,19 @@
  "ibu-BT2627SWRLCP02SMSP": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)",
+   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)\n\nPodium :\n🥇 🇳🇴 HEDEGART E.\n🥈 🇩🇪 NAWRATH P.\n🥉 🇫🇷 PERROT E.\n\n🇫🇷 Français :\n3e – PERROT E.\n8e – CLAUDE E.\n12e – FILLON MAILLET Q.",
    "duration_min": 60,
    "location": "Biathlon Stadium Hochfilzen",
    "sport": "biathlon",
    "start": "2026-12-04T13:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Hommes 10km Sprint – Hochfilzen",
+   "state": "post",
+   "title": "🎿 Hommes 10km Sprint – Hochfilzen · 🥇 🇳🇴 HEDEGART E.",
    "uid": "ibu-BT2627SWRLCP02SMSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP02SMSP"
   },
-  "hash": "0681cfc6609d3a9146592e6f841bd192f8dc583c",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "f1f1a911e8b0adb67607c332329dad5704157526",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP02SWPU": {
@@ -3152,19 +3152,19 @@
  "ibu-BT2627SWRLCP02SWSP": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)",
+   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)\n\nPodium :\n🥇 🇮🇹 VITTOZZI L.\n🥈 🇳🇴 KIRKEEIDE M.\n🥉 🇫🇷 MICHELON O.\n\n🇫🇷 Français :\n3e – MICHELON O.\n6e – SIMON J.\n13e – BRAISAZ-BOUCHET",
    "duration_min": 60,
    "location": "Biathlon Stadium Hochfilzen",
    "sport": "biathlon",
    "start": "2026-12-04T10:25:00+00:00",
-   "state": "pre",
-   "title": "🎿 Femmes 7.5km Sprint – Hochfilzen",
+   "state": "post",
+   "title": "🎿 Femmes 7.5km Sprint – Hochfilzen · 🥇 🇮🇹 VITTOZZI L.",
    "uid": "ibu-BT2627SWRLCP02SWSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP02SWSP"
   },
-  "hash": "d9d62ae3b9b1813ec07955d6278451c86b5eb576",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "d23d1492ffe68829304b0192530809332822d79f",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SMMS": {
@@ -3994,6 +3994,240 @@
   "modified": "2026-11-22T04:17:44.898899+00:00",
   "seq": 0,
   "sport": "biathlon"
+ },
+ "lq-callofduty-1793995200-paris_gentle-cloud9_new_y": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Monster Launch Inv '27\nGroup D - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-11-06T20:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Paris Gentle Mates 3–0 Cloud9 New York ✅",
+   "uid": "lq-callofduty-1793995200-paris_gentle-cloud9_new_y",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "48f4163481802c7f1a22bcf648d2aeadcc132f7f",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1794009600-los_angeles_-paris_gentle": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Monster Launch Inv '27\nGroup D - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-11-07T00:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Los Angeles Thieves 2–3 Paris Gentle Mates ✅",
+   "uid": "lq-callofduty-1794009600-los_angeles_-paris_gentle",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "2c516a8cd22ce1b2586e68046bf59df70f5fa6d2",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1794074400-paris_gentle-g2_minnesota": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-11-07T18:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Paris Gentle Mates 3–0 G2 Minnesota ✅",
+   "uid": "lq-callofduty-1794074400-paris_gentle-g2_minnesota",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "2a47ffbe83722ee8a5a39f815d0b802e66e56eeb",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1794082800-faze_vegas-paris_gentle": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-11-07T20:20:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] FaZe Vegas 1–3 Paris Gentle Mates ✅",
+   "uid": "lq-callofduty-1794082800-faze_vegas-paris_gentle",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "6595519e5236fac156a751389d8557e98503702a",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1794168600-toronto_koi-paris_gentle": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-11-08T20:10:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Toronto KOI 3–1 Paris Gentle Mates ❌",
+   "uid": "lq-callofduty-1794168600-toronto_koi-paris_gentle",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "d271067ab39b8830521460d30f1eb939c6a8c2a6",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1794174600-paris_gentle-cloud9_new_y": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-11-08T21:50:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Paris Gentle Mates 3–1 Cloud9 New York ✅",
+   "uid": "lq-callofduty-1794174600-paris_gentle-cloud9_new_y",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "9f258bf146c81a00382d5a4117900038b5a62a7c",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1794182400-toronto_koi-paris_gentle": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo7",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-11-09T00:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Toronto KOI 4–1 Paris Gentle Mates ❌",
+   "uid": "lq-callofduty-1794182400-toronto_koi-paris_gentle",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "575fc557837ccc7d403ec6e2a2e5e4cd9e326d7f",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1796407200-paris_gentle-huntsmen": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-04T18:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CoD] Paris Gentle Mates – Huntsmen",
+   "uid": "lq-callofduty-1796407200-paris_gentle-huntsmen",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "78f8fbcf6b329940c7befc40c97701d87cf2d201",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-counterstrike-1796203800-team_vitalit-g2_esports": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nRound 1 - Bo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-02T09:30:00+00:00",
+   "state": "post",
+   "title": "🎮 [CS2] Team Vitality 1–2 G2 Esports ❌",
+   "uid": "lq-counterstrike-1796203800-team_vitalit-g2_esports",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "f5f9ed71edb632fa1cebe9dc05304b0d470a2902",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-counterstrike-1796294700-team_vitalit-astralis": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nRound 2 - Bo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-03T10:45:00+00:00",
+   "state": "post",
+   "title": "🎮 [CS2] Team Vitality 2–0 Astralis ✅",
+   "uid": "lq-counterstrike-1796294700-team_vitalit-astralis",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "481c5cdd9397927d88d4adcd28e5069b68612995",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-counterstrike-1796365800-natus_vincer-team_vitalit": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nRound 3 - Bo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-04T06:30:00+00:00",
+   "state": "post",
+   "title": "🎮 [CS2] Natus Vincere 1–2 Team Vitality ✅",
+   "uid": "lq-counterstrike-1796365800-natus_vincer-team_vitalit",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "3dd38603db01ddbaeef0497864e26f0227d74210",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-counterstrike-1796450400-ninjas_in_py-team_vitalit": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nRound 4 - Bo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-05T06:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CS2] Ninjas in Pyjamas – Team Vitality",
+   "uid": "lq-counterstrike-1796450400-ninjas_in_py-team_vitalit",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "a42bfcac3d60b9572fb0307daec8a520ad30e2d6",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-counterstrike-1796450400-team_vitalit-ninjas_in_py": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nRound 4 - Bo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-05T06:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CS2] Team Vitality – Ninjas in Pyjamas",
+   "uid": "lq-counterstrike-1796450400-team_vitalit-ninjas_in_py",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "f2a48141aa40d965b5b3fc142c602227f18a73f3",
+  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "seq": 0,
+  "sport": "esport"
  },
  "pdc-516967": {
   "event": {
