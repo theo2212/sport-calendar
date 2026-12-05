@@ -92,19 +92,19 @@
  "espn-basket-401909451": {
   "event": {
    "all_day": false,
-   "description": "🏆 Regular Season",
+   "description": "🏆 Regular Season\nStatut : Final",
    "duration_min": 150,
    "location": "American Airlines Center, Dallas",
    "sport": "basket",
    "start": "2026-12-05T02:30:00+00:00",
-   "state": "pre",
-   "title": "🏀 Mavericks – Spurs",
+   "state": "post",
+   "title": "🏀 Mavericks 122–129 Spurs ✅",
    "uid": "espn-basket-401909451",
    "url": "https://www.espn.com/nba/game/_/gameId/401909451/spurs-mavericks"
   },
-  "hash": "679557f5cae87593e540395a07ad30f91120a25e",
-  "modified": "2026-11-28T13:11:31.907014+00:00",
-  "seq": 0,
+  "hash": "f0bc62bd6ede1d73524eff760b87ed09f12728d3",
+  "modified": "2026-12-05T10:51:45.154589+00:00",
+  "seq": 1,
   "sport": "basket"
  },
  "espn-basket-401909479": {
@@ -121,24 +121,6 @@
    "url": "https://www.espn.com/nba/game/_/gameId/401909479/spurs-heat"
   },
   "hash": "486901d6838c335da173025ba4ab39526fcf8c89",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
-  "sport": "basket"
- },
- "espn-basket-401909933": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Regular Season\nStatut : Final",
-   "duration_min": 150,
-   "location": "Frost Bank Center, San Antonio",
-   "sport": "basket",
-   "start": "2026-11-05T02:30:00+00:00",
-   "state": "post",
-   "title": "🏀 Spurs 112–111 Mavericks ✅",
-   "uid": "espn-basket-401909933",
-   "url": "https://www.espn.com/nba/game/_/gameId/401909933/mavericks-spurs"
-  },
-  "hash": "96d766d75acc9ec8d49bbcd54b8bb4c81914b6a1",
   "modified": "2026-11-22T03:04:40.876568+00:00",
   "seq": 0,
   "sport": "basket"
@@ -3121,14 +3103,14 @@
    "location": "Biathlon Stadium Hochfilzen",
    "sport": "biathlon",
    "start": "2026-12-05T11:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Femmes 10km Poursuite – Hochfilzen",
+   "state": "in",
+   "title": "🎿 🔴 Femmes 10km Poursuite – Hochfilzen",
    "uid": "ibu-BT2627SWRLCP02SWPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP02SWPU"
   },
-  "hash": "a0aaa7ac12545bb03a65670d1f0aec83bc84431f",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "8f1f984b56d071fff3a4a1df33b6a04bf877288f",
+  "modified": "2026-12-05T10:51:45.154589+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP02SWRL": {
@@ -3995,24 +3977,6 @@
   "seq": 0,
   "sport": "biathlon"
  },
- "lq-callofduty-1794009600-los_angeles_-paris_gentle": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Monster Launch Inv '27\nGroup D - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-11-07T00:00:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Los Angeles Thieves 2–3 Paris Gentle Mates ✅",
-   "uid": "lq-callofduty-1794009600-los_angeles_-paris_gentle",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "2c516a8cd22ce1b2586e68046bf59df70f5fa6d2",
-  "modified": "2026-12-04T17:05:43.503869+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
  "lq-callofduty-1794074400-paris_gentle-g2_minnesota": {
   "event": {
    "all_day": false,
@@ -4201,32 +4165,14 @@
    "location": "",
    "sport": "esport",
    "start": "2026-12-05T06:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [CS2] Ninjas in Pyjamas – Team Vitality",
+   "state": "post",
+   "title": "🎮 [CS2] Ninjas in Pyjamas 0–2 Team Vitality ✅",
    "uid": "lq-counterstrike-1796450400-ninjas_in_py-team_vitalit",
    "url": "https://liquipedia.net/counterstrike/"
   },
-  "hash": "a42bfcac3d60b9572fb0307daec8a520ad30e2d6",
-  "modified": "2026-12-04T17:05:43.503869+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-counterstrike-1796450400-team_vitalit-ninjas_in_py": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 PGL Major Singapore 2026\nRound 4 - Bo3",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-05T06:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [CS2] Team Vitality – Ninjas in Pyjamas",
-   "uid": "lq-counterstrike-1796450400-team_vitalit-ninjas_in_py",
-   "url": "https://liquipedia.net/counterstrike/"
-  },
-  "hash": "f2a48141aa40d965b5b3fc142c602227f18a73f3",
-  "modified": "2026-12-04T17:05:43.503869+00:00",
-  "seq": 0,
+  "hash": "0a8a53f409dd247c9b5ea7da4625899a334e9e2d",
+  "modified": "2026-12-05T10:51:45.154589+00:00",
+  "seq": 1,
   "sport": "esport"
  },
  "pdc-516967": {

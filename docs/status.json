@@ -17,11 +17,11 @@
   "par_equipe": {
    "Spurs": {
     "trouve": "San Antonio Spurs (id 24, nba)",
-    "matchs": 74
+    "matchs": 73
    }
   },
   "ok": true,
-  "nb_evenements": 74
+  "nb_evenements": 73
  },
  "rugby": {
   "ligues": {
@@ -105,9 +105,9 @@
  "esport": {
   "jeux": {
    "callofduty": {
-    "cartes_Liquipedia:Matches": 86,
+    "cartes_Liquipedia:Matches": 76,
     "cartes_Gentle_Mates": 0,
-    "matchs_suivis": 8
+    "matchs_suivis": 7
    },
    "rocketleague": {
     "cartes_Liquipedia:Matches": 55,
@@ -115,18 +115,18 @@
     "matchs_suivis": 0
    },
    "valorant": {
-    "cartes_Liquipedia:Matches": 100,
+    "cartes_Liquipedia:Matches": 99,
     "cartes_Gentle_Mates": 0,
     "matchs_suivis": 0
    },
    "counterstrike": {
-    "cartes_Liquipedia:Matches": 69,
-    "cartes_Vitality": 1,
-    "matchs_suivis": 5
+    "cartes_Liquipedia:Matches": 65,
+    "cartes_Vitality": 0,
+    "matchs_suivis": 4
    }
   },
   "ok": true,
-  "nb_evenements": 13
+  "nb_evenements": 11
  },
  "biathlon": {
   "saison": "2627",
@@ -153,15 +153,15 @@
   "nb_evenements": 4
  },
  "_resume": {
-  "genere_le": "2026-12-05T01:03:19.548983+00:00",
-  "total": 245,
+  "genere_le": "2026-12-05T10:51:45.154589+00:00",
+  "total": 242,
   "par_sport": {
    "foot": 35,
-   "basket": 74,
+   "basket": 73,
    "rugby": 41,
    "hand": 4,
    "flechettes": 4,
-   "esport": 13,
+   "esport": 11,
    "biathlon": 70,
    "f1": 4
   },
