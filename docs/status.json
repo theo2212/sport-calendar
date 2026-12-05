@@ -3,7 +3,7 @@
   "par_equipe": {
    "Marseille": {
     "trouve": "Marseille (id 176, fra.1)",
-    "matchs": 31
+    "matchs": 30
    },
    "France": {
     "trouve": "France (id 478, uefa.nations)",
@@ -11,7 +11,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 35
+  "nb_evenements": 34
  },
  "basket": {
   "par_equipe": {
@@ -86,11 +86,11 @@
    },
    "France": {
     "trouve": "France Handball (id 140566)",
-    "matchs": 2
+    "matchs": 1
    }
   },
   "ok": true,
-  "nb_evenements": 4
+  "nb_evenements": 3
  },
  "flechettes": {
   "joueurs": {
@@ -105,22 +105,22 @@
  "esport": {
   "jeux": {
    "callofduty": {
-    "cartes_Liquipedia:Matches": 76,
+    "cartes_Liquipedia:Matches": 72,
     "cartes_Gentle_Mates": 0,
-    "matchs_suivis": 7
+    "matchs_suivis": 6
    },
    "rocketleague": {
-    "cartes_Liquipedia:Matches": 55,
-    "cartes_Gentle_Mates": 0,
-    "matchs_suivis": 0
+    "cartes_Liquipedia:Matches": 71,
+    "cartes_Gentle_Mates": 1,
+    "matchs_suivis": 2
    },
    "valorant": {
-    "cartes_Liquipedia:Matches": 99,
+    "cartes_Liquipedia:Matches": 100,
     "cartes_Gentle_Mates": 0,
     "matchs_suivis": 0
    },
    "counterstrike": {
-    "cartes_Liquipedia:Matches": 65,
+    "cartes_Liquipedia:Matches": 62,
     "cartes_Vitality": 0,
     "matchs_suivis": 4
    }
@@ -153,13 +153,13 @@
   "nb_evenements": 4
  },
  "_resume": {
-  "genere_le": "2026-12-05T10:51:45.154589+00:00",
-  "total": 242,
+  "genere_le": "2026-12-05T20:39:43.238806+00:00",
+  "total": 240,
   "par_sport": {
-   "foot": 35,
+   "foot": 34,
    "basket": 73,
    "rugby": 41,
-   "hand": 4,
+   "hand": 3,
    "flechettes": 4,
    "esport": 11,
    "biathlon": 70,

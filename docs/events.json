@@ -1871,24 +1871,6 @@
   "seq": 1,
   "sport": "foot"
  },
- "espn-foot-401915533": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 UEFA Europa League\nStatut : Full Time",
-   "duration_min": 120,
-   "location": "BayArena, Leverkusen",
-   "sport": "foot",
-   "start": "2026-11-05T20:00:00+00:00",
-   "state": "post",
-   "title": "⚽ Leverkusen 0–1 Marseille ✅",
-   "uid": "espn-foot-401915533",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401915533/marseille-bayer-leverkusen"
-  },
-  "hash": "4232bf0c8e50b2874924439079c2c9052a00421d",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
-  "sport": "foot"
- },
  "espn-foot-401936101": {
   "event": {
    "all_day": false,
@@ -2144,19 +2126,19 @@
  "espn-rugby-604437": {
   "event": {
    "all_day": false,
-   "description": "🏆 Top 14",
+   "description": "🏆 Top 14\nStatut : FT",
    "duration_min": 120,
    "location": "Stade Ernest-Wallon, Toulouse",
    "sport": "rugby",
    "start": "2026-12-05T13:30:00+00:00",
-   "state": "pre",
-   "title": "🏉 Stade Toulousain – Racing 92",
+   "state": "post",
+   "title": "🏉 Stade Toulousain 29–12 Racing 92 ✅",
    "uid": "espn-rugby-604437",
    "url": "https://www.espn.com/rugby/match/_/gameId/604437/league/270559"
   },
-  "hash": "03a790a43c73f7e11847a516e20b685dd526c6b4",
-  "modified": "2026-11-22T03:08:13.177273+00:00",
-  "seq": 0,
+  "hash": "92249f0a68d10a9121a86fa30e147a20db513c73",
+  "modified": "2026-12-05T20:39:43.238806+00:00",
+  "seq": 1,
   "sport": "rugby"
  },
  "espn-rugby-604439": {
@@ -3044,19 +3026,19 @@
  "ibu-BT2627SWRLCP02SMPU": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)",
+   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)\n\nPodium :\n🥇 🇫🇷 PERROT E.\n🥈 🇳🇴 LAEGREID S.\n🥉 🇺🇸 WRIGHT C.\n\n🇫🇷 Français :\n1e – PERROT E.\n4e – CLAUDE E.\n8e – FILLON MAILLET Q.",
    "duration_min": 60,
    "location": "Biathlon Stadium Hochfilzen",
    "sport": "biathlon",
    "start": "2026-12-05T13:30:00+00:00",
-   "state": "pre",
-   "title": "🎿 Hommes 12.5km Poursuite – Hochfilzen",
+   "state": "post",
+   "title": "🎿 Hommes 12.5km Poursuite – Hochfilzen · 🥇 🇫🇷 PERROT E.",
    "uid": "ibu-BT2627SWRLCP02SMPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP02SMPU"
   },
-  "hash": "910c3e191e4112b19fa27c0c6f1aea4c9b4bb170",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "0a7dbb159a424d97e6b3137b0742767643f42c97",
+  "modified": "2026-12-05T20:39:43.238806+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP02SMRL": {
@@ -3098,19 +3080,19 @@
  "ibu-BT2627SWRLCP02SWPU": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)",
+   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)\n\nPodium :\n🥇 🇫🇷 SIMON J.\n🥈 🇳🇴 KNOTTEN K.\n🥉 🇩🇪 HETTICH-WALZ J.\n\n🇫🇷 Français :\n1e – SIMON J.\n5e – MICHELON O.\n9e – BRAISAZ-BOUCHET",
    "duration_min": 60,
    "location": "Biathlon Stadium Hochfilzen",
    "sport": "biathlon",
    "start": "2026-12-05T11:15:00+00:00",
-   "state": "in",
-   "title": "🎿 🔴 Femmes 10km Poursuite – Hochfilzen",
+   "state": "post",
+   "title": "🎿 Femmes 10km Poursuite – Hochfilzen · 🥇 🇫🇷 SIMON J.",
    "uid": "ibu-BT2627SWRLCP02SWPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP02SWPU"
   },
-  "hash": "8f1f984b56d071fff3a4a1df33b6a04bf877288f",
-  "modified": "2026-12-05T10:51:45.154589+00:00",
-  "seq": 1,
+  "hash": "7f748d2d2ff0edabcbc4ebf4e4f315a1e3feaf5c",
+  "modified": "2026-12-05T20:39:43.238806+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP02SWRL": {
@@ -3977,24 +3959,6 @@
   "seq": 0,
   "sport": "biathlon"
  },
- "lq-callofduty-1794074400-paris_gentle-g2_minnesota": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-11-07T18:00:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Paris Gentle Mates 3–0 G2 Minnesota ✅",
-   "uid": "lq-callofduty-1794074400-paris_gentle-g2_minnesota",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "2a47ffbe83722ee8a5a39f815d0b802e66e56eeb",
-  "modified": "2026-12-04T17:05:43.503869+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
  "lq-callofduty-1794082800-faze_vegas-paris_gentle": {
   "event": {
    "all_day": false,
@@ -4093,14 +4057,14 @@
    "location": "",
    "sport": "esport",
    "start": "2026-12-05T18:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [CoD] Paris Gentle Mates – Houston Empire",
+   "state": "in",
+   "title": "🎮 🔴 [CoD] Paris Gentle Mates 1–2 Houston Empire",
    "uid": "lq-callofduty-1796493600-paris_gentle-houston_empi",
    "url": "https://liquipedia.net/callofduty/"
   },
-  "hash": "7fd63412b001c7da3f09298a2207eb6bcfcc1dc7",
-  "modified": "2026-12-05T01:03:19.548983+00:00",
-  "seq": 0,
+  "hash": "76fd3913bcabf26e3498b691ecee2f05574a57f1",
+  "modified": "2026-12-05T20:39:43.238806+00:00",
+  "seq": 1,
   "sport": "esport"
  },
  "lq-counterstrike-1796203800-team_vitalit-g2_esports": {
@@ -4175,6 +4139,24 @@
   "seq": 1,
   "sport": "esport"
  },
+ "lq-rocketleague-1796846400-gentle_mates-a_determiner": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 RLCS 2027 - Kick-Off",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-09T20:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [RL] Gentle Mates – À déterminer",
+   "uid": "lq-rocketleague-1796846400-gentle_mates-a_determiner",
+   "url": "https://liquipedia.net/rocketleague/"
+  },
+  "hash": "ec8d65b794667783786c1c7693d94ce80ce5f453",
+  "modified": "2026-12-05T20:39:43.238806+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
  "pdc-516967": {
   "event": {
    "all_day": false,
@@ -4246,24 +4228,6 @@
   "modified": "2026-12-02T05:53:33.446435+00:00",
   "seq": 1,
   "sport": "flechettes"
- },
- "tsdb-2457890": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 European Mens Handball Championship\nJournée 0",
-   "duration_min": 90,
-   "location": "",
-   "sport": "hand",
-   "start": "2026-11-05T19:00:00+00:00",
-   "state": "post",
-   "title": "🤾 France Handball 34–27 Romania Handball ✅",
-   "uid": "tsdb-2457890",
-   "url": ""
-  },
-  "hash": "0791c907ea4e7d14acaf21294d20231025a94629",
-  "modified": "2026-11-22T03:08:13.177273+00:00",
-  "seq": 0,
-  "sport": "hand"
  },
  "tsdb-2465532": {
   "event": {
