@@ -3995,24 +3995,6 @@
   "seq": 0,
   "sport": "biathlon"
  },
- "lq-callofduty-1793995200-paris_gentle-cloud9_new_y": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Monster Launch Inv '27\nGroup D - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-11-06T20:00:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Paris Gentle Mates 3–0 Cloud9 New York ✅",
-   "uid": "lq-callofduty-1793995200-paris_gentle-cloud9_new_y",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "48f4163481802c7f1a22bcf648d2aeadcc132f7f",
-  "modified": "2026-12-04T17:05:43.503869+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
  "lq-callofduty-1794009600-los_angeles_-paris_gentle": {
   "event": {
    "all_day": false,
@@ -4121,21 +4103,39 @@
   "seq": 0,
   "sport": "esport"
  },
- "lq-callofduty-1796407200-paris_gentle-huntsmen": {
+ "lq-callofduty-1796410800-paris_gentle-huntsmen": {
   "event": {
    "all_day": false,
    "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
    "duration_min": 180,
    "location": "",
    "sport": "esport",
-   "start": "2026-12-04T18:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [CoD] Paris Gentle Mates – Huntsmen",
-   "uid": "lq-callofduty-1796407200-paris_gentle-huntsmen",
+   "start": "2026-12-04T19:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Paris Gentle Mates 3–1 Huntsmen ✅",
+   "uid": "lq-callofduty-1796410800-paris_gentle-huntsmen",
    "url": "https://liquipedia.net/callofduty/"
   },
-  "hash": "78f8fbcf6b329940c7befc40c97701d87cf2d201",
-  "modified": "2026-12-04T17:05:43.503869+00:00",
+  "hash": "5d2658d5d80b7c077e84ff045016e22f741f03f2",
+  "modified": "2026-12-05T01:03:19.548983+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1796493600-paris_gentle-houston_empi": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-05T18:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CoD] Paris Gentle Mates – Houston Empire",
+   "uid": "lq-callofduty-1796493600-paris_gentle-houston_empi",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "7fd63412b001c7da3f09298a2207eb6bcfcc1dc7",
+  "modified": "2026-12-05T01:03:19.548983+00:00",
   "seq": 0,
   "sport": "esport"
  },
