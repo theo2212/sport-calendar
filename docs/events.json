@@ -1316,19 +1316,19 @@
  "espn-basket-401937080": {
   "event": {
    "all_day": false,
-   "description": "🏆 Regular Season\n⏰ Horaire à confirmer",
+   "description": "🏆 Regular Season",
    "duration_min": 150,
-   "location": "",
+   "location": "FedExForum, Memphis",
    "sport": "basket",
-   "start": "2026-12-08T05:00:00+00:00",
+   "start": "2026-12-09T02:30:00+00:00",
    "state": "pre",
-   "title": "🏀 TBD – Spurs",
+   "title": "🏀 Grizzlies – Spurs",
    "uid": "espn-basket-401937080",
-   "url": "https://www.espn.com/nba/game/_/gameId/401937080/spurs-tbd"
+   "url": "https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies"
   },
-  "hash": "636baab4b31aad1694a2625d80346833b0e318d4",
-  "modified": "2026-12-06T03:18:47.205904+00:00",
-  "seq": 0,
+  "hash": "92fff9408eb43b657a64cfac156d671a92fd46af",
+  "modified": "2026-12-06T13:38:17.410732+00:00",
+  "seq": 1,
   "sport": "basket"
  },
  "espn-foot-401861151": {
@@ -2995,14 +2995,14 @@
    "location": "Biathlon Stadium Hochfilzen",
    "sport": "biathlon",
    "start": "2026-12-06T13:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Hommes 4x7.5km Relais – Hochfilzen",
+   "state": "in",
+   "title": "🎿 🔴 Hommes 4x7.5km Relais – Hochfilzen",
    "uid": "ibu-BT2627SWRLCP02SMRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP02SMRL"
   },
-  "hash": "47916f375fad74cfa19ad008d5bbb48ca6671001",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "c9a24bc4526ddc9a9ee735579b2aa32519a5368e",
+  "modified": "2026-12-06T13:38:17.410732+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP02SMSP": {
@@ -3044,19 +3044,19 @@
  "ibu-BT2627SWRLCP02SWRL": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)",
+   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)\n\nPodium :\n🥇 🇫🇷 FRANCE\n🥈 🇫🇷 BENED C.\n🥉 🇫🇷 MICHELON O.\n\n🇫🇷 Français :\n1e – FRANCE\n1e – BENED C.\n1e – MICHELON O.",
    "duration_min": 60,
    "location": "Biathlon Stadium Hochfilzen",
    "sport": "biathlon",
    "start": "2026-12-06T10:30:00+00:00",
-   "state": "pre",
-   "title": "🎿 Femmes 4x6km Relais – Hochfilzen",
+   "state": "post",
+   "title": "🎿 Femmes 4x6km Relais – Hochfilzen · 🥇 🇫🇷 FRANCE",
    "uid": "ibu-BT2627SWRLCP02SWRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP02SWRL"
   },
-  "hash": "725db68b4de41d480d30b30467b8b5fa2a8d13b7",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "96d0d613338c2a39c1972ad079c6dfdf960a1c6b",
+  "modified": "2026-12-06T13:38:17.410732+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP02SWSP": {
@@ -3904,150 +3904,6 @@
   "modified": "2026-11-22T04:17:44.898899+00:00",
   "seq": 0,
   "sport": "biathlon"
- },
- "lq-callofduty-1796410800-paris_gentle-huntsmen": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-04T19:00:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Paris Gentle Mates 3–1 Huntsmen ✅",
-   "uid": "lq-callofduty-1796410800-paris_gentle-huntsmen",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "5d2658d5d80b7c077e84ff045016e22f741f03f2",
-  "modified": "2026-12-05T01:03:19.548983+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-callofduty-1796497200-paris_gentle-houston_empi": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-05T19:00:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Paris Gentle Mates 1–3 Houston Empire ❌",
-   "uid": "lq-callofduty-1796497200-paris_gentle-houston_empi",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "7ab3c912a9a5fbc8112a87e76fd92516337083ef",
-  "modified": "2026-12-06T03:18:47.205904+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-callofduty-1796583600-paris_gentle-huntsmen": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-06T19:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [CoD] Paris Gentle Mates – Huntsmen",
-   "uid": "lq-callofduty-1796583600-paris_gentle-huntsmen",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "e0bbf0dd48506fcbe07ea3a4debcb812b574149e",
-  "modified": "2026-12-06T03:18:47.205904+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-counterstrike-1796203800-team_vitalit-g2_esports": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 PGL Major Singapore 2026\nRound 1 - Bo3",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-02T09:30:00+00:00",
-   "state": "post",
-   "title": "🎮 [CS2] Team Vitality 1–2 G2 Esports ❌",
-   "uid": "lq-counterstrike-1796203800-team_vitalit-g2_esports",
-   "url": "https://liquipedia.net/counterstrike/"
-  },
-  "hash": "f5f9ed71edb632fa1cebe9dc05304b0d470a2902",
-  "modified": "2026-12-04T17:05:43.503869+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-counterstrike-1796294700-team_vitalit-astralis": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 PGL Major Singapore 2026\nRound 2 - Bo3",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-03T10:45:00+00:00",
-   "state": "post",
-   "title": "🎮 [CS2] Team Vitality 2–0 Astralis ✅",
-   "uid": "lq-counterstrike-1796294700-team_vitalit-astralis",
-   "url": "https://liquipedia.net/counterstrike/"
-  },
-  "hash": "481c5cdd9397927d88d4adcd28e5069b68612995",
-  "modified": "2026-12-04T17:05:43.503869+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-counterstrike-1796365800-natus_vincer-team_vitalit": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 PGL Major Singapore 2026\nRound 3 - Bo3",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-04T06:30:00+00:00",
-   "state": "post",
-   "title": "🎮 [CS2] Natus Vincere 1–2 Team Vitality ✅",
-   "uid": "lq-counterstrike-1796365800-natus_vincer-team_vitalit",
-   "url": "https://liquipedia.net/counterstrike/"
-  },
-  "hash": "3dd38603db01ddbaeef0497864e26f0227d74210",
-  "modified": "2026-12-04T17:05:43.503869+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-counterstrike-1796450400-ninjas_in_py-team_vitalit": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 PGL Major Singapore 2026\nRound 4 - Bo3",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-05T06:00:00+00:00",
-   "state": "post",
-   "title": "🎮 [CS2] Ninjas in Pyjamas 0–2 Team Vitality ✅",
-   "uid": "lq-counterstrike-1796450400-ninjas_in_py-team_vitalit",
-   "url": "https://liquipedia.net/counterstrike/"
-  },
-  "hash": "0a8a53f409dd247c9b5ea7da4625899a334e9e2d",
-  "modified": "2026-12-05T10:51:45.154589+00:00",
-  "seq": 1,
-  "sport": "esport"
- },
- "lq-rocketleague-1796846400-gentle_mates-a_determiner": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 RLCS 2027 - Kick-Off",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-09T20:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [RL] Gentle Mates – À déterminer",
-   "uid": "lq-rocketleague-1796846400-gentle_mates-a_determiner",
-   "url": "https://liquipedia.net/rocketleague/"
-  },
-  "hash": "ec8d65b794667783786c1c7693d94ce80ce5f453",
-  "modified": "2026-12-05T20:39:43.238806+00:00",
-  "seq": 0,
-  "sport": "esport"
  },
  "pdc-516967": {
   "event": {
