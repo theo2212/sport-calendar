@@ -1313,6 +1313,24 @@
   "seq": 0,
   "sport": "basket"
  },
+ "espn-basket-401937080": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Regular Season\n⏰ Horaire à confirmer",
+   "duration_min": 150,
+   "location": "",
+   "sport": "basket",
+   "start": "2026-12-08T05:00:00+00:00",
+   "state": "pre",
+   "title": "🏀 TBD – Spurs",
+   "uid": "espn-basket-401937080",
+   "url": "https://www.espn.com/nba/game/_/gameId/401937080/spurs-tbd"
+  },
+  "hash": "636baab4b31aad1694a2625d80346833b0e318d4",
+  "modified": "2026-12-06T03:18:47.205904+00:00",
+  "seq": 0,
+  "sport": "basket"
+ },
  "espn-foot-401861151": {
   "event": {
    "all_day": false,
@@ -2627,78 +2645,6 @@
   "seq": 0,
   "sport": "rugby"
  },
- "f1-2026-20": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Formule 1 2026 – manche 20\nAutódromo José Carlos Pace\n\nPodium :\n🥇 Norris (McLaren)\n🥈 Verstappen (Red Bull)\n🥉 Hadjar (Red Bull)",
-   "duration_min": 120,
-   "location": "São Paulo, Brazil",
-   "sport": "f1",
-   "start": "2026-11-08T17:00:00+00:00",
-   "state": "post",
-   "title": "🏎️ GP Brésil · 🏆 Norris (McLaren)",
-   "uid": "f1-2026-20",
-   "url": "https://en.wikipedia.org/wiki/2026_Brazilian_Grand_Prix"
-  },
-  "hash": "d389b6bf27ae8763a9512f4b2f0cb65913c607b0",
-  "modified": "2026-11-22T03:08:13.177273+00:00",
-  "seq": 1,
-  "sport": "f1"
- },
- "f1-2026-21": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Formule 1 2026 – manche 21\nLas Vegas Strip Street Circuit\n\nPodium :\n🥇 Verstappen (Red Bull)\n🥈 Norris (McLaren)\n🥉 Piastri (McLaren)",
-   "duration_min": 120,
-   "location": "Las Vegas, USA",
-   "sport": "f1",
-   "start": "2026-11-22T04:00:00+00:00",
-   "state": "post",
-   "title": "🏎️ GP Las Vegas · 🏆 Verstappen (Red Bull)",
-   "uid": "f1-2026-21",
-   "url": "https://en.wikipedia.org/wiki/2026_Las_Vegas_Grand_Prix"
-  },
-  "hash": "e20068e11f9fa6c7d37bc2c82c350289b184a438",
-  "modified": "2026-11-22T12:40:09.738222+00:00",
-  "seq": 1,
-  "sport": "f1"
- },
- "f1-2026-22": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Formule 1 2026 – manche 22\nLusail International Circuit\n\nPodium :\n🥇 Antonelli (Mercedes)\n🥈 Russell (Mercedes)\n🥉 Piastri (McLaren)",
-   "duration_min": 120,
-   "location": "Lusail, Qatar",
-   "sport": "f1",
-   "start": "2026-11-29T16:00:00+00:00",
-   "state": "post",
-   "title": "🏎️ GP Qatar · 🏆 Antonelli (Mercedes)",
-   "uid": "f1-2026-22",
-   "url": "https://en.wikipedia.org/wiki/2026_Qatar_Grand_Prix"
-  },
-  "hash": "a0d4e670f24b51e76efcbe6dc9b32d23e72eaead",
-  "modified": "2026-11-29T21:49:05.930787+00:00",
-  "seq": 1,
-  "sport": "f1"
- },
- "f1-2026-23": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Formule 1 2026 – manche 23\nYas Marina Circuit",
-   "duration_min": 120,
-   "location": "Abu Dhabi, UAE",
-   "sport": "f1",
-   "start": "2026-12-06T13:00:00+00:00",
-   "state": "pre",
-   "title": "🏎️ GP Abu Dhabi",
-   "uid": "f1-2026-23",
-   "url": "https://en.wikipedia.org/wiki/2026_Abu_Dhabi_Grand_Prix"
-  },
-  "hash": "fe20600a085e32695bad22c53aecb9e54b9ebdc9",
-  "modified": "2026-11-22T02:47:37.266512+00:00",
-  "seq": 0,
-  "sport": "f1"
- },
  "ibu-BT2627SWRLCH__MXRL": {
   "event": {
    "all_day": false,
@@ -3959,78 +3905,6 @@
   "seq": 0,
   "sport": "biathlon"
  },
- "lq-callofduty-1794082800-faze_vegas-paris_gentle": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-11-07T20:20:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] FaZe Vegas 1–3 Paris Gentle Mates ✅",
-   "uid": "lq-callofduty-1794082800-faze_vegas-paris_gentle",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "6595519e5236fac156a751389d8557e98503702a",
-  "modified": "2026-12-04T17:05:43.503869+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-callofduty-1794168600-toronto_koi-paris_gentle": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-11-08T20:10:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Toronto KOI 3–1 Paris Gentle Mates ❌",
-   "uid": "lq-callofduty-1794168600-toronto_koi-paris_gentle",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "d271067ab39b8830521460d30f1eb939c6a8c2a6",
-  "modified": "2026-12-04T17:05:43.503869+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-callofduty-1794174600-paris_gentle-cloud9_new_y": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-11-08T21:50:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Paris Gentle Mates 3–1 Cloud9 New York ✅",
-   "uid": "lq-callofduty-1794174600-paris_gentle-cloud9_new_y",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "9f258bf146c81a00382d5a4117900038b5a62a7c",
-  "modified": "2026-12-04T17:05:43.503869+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-callofduty-1794182400-toronto_koi-paris_gentle": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Monster Launch Inv '27\nPlayoffs - Bo7",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-11-09T00:00:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Toronto KOI 4–1 Paris Gentle Mates ❌",
-   "uid": "lq-callofduty-1794182400-toronto_koi-paris_gentle",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "575fc557837ccc7d403ec6e2a2e5e4cd9e326d7f",
-  "modified": "2026-12-04T17:05:43.503869+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
  "lq-callofduty-1796410800-paris_gentle-huntsmen": {
   "event": {
    "all_day": false,
@@ -4049,22 +3923,40 @@
   "seq": 0,
   "sport": "esport"
  },
- "lq-callofduty-1796493600-paris_gentle-houston_empi": {
+ "lq-callofduty-1796497200-paris_gentle-houston_empi": {
   "event": {
    "all_day": false,
    "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
    "duration_min": 180,
    "location": "",
    "sport": "esport",
-   "start": "2026-12-05T18:00:00+00:00",
-   "state": "in",
-   "title": "🎮 🔴 [CoD] Paris Gentle Mates 1–2 Houston Empire",
-   "uid": "lq-callofduty-1796493600-paris_gentle-houston_empi",
+   "start": "2026-12-05T19:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Paris Gentle Mates 1–3 Houston Empire ❌",
+   "uid": "lq-callofduty-1796497200-paris_gentle-houston_empi",
    "url": "https://liquipedia.net/callofduty/"
   },
-  "hash": "76fd3913bcabf26e3498b691ecee2f05574a57f1",
-  "modified": "2026-12-05T20:39:43.238806+00:00",
-  "seq": 1,
+  "hash": "7ab3c912a9a5fbc8112a87e76fd92516337083ef",
+  "modified": "2026-12-06T03:18:47.205904+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1796583600-paris_gentle-huntsmen": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-06T19:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CoD] Paris Gentle Mates – Huntsmen",
+   "uid": "lq-callofduty-1796583600-paris_gentle-huntsmen",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "e0bbf0dd48506fcbe07ea3a4debcb812b574149e",
+  "modified": "2026-12-06T03:18:47.205904+00:00",
+  "seq": 0,
   "sport": "esport"
  },
  "lq-counterstrike-1796203800-team_vitalit-g2_esports": {

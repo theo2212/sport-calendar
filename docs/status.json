@@ -17,41 +17,41 @@
   "par_equipe": {
    "Spurs": {
     "trouve": "San Antonio Spurs (id 24, nba)",
-    "matchs": 73
+    "matchs": 74
    }
   },
   "ok": true,
-  "nb_evenements": 73
+  "nb_evenements": 74
  },
  "rugby": {
   "ligues": {
    "270559": {
-    "requetes": 90,
+    "requetes": 91,
     "erreurs": 0,
-    "matchs_vus": 120
+    "matchs_vus": 127
    },
    "271937": {
-    "requetes": 93,
+    "requetes": 94,
     "erreurs": 0,
     "matchs_vus": 36
    },
    "272073": {
-    "requetes": 93,
+    "requetes": 94,
     "erreurs": 0,
     "matchs_vus": 27
    },
    "180659": {
-    "requetes": 90,
+    "requetes": 91,
     "erreurs": 0,
     "matchs_vus": 0
    },
    "289234": {
-    "requetes": 92,
+    "requetes": 93,
     "erreurs": 0,
     "matchs_vus": 2
    },
    "164205": {
-    "requetes": 90,
+    "requetes": 91,
     "erreurs": 0,
     "matchs_vus": 0
    }
@@ -105,9 +105,9 @@
  "esport": {
   "jeux": {
    "callofduty": {
-    "cartes_Liquipedia:Matches": 72,
+    "cartes_Liquipedia:Matches": 60,
     "cartes_Gentle_Mates": 0,
-    "matchs_suivis": 6
+    "matchs_suivis": 3
    },
    "rocketleague": {
     "cartes_Liquipedia:Matches": 71,
@@ -120,13 +120,13 @@
     "matchs_suivis": 0
    },
    "counterstrike": {
-    "cartes_Liquipedia:Matches": 62,
+    "cartes_Liquipedia:Matches": 60,
     "cartes_Vitality": 0,
     "matchs_suivis": 4
    }
   },
   "ok": true,
-  "nb_evenements": 11
+  "nb_evenements": 8
  },
  "biathlon": {
   "saison": "2627",
@@ -147,23 +147,24 @@
   "nb_evenements": 70
  },
  "f1": {
-  "2026": 23,
-  "2027": 0,
+  "avertissements": [
+   "https://api.jolpi.ca/ergast/f1/2026.json -> HTTP 403",
+   "https://api.jolpi.ca/ergast/f1/2027.json -> HTTP 403"
+  ],
   "ok": true,
-  "nb_evenements": 4
+  "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-05T20:39:43.238806+00:00",
-  "total": 240,
+  "genere_le": "2026-12-06T03:18:47.205904+00:00",
+  "total": 234,
   "par_sport": {
    "foot": 34,
-   "basket": 73,
+   "basket": 74,
    "rugby": 41,
    "hand": 3,
    "flechettes": 4,
-   "esport": 11,
-   "biathlon": 70,
-   "f1": 4
+   "esport": 8,
+   "biathlon": 70
   },
   "sources_en_panne": []
  }
