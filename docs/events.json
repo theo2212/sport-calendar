@@ -1748,19 +1748,19 @@
  "espn-foot-401876383": {
   "event": {
    "all_day": false,
-   "description": "🏆 French Ligue 1",
+   "description": "🏆 French Ligue 1\nStatut : Full Time",
    "duration_min": 120,
    "location": "Stade Vélodrome, Marseille",
    "sport": "foot",
    "start": "2026-12-06T19:45:00+00:00",
-   "state": "pre",
-   "title": "⚽ Marseille – Nice",
+   "state": "post",
+   "title": "⚽ Marseille 1–0 Nice ✅",
    "uid": "espn-foot-401876383",
    "url": "https://www.espn.com/soccer/match/_/gameId/401876383/nice-marseille"
   },
-  "hash": "e756b937a2c140834acfee61742bffd499cf233b",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "e31fae5c26cd2e56b0b209f2b0fd13e777647470",
+  "modified": "2026-12-06T21:56:03.158924+00:00",
+  "seq": 1,
   "sport": "foot"
  },
  "espn-foot-401876393": {
@@ -2126,19 +2126,19 @@
  "espn-rugby-604436": {
   "event": {
    "all_day": false,
-   "description": "🏆 Top 14",
+   "description": "🏆 Top 14\nStatut : Second Half",
    "duration_min": 120,
    "location": "Stade Mayol, Toulon",
    "sport": "rugby",
    "start": "2026-12-06T20:05:00+00:00",
-   "state": "pre",
-   "title": "🏉 Toulon – Bordeaux Begles",
+   "state": "in",
+   "title": "🏉 🔴 Toulon 20–6 Bordeaux Begles",
    "uid": "espn-rugby-604436",
    "url": "https://www.espn.com/rugby/match/_/gameId/604436/league/270559"
   },
-  "hash": "8615ce60909932c5e587b988d54cd1b7778721ff",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "42414b77ca89cc7e0b142e4fd690bd9a9c112795",
+  "modified": "2026-12-06T21:56:03.158924+00:00",
+  "seq": 1,
   "sport": "rugby"
  },
  "espn-rugby-604437": {
@@ -2990,19 +2990,19 @@
  "ibu-BT2627SWRLCP02SMRL": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)",
+   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)\n\nPodium :\n🥇 🇳🇴 NORWAY\n🥈 🇳🇴 ULDAL M.\n🥉 🇳🇴 LAEGREID S.\n\n🇫🇷 Français :\n5e – FRANCE\n5e – CLAUDE Fabien\n5e – FILLON MAILLET Q.",
    "duration_min": 60,
    "location": "Biathlon Stadium Hochfilzen",
    "sport": "biathlon",
    "start": "2026-12-06T13:15:00+00:00",
-   "state": "in",
-   "title": "🎿 🔴 Hommes 4x7.5km Relais – Hochfilzen",
+   "state": "post",
+   "title": "🎿 Hommes 4x7.5km Relais – Hochfilzen · 🥇 🇳🇴 NORWAY",
    "uid": "ibu-BT2627SWRLCP02SMRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP02SMRL"
   },
-  "hash": "c9a24bc4526ddc9a9ee735579b2aa32519a5368e",
-  "modified": "2026-12-06T13:38:17.410732+00:00",
-  "seq": 1,
+  "hash": "cd009e27d0a253f370b00c75bcbb7c62dbc4234a",
+  "modified": "2026-12-06T21:56:03.158924+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP02SMSP": {
