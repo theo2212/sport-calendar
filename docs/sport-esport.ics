@@ -1,0 +1,137 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//theo2212//sport-calendar//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Esport
+X-WR-TIMEZONE:Europe/Paris
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+X-APPLE-CALENDAR-COLOR:#00ACC1
+BEGIN:VEVENT
+UID:lq-counterstrike-1796294700-team_vitalit-astralis@sport-calendar
+DTSTAMP:20261207T033848Z
+LAST-MODIFIED:20261207T033426Z
+SEQUENCE:0
+DTSTART:20261203T104500Z
+DTEND:20261203T134500Z
+SUMMARY:🎮 [CS2] Team Vitality 2–0 Astralis ✅
+DESCRIPTION:🏆 PGL Major Singapore 2026\nRound 2 - Bo3\n\n🔗 https://
+ liquipedia.net/counterstrike/
+URL:https://liquipedia.net/counterstrike/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lq-counterstrike-1796365800-natus_vincer-team_vitalit@sport-calendar
+DTSTAMP:20261207T033848Z
+LAST-MODIFIED:20261207T033426Z
+SEQUENCE:0
+DTSTART:20261204T063000Z
+DTEND:20261204T093000Z
+SUMMARY:🎮 [CS2] Natus Vincere 1–2 Team Vitality ✅
+DESCRIPTION:🏆 PGL Major Singapore 2026\nRound 3 - Bo3\n\n🔗 https://
+ liquipedia.net/counterstrike/
+URL:https://liquipedia.net/counterstrike/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lq-callofduty-1796410800-paris_gentle-huntsmen@sport-calendar
+DTSTAMP:20261207T033848Z
+LAST-MODIFIED:20261207T033426Z
+SEQUENCE:0
+DTSTART:20261204T190000Z
+DTEND:20261204T220000Z
+SUMMARY:🎮 [CoD] Paris Gentle Mates 3–1 Huntsmen ✅
+DESCRIPTION:🏆 CDL '27 Kickoff Classic\nGroup A - Bo5\n\n🔗 https://l
+ iquipedia.net/callofduty/
+URL:https://liquipedia.net/callofduty/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lq-counterstrike-1796450400-ninjas_in_py-team_vitalit@sport-calendar
+DTSTAMP:20261207T033848Z
+LAST-MODIFIED:20261207T033426Z
+SEQUENCE:0
+DTSTART:20261205T060000Z
+DTEND:20261205T090000Z
+SUMMARY:🎮 [CS2] Ninjas in Pyjamas 0–2 Team Vitality ✅
+DESCRIPTION:🏆 PGL Major Singapore 2026\nRound 4 - Bo3\n\n🔗 https://
+ liquipedia.net/counterstrike/
+URL:https://liquipedia.net/counterstrike/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lq-callofduty-1796497200-paris_gentle-houston_empi@sport-calendar
+DTSTAMP:20261207T033848Z
+LAST-MODIFIED:20261207T033426Z
+SEQUENCE:0
+DTSTART:20261205T190000Z
+DTEND:20261205T220000Z
+SUMMARY:🎮 [CoD] Paris Gentle Mates 1–3 Houston Empire ❌
+DESCRIPTION:🏆 CDL '27 Kickoff Classic\nGroup A - Bo5\n\n🔗 https://l
+ iquipedia.net/callofduty/
+URL:https://liquipedia.net/callofduty/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lq-callofduty-1796583600-paris_gentle-huntsmen@sport-calendar
+DTSTAMP:20261207T033848Z
+LAST-MODIFIED:20261207T033426Z
+SEQUENCE:0
+DTSTART:20261206T190000Z
+DTEND:20261206T220000Z
+SUMMARY:🎮 [CoD] Paris Gentle Mates 3–0 Huntsmen ✅
+DESCRIPTION:🏆 CDL '27 Kickoff Classic\nGroup A - Bo5\n\n🔗 https://l
+ iquipedia.net/callofduty/
+URL:https://liquipedia.net/callofduty/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lq-rocketleague-1796846400-gentle_mates-a_determiner@sport-calendar
+DTSTAMP:20261207T033848Z
+LAST-MODIFIED:20261207T033426Z
+SEQUENCE:0
+DTSTART:20261209T200000Z
+DTEND:20261209T230000Z
+SUMMARY:🎮 [RL] Gentle Mates – À déterminer
+DESCRIPTION:🏆 RLCS 2027 - Kick-Off\n\n🔗 https://liquipedia.net/rock
+ etleague/
+URL:https://liquipedia.net/rocketleague/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lq-counterstrike-1796979600-the_one-team_vitalit@sport-calendar
+DTSTAMP:20261207T033848Z
+LAST-MODIFIED:20261207T033426Z
+SEQUENCE:0
+DTSTART:20261211T090000Z
+DTEND:20261211T120000Z
+SUMMARY:🎮 [CS2] The One – Team Vitality
+DESCRIPTION:🏆 PGL Major Singapore 2026\nBo3\n\n🔗 https://liquipedia
+ .net/counterstrike/
+URL:https://liquipedia.net/counterstrike/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lq-counterstrike-1796979600-team_vitalit-the_one@sport-calendar
+DTSTAMP:20261207T033848Z
+LAST-MODIFIED:20261207T033426Z
+SEQUENCE:0
+DTSTART:20261211T090000Z
+DTEND:20261211T120000Z
+SUMMARY:🎮 [CS2] Team Vitality – The One
+DESCRIPTION:🏆 PGL Major Singapore 2026\nBo3\n\n🔗 https://liquipedia
+ .net/counterstrike/
+URL:https://liquipedia.net/counterstrike/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

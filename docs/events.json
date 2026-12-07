@@ -17,24 +17,6 @@
   "seq": 0,
   "sport": "basket"
  },
- "espn-basket-401909295": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Regular Season\nStatut : Final",
-   "duration_min": 150,
-   "location": "Golden 1 Center, Sacramento",
-   "sport": "basket",
-   "start": "2026-11-07T03:00:00+00:00",
-   "state": "post",
-   "title": "🏀 Kings 109–124 Spurs ✅",
-   "uid": "espn-basket-401909295",
-   "url": "https://www.espn.com/nba/game/_/gameId/401909295/spurs-kings"
-  },
-  "hash": "07c867bd90e9f9dfa67b9c957fd61b071966d560",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
-  "sport": "basket"
- },
  "espn-basket-401909302": {
   "event": {
    "all_day": false,
@@ -2126,19 +2108,19 @@
  "espn-rugby-604436": {
   "event": {
    "all_day": false,
-   "description": "🏆 Top 14\nStatut : Second Half",
+   "description": "🏆 Top 14\nStatut : FT",
    "duration_min": 120,
    "location": "Stade Mayol, Toulon",
    "sport": "rugby",
    "start": "2026-12-06T20:05:00+00:00",
-   "state": "in",
-   "title": "🏉 🔴 Toulon 20–6 Bordeaux Begles",
+   "state": "post",
+   "title": "🏉 Toulon 20–6 Bordeaux Begles ❌",
    "uid": "espn-rugby-604436",
    "url": "https://www.espn.com/rugby/match/_/gameId/604436/league/270559"
   },
-  "hash": "42414b77ca89cc7e0b142e4fd690bd9a9c112795",
-  "modified": "2026-12-06T21:56:03.158924+00:00",
-  "seq": 1,
+  "hash": "e0af3182a930a1fe24b3d97b655a109a18c471d4",
+  "modified": "2026-12-07T03:34:26.896900+00:00",
+  "seq": 2,
   "sport": "rugby"
  },
  "espn-rugby-604437": {
@@ -2642,6 +2624,42 @@
   },
   "hash": "893c8592b7054c0de82e86f53e2be875a1a1e7c8",
   "modified": "2026-11-30T03:30:01.055896+00:00",
+  "seq": 0,
+  "sport": "rugby"
+ },
+ "espn-rugby-604536": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Top 14\n⏰ Horaire à confirmer",
+   "duration_min": 120,
+   "location": "Stade Aime Giral, Perpignan",
+   "sport": "rugby",
+   "start": "2027-06-05T00:00:00+00:00",
+   "state": "pre",
+   "title": "🏉 Perpignan – Stade Toulousain",
+   "uid": "espn-rugby-604536",
+   "url": "https://www.espn.com/rugby/match/_/gameId/604536/league/270559"
+  },
+  "hash": "d998862c9e779d116235deb63b3bbfa498ebf064",
+  "modified": "2026-12-07T03:34:26.896900+00:00",
+  "seq": 0,
+  "sport": "rugby"
+ },
+ "espn-rugby-604537": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Top 14\n⏰ Horaire à confirmer",
+   "duration_min": 120,
+   "location": "Stade Chaban-Delmas, Bordeaux",
+   "sport": "rugby",
+   "start": "2027-06-05T00:00:00+00:00",
+   "state": "pre",
+   "title": "🏉 Bordeaux Begles – Castres Olympique",
+   "uid": "espn-rugby-604537",
+   "url": "https://www.espn.com/rugby/match/_/gameId/604537/league/270559"
+  },
+  "hash": "24e2fbe475a89d665b77008f065f5162fb5b2923",
+  "modified": "2026-12-07T03:34:26.896900+00:00",
   "seq": 0,
   "sport": "rugby"
  },
@@ -3905,6 +3923,168 @@
   "seq": 0,
   "sport": "biathlon"
  },
+ "lq-callofduty-1796410800-paris_gentle-huntsmen": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-04T19:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Paris Gentle Mates 3–1 Huntsmen ✅",
+   "uid": "lq-callofduty-1796410800-paris_gentle-huntsmen",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "5d2658d5d80b7c077e84ff045016e22f741f03f2",
+  "modified": "2026-12-07T03:34:26.896900+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1796497200-paris_gentle-houston_empi": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-05T19:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Paris Gentle Mates 1–3 Houston Empire ❌",
+   "uid": "lq-callofduty-1796497200-paris_gentle-houston_empi",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "7ab3c912a9a5fbc8112a87e76fd92516337083ef",
+  "modified": "2026-12-07T03:34:26.896900+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1796583600-paris_gentle-huntsmen": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-06T19:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Paris Gentle Mates 3–0 Huntsmen ✅",
+   "uid": "lq-callofduty-1796583600-paris_gentle-huntsmen",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "69b9d27ea42e3d78e5ebf1dd5acd81d8ddb60202",
+  "modified": "2026-12-07T03:34:26.896900+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-counterstrike-1796294700-team_vitalit-astralis": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nRound 2 - Bo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-03T10:45:00+00:00",
+   "state": "post",
+   "title": "🎮 [CS2] Team Vitality 2–0 Astralis ✅",
+   "uid": "lq-counterstrike-1796294700-team_vitalit-astralis",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "481c5cdd9397927d88d4adcd28e5069b68612995",
+  "modified": "2026-12-07T03:34:26.896900+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-counterstrike-1796365800-natus_vincer-team_vitalit": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nRound 3 - Bo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-04T06:30:00+00:00",
+   "state": "post",
+   "title": "🎮 [CS2] Natus Vincere 1–2 Team Vitality ✅",
+   "uid": "lq-counterstrike-1796365800-natus_vincer-team_vitalit",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "3dd38603db01ddbaeef0497864e26f0227d74210",
+  "modified": "2026-12-07T03:34:26.896900+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-counterstrike-1796450400-ninjas_in_py-team_vitalit": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nRound 4 - Bo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-05T06:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CS2] Ninjas in Pyjamas 0–2 Team Vitality ✅",
+   "uid": "lq-counterstrike-1796450400-ninjas_in_py-team_vitalit",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "0a8a53f409dd247c9b5ea7da4625899a334e9e2d",
+  "modified": "2026-12-07T03:34:26.896900+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-counterstrike-1796979600-team_vitalit-the_one": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nBo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-11T09:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CS2] Team Vitality – The One",
+   "uid": "lq-counterstrike-1796979600-team_vitalit-the_one",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "c159d0d25384524fa00491e58f76687bb0a8b69e",
+  "modified": "2026-12-07T03:34:26.896900+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-counterstrike-1796979600-the_one-team_vitalit": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nBo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-11T09:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CS2] The One – Team Vitality",
+   "uid": "lq-counterstrike-1796979600-the_one-team_vitalit",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "612b107c62340267809a036dcb2bbc64a83e1b53",
+  "modified": "2026-12-07T03:34:26.896900+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-rocketleague-1796846400-gentle_mates-a_determiner": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 RLCS 2027 - Kick-Off",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-09T20:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [RL] Gentle Mates – À déterminer",
+   "uid": "lq-rocketleague-1796846400-gentle_mates-a_determiner",
+   "url": "https://liquipedia.net/rocketleague/"
+  },
+  "hash": "ec8d65b794667783786c1c7693d94ce80ce5f453",
+  "modified": "2026-12-07T03:34:26.896900+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
  "pdc-516967": {
   "event": {
    "all_day": false,
@@ -4031,22 +4211,22 @@
   "seq": 0,
   "sport": "hand"
  },
- "tsdb-2626010": {
+ "tsdb-2626024": {
   "event": {
    "all_day": false,
    "description": "🏆 EHF Champions League\nJournée 0",
    "duration_min": 90,
    "location": "Stade Pierre-de-Coubertin Paris",
    "sport": "hand",
-   "start": "2026-11-26T19:45:00+00:00",
-   "state": "post",
-   "title": "🤾 Paris Saint-Germain Handball 29–29 Wisła Płock 🤝",
-   "uid": "tsdb-2626010",
+   "start": "2026-12-10T19:45:00+00:00",
+   "state": "pre",
+   "title": "🤾 Paris Saint-Germain Handball – Veszprém KC",
+   "uid": "tsdb-2626024",
    "url": ""
   },
-  "hash": "9da2805a64a99defe0c4a2a27322f51cd71cc10e",
-  "modified": "2026-12-03T07:43:02.522105+00:00",
-  "seq": 1,
+  "hash": "a7894f99483d32449882c72a1f3fc2d767e6a45a",
+  "modified": "2026-12-07T03:34:26.896900+00:00",
+  "seq": 0,
   "sport": "hand"
  },
  "tsdb-2631027": {

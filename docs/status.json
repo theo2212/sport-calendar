@@ -17,11 +17,11 @@
   "par_equipe": {
    "Spurs": {
     "trouve": "San Antonio Spurs (id 24, nba)",
-    "matchs": 74
+    "matchs": 73
    }
   },
   "ok": true,
-  "nb_evenements": 74
+  "nb_evenements": 73
  },
  "rugby": {
   "ligues": {
@@ -58,10 +58,10 @@
   },
   "par_equipe": {
    "Toulouse": {
-    "matchs": 20
+    "matchs": 21
    },
    "Bordeaux": {
-    "matchs": 19
+    "matchs": 20
    },
    "France": {
     "matchs": 0
@@ -76,7 +76,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 41
+  "nb_evenements": 43
  },
  "hand": {
   "equipes": {
@@ -105,36 +105,28 @@
  "esport": {
   "jeux": {
    "callofduty": {
-    "erreurs": [
-     "Liquipedia:Matches: https://liquipedia.net/callofduty/api.php -> HTTP 429",
-     "Gentle_Mates: https://liquipedia.net/callofduty/api.php -> HTTP 429"
-    ],
-    "matchs_suivis": 0
+    "cartes_Liquipedia:Matches": 51,
+    "cartes_Gentle_Mates": 0,
+    "matchs_suivis": 3
    },
    "rocketleague": {
-    "erreurs": [
-     "Liquipedia:Matches: https://liquipedia.net/rocketleague/api.php -> HTTP 429",
-     "Gentle_Mates: https://liquipedia.net/rocketleague/api.php -> HTTP 429"
-    ],
-    "matchs_suivis": 0
+    "cartes_Liquipedia:Matches": 71,
+    "cartes_Gentle_Mates": 1,
+    "matchs_suivis": 2
    },
    "valorant": {
-    "erreurs": [
-     "Liquipedia:Matches: https://liquipedia.net/valorant/api.php -> HTTP 429",
-     "Gentle_Mates: https://liquipedia.net/valorant/api.php -> HTTP 429"
-    ],
+    "cartes_Liquipedia:Matches": 86,
+    "cartes_Gentle_Mates": 0,
     "matchs_suivis": 0
    },
    "counterstrike": {
-    "erreurs": [
-     "Liquipedia:Matches: https://liquipedia.net/counterstrike/api.php -> HTTP 429",
-     "Vitality: https://liquipedia.net/counterstrike/api.php -> HTTP 429"
-    ],
-    "matchs_suivis": 0
+    "cartes_Liquipedia:Matches": 67,
+    "cartes_Vitality": 1,
+    "matchs_suivis": 5
    }
   },
   "ok": true,
-  "nb_evenements": 0
+  "nb_evenements": 9
  },
  "biathlon": {
   "saison": "2627",
@@ -163,14 +155,15 @@
   "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-06T21:56:03.158924+00:00",
-  "total": 226,
+  "genere_le": "2026-12-07T03:34:26.896900+00:00",
+  "total": 236,
   "par_sport": {
    "foot": 34,
-   "basket": 74,
-   "rugby": 41,
+   "basket": 73,
+   "rugby": 43,
    "hand": 3,
    "flechettes": 4,
+   "esport": 9,
    "biathlon": 70
   },
   "sources_en_panne": []
