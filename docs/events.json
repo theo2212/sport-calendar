@@ -2051,24 +2051,6 @@
   "seq": 0,
   "sport": "rugby"
  },
- "espn-rugby-604423": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Top 14\nStatut : FT",
-   "duration_min": 120,
-   "location": "Stade Ernest-Wallon, Toulouse",
-   "sport": "rugby",
-   "start": "2026-11-07T13:30:00+00:00",
-   "state": "post",
-   "title": "🏉 Stade Toulousain 28–18 Clermont Auvergne ✅",
-   "uid": "espn-rugby-604423",
-   "url": "https://www.espn.com/rugby/match/_/gameId/604423/league/270559"
-  },
-  "hash": "995e8eef58e4e04c5fc8d0a42c7fad7d313ef86f",
-  "modified": "2026-11-22T03:08:13.177273+00:00",
-  "seq": 0,
-  "sport": "rugby"
- },
  "espn-rugby-604425": {
   "event": {
    "all_day": false,
@@ -3974,6 +3956,24 @@
   },
   "hash": "69b9d27ea42e3d78e5ebf1dd5acd81d8ddb60202",
   "modified": "2026-12-07T03:34:26.896900+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1797015600-toronto_koi-paris_gentle": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Kickoff Classic\nPlayoffs - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-11T19:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CoD] Toronto KOI – Paris Gentle Mates",
+   "uid": "lq-callofduty-1797015600-toronto_koi-paris_gentle",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "b506c1e9c9fb3fa549311b66f6f5038a36055fc3",
+  "modified": "2026-12-07T15:37:02.035537+00:00",
   "seq": 0,
   "sport": "esport"
  },

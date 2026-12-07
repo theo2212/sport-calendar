@@ -58,7 +58,7 @@
   },
   "par_equipe": {
    "Toulouse": {
-    "matchs": 21
+    "matchs": 20
    },
    "Bordeaux": {
     "matchs": 20
@@ -76,7 +76,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 43
+  "nb_evenements": 42
  },
  "hand": {
   "equipes": {
@@ -105,9 +105,9 @@
  "esport": {
   "jeux": {
    "callofduty": {
-    "cartes_Liquipedia:Matches": 51,
+    "cartes_Liquipedia:Matches": 64,
     "cartes_Gentle_Mates": 0,
-    "matchs_suivis": 3
+    "matchs_suivis": 4
    },
    "rocketleague": {
     "cartes_Liquipedia:Matches": 71,
@@ -115,7 +115,7 @@
     "matchs_suivis": 2
    },
    "valorant": {
-    "cartes_Liquipedia:Matches": 86,
+    "cartes_Liquipedia:Matches": 83,
     "cartes_Gentle_Mates": 0,
     "matchs_suivis": 0
    },
@@ -126,7 +126,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 9
+  "nb_evenements": 10
  },
  "biathlon": {
   "saison": "2627",
@@ -155,15 +155,15 @@
   "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-07T03:34:26.896900+00:00",
+  "genere_le": "2026-12-07T15:37:02.035537+00:00",
   "total": 236,
   "par_sport": {
    "foot": 34,
    "basket": 73,
-   "rugby": 43,
+   "rugby": 42,
    "hand": 3,
    "flechettes": 4,
-   "esport": 9,
+   "esport": 10,
    "biathlon": 70
   },
   "sources_en_panne": []
