@@ -107,24 +107,6 @@
   "seq": 0,
   "sport": "basket"
  },
- "espn-basket-401909944": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Regular Season\nStatut : Final",
-   "duration_min": 150,
-   "location": "Moda Center, Portland",
-   "sport": "basket",
-   "start": "2026-11-08T03:00:00+00:00",
-   "state": "post",
-   "title": "🏀 Trail Blazers 103–125 Spurs ✅",
-   "uid": "espn-basket-401909944",
-   "url": "https://www.espn.com/nba/game/_/gameId/401909944/spurs-trail-blazers"
-  },
-  "hash": "7d6e4c3d68b27db446860edf40259087e519e630",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
-  "sport": "basket"
- },
  "espn-basket-401909958": {
   "event": {
    "all_day": false,
@@ -2198,37 +2180,37 @@
  "espn-rugby-604452": {
   "event": {
    "all_day": false,
-   "description": "🏆 Top 14\n⏰ Horaire à confirmer",
+   "description": "🏆 Top 14",
    "duration_min": 120,
    "location": "Stade Jean Dauger, Bayonne",
    "sport": "rugby",
-   "start": "2027-01-02T00:00:00+00:00",
+   "start": "2027-01-02T20:00:00+00:00",
    "state": "pre",
    "title": "🏉 Bayonne – Stade Toulousain",
    "uid": "espn-rugby-604452",
    "url": "https://www.espn.com/rugby/match/_/gameId/604452/league/270559"
   },
-  "hash": "92419c119dd0ca58f55a1c3773ec5c271cfc5b66",
-  "modified": "2026-11-22T03:08:13.177273+00:00",
-  "seq": 0,
+  "hash": "a2bea27f353201fb7f70c3e6ca009d3b811fe196",
+  "modified": "2026-12-08T05:07:35.559811+00:00",
+  "seq": 1,
   "sport": "rugby"
  },
  "espn-rugby-604453": {
   "event": {
    "all_day": false,
-   "description": "🏆 Top 14\n⏰ Horaire à confirmer",
+   "description": "🏆 Top 14",
    "duration_min": 120,
    "location": "Stade Chaban-Delmas, Bordeaux",
    "sport": "rugby",
-   "start": "2027-01-02T00:00:00+00:00",
+   "start": "2027-01-02T15:35:00+00:00",
    "state": "pre",
    "title": "🏉 Bordeaux Begles – Perpignan",
    "uid": "espn-rugby-604453",
    "url": "https://www.espn.com/rugby/match/_/gameId/604453/league/270559"
   },
-  "hash": "d010178b616401190a70c807649d0de082319b47",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "9635d2d69188900045a9c36021be974459f8c968",
+  "modified": "2026-12-08T05:07:35.559811+00:00",
+  "seq": 1,
   "sport": "rugby"
  },
  "espn-rugby-604463": {
@@ -3974,24 +3956,6 @@
   },
   "hash": "b506c1e9c9fb3fa549311b66f6f5038a36055fc3",
   "modified": "2026-12-07T15:37:02.035537+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-counterstrike-1796294700-team_vitalit-astralis": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 PGL Major Singapore 2026\nRound 2 - Bo3",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-03T10:45:00+00:00",
-   "state": "post",
-   "title": "🎮 [CS2] Team Vitality 2–0 Astralis ✅",
-   "uid": "lq-counterstrike-1796294700-team_vitalit-astralis",
-   "url": "https://liquipedia.net/counterstrike/"
-  },
-  "hash": "481c5cdd9397927d88d4adcd28e5069b68612995",
-  "modified": "2026-12-07T03:34:26.896900+00:00",
   "seq": 0,
   "sport": "esport"
  },

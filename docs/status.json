@@ -17,18 +17,18 @@
   "par_equipe": {
    "Spurs": {
     "trouve": "San Antonio Spurs (id 24, nba)",
-    "matchs": 73
+    "matchs": 72
    }
   },
   "ok": true,
-  "nb_evenements": 73
+  "nb_evenements": 72
  },
  "rugby": {
   "ligues": {
    "270559": {
     "requetes": 91,
     "erreurs": 0,
-    "matchs_vus": 127
+    "matchs_vus": 121
    },
    "271937": {
     "requetes": 94,
@@ -120,13 +120,13 @@
     "matchs_suivis": 0
    },
    "counterstrike": {
-    "cartes_Liquipedia:Matches": 67,
+    "cartes_Liquipedia:Matches": 66,
     "cartes_Vitality": 1,
-    "matchs_suivis": 5
+    "matchs_suivis": 4
    }
   },
   "ok": true,
-  "nb_evenements": 10
+  "nb_evenements": 9
  },
  "biathlon": {
   "saison": "2627",
@@ -155,15 +155,15 @@
   "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-07T15:37:02.035537+00:00",
-  "total": 236,
+  "genere_le": "2026-12-08T05:07:35.559811+00:00",
+  "total": 234,
   "par_sport": {
    "foot": 34,
-   "basket": 73,
+   "basket": 72,
    "rugby": 42,
    "hand": 3,
    "flechettes": 4,
-   "esport": 10,
+   "esport": 9,
    "biathlon": 70
   },
   "sources_en_panne": []
