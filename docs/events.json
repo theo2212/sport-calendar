@@ -2015,24 +2015,6 @@
   "seq": 0,
   "sport": "rugby"
  },
- "espn-rugby-604417": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Top 14\nStatut : FT",
-   "duration_min": 120,
-   "location": "Stade de la Beaujoire, Nantes",
-   "sport": "rugby",
-   "start": "2026-11-08T14:00:00+00:00",
-   "state": "post",
-   "title": "🏉 Vannes 23–14 Bordeaux Begles ❌",
-   "uid": "espn-rugby-604417",
-   "url": "https://www.espn.com/rugby/match/_/gameId/604417/league/270559"
-  },
-  "hash": "cb625833db3e1494488d3155ff2b2e4bca009071",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
-  "sport": "rugby"
- },
  "espn-rugby-604425": {
   "event": {
    "all_day": false,

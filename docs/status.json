@@ -61,7 +61,7 @@
     "matchs": 20
    },
    "Bordeaux": {
-    "matchs": 20
+    "matchs": 19
    },
    "France": {
     "matchs": 0
@@ -76,7 +76,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 42
+  "nb_evenements": 41
  },
  "hand": {
   "equipes": {
@@ -115,7 +115,7 @@
     "matchs_suivis": 2
    },
    "valorant": {
-    "cartes_Liquipedia:Matches": 83,
+    "cartes_Liquipedia:Matches": 79,
     "cartes_Gentle_Mates": 0,
     "matchs_suivis": 0
    },
@@ -155,12 +155,12 @@
   "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-08T05:07:35.559811+00:00",
-  "total": 234,
+  "genere_le": "2026-12-08T18:41:51.168200+00:00",
+  "total": 233,
   "par_sport": {
    "foot": 34,
    "basket": 72,
-   "rugby": 42,
+   "rugby": 41,
    "hand": 3,
    "flechettes": 4,
    "esport": 9,
