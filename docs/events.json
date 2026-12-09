@@ -1288,11 +1288,11 @@
    "state": "pre",
    "title": "🏀 Grizzlies – Spurs",
    "uid": "espn-basket-401937080",
-   "url": "https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies"
+   "url": "https://www.espn.com/nba/game?gameId=401937080"
   },
-  "hash": "92fff9408eb43b657a64cfac156d671a92fd46af",
-  "modified": "2026-12-06T13:38:17.410732+00:00",
-  "seq": 1,
+  "hash": "b4469ec22577a16461cab51485be49b1cdfe649f",
+  "modified": "2026-12-09T04:51:45.378656+00:00",
+  "seq": 2,
   "sport": "basket"
  },
  "espn-foot-401861151": {
@@ -1761,24 +1761,6 @@
   "hash": "cc27c445cc61309ff2951801adbbf37527ce09ec",
   "modified": "2026-11-23T02:53:19.283864+00:00",
   "seq": 2,
-  "sport": "foot"
- },
- "espn-foot-401876404": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 French Ligue 1\nStatut : Full Time",
-   "duration_min": 120,
-   "location": "Stade Bollaert-Delelis, Lens",
-   "sport": "foot",
-   "start": "2026-11-08T19:45:00+00:00",
-   "state": "post",
-   "title": "⚽ Lens 1–2 Marseille ✅",
-   "uid": "espn-foot-401876404",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401876404/marseille-lens"
-  },
-  "hash": "47f43fbf2b500aec3246e5f1a142d2054840f380",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
   "sport": "foot"
  },
  "espn-foot-401915429": {

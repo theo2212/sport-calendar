@@ -3,7 +3,7 @@
   "par_equipe": {
    "Marseille": {
     "trouve": "Marseille (id 176, fra.1)",
-    "matchs": 30
+    "matchs": 29
    },
    "France": {
     "trouve": "France (id 478, uefa.nations)",
@@ -11,7 +11,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 34
+  "nb_evenements": 33
  },
  "basket": {
   "par_equipe": {
@@ -26,32 +26,32 @@
  "rugby": {
   "ligues": {
    "270559": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
-    "matchs_vus": 121
+    "matchs_vus": 119
    },
    "271937": {
-    "requetes": 94,
+    "requetes": 93,
     "erreurs": 0,
     "matchs_vus": 36
    },
    "272073": {
-    "requetes": 94,
+    "requetes": 93,
     "erreurs": 0,
     "matchs_vus": 27
    },
    "180659": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
     "matchs_vus": 0
    },
    "289234": {
-    "requetes": 93,
+    "requetes": 92,
     "erreurs": 0,
     "matchs_vus": 2
    },
    "164205": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
     "matchs_vus": 0
    }
@@ -110,17 +110,17 @@
     "matchs_suivis": 4
    },
    "rocketleague": {
-    "cartes_Liquipedia:Matches": 71,
+    "cartes_Liquipedia:Matches": 80,
     "cartes_Gentle_Mates": 1,
     "matchs_suivis": 2
    },
    "valorant": {
-    "cartes_Liquipedia:Matches": 79,
+    "cartes_Liquipedia:Matches": 73,
     "cartes_Gentle_Mates": 0,
     "matchs_suivis": 0
    },
    "counterstrike": {
-    "cartes_Liquipedia:Matches": 66,
+    "cartes_Liquipedia:Matches": 64,
     "cartes_Vitality": 1,
     "matchs_suivis": 4
    }
@@ -155,10 +155,10 @@
   "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-08T18:41:51.168200+00:00",
-  "total": 233,
+  "genere_le": "2026-12-09T04:51:45.378656+00:00",
+  "total": 232,
   "par_sport": {
-   "foot": 34,
+   "foot": 33,
    "basket": 72,
    "rugby": 41,
    "hand": 3,
