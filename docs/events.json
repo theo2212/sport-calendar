@@ -89,6 +89,24 @@
   "seq": 1,
   "sport": "basket"
  },
+ "espn-basket-401909456": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Regular Season",
+   "duration_min": 150,
+   "location": "Hinkle Fieldhouse, Indianapolis",
+   "sport": "basket",
+   "start": "2026-12-12T01:00:00+00:00",
+   "state": "pre",
+   "title": "🏀 Celtics – Spurs",
+   "uid": "espn-basket-401909456",
+   "url": "https://www.espn.com/nba/game/_/gameId/401909456/spurs-celtics"
+  },
+  "hash": "6b7c9a29c0a78c0a512f9607f8bee9b16eac643e",
+  "modified": "2026-12-09T21:16:33.894672+00:00",
+  "seq": 0,
+  "sport": "basket"
+ },
  "espn-basket-401909479": {
   "event": {
    "all_day": false,
@@ -1280,19 +1298,19 @@
  "espn-basket-401937080": {
   "event": {
    "all_day": false,
-   "description": "🏆 Regular Season",
+   "description": "🏆 Regular Season\nStatut : Final",
    "duration_min": 150,
    "location": "FedExForum, Memphis",
    "sport": "basket",
    "start": "2026-12-09T02:30:00+00:00",
-   "state": "pre",
-   "title": "🏀 Grizzlies – Spurs",
+   "state": "post",
+   "title": "🏀 Grizzlies 91–109 Spurs ✅",
    "uid": "espn-basket-401937080",
-   "url": "https://www.espn.com/nba/game?gameId=401937080"
+   "url": "https://www.espn.com/nba/game/_/gameId/401937080/spurs-grizzlies"
   },
-  "hash": "b4469ec22577a16461cab51485be49b1cdfe649f",
-  "modified": "2026-12-09T04:51:45.378656+00:00",
-  "seq": 2,
+  "hash": "05e4ddc48d77a0eb279b24b6294e7492cc7c41c0",
+  "modified": "2026-12-09T21:16:33.894672+00:00",
+  "seq": 3,
   "sport": "basket"
  },
  "espn-foot-401861151": {
@@ -3028,7 +3046,7 @@
    "all_day": false,
    "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
    "duration_min": 60,
-   "location": "Le Grand-Bornand Biathlon Arena",
+   "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-13T13:45:00+00:00",
    "state": "pre",
@@ -3036,9 +3054,9 @@
    "uid": "ibu-BT2627SWRLCP03SMMS",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SMMS"
   },
-  "hash": "0942162727c4f454bce2fdd49cb71706094095b1",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "4eeee54251856a0e1c9c7492e994e997a8494218",
+  "modified": "2026-12-09T21:16:33.894672+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SMPU": {
@@ -3046,7 +3064,7 @@
    "all_day": false,
    "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
    "duration_min": 60,
-   "location": "Le Grand-Bornand Biathlon Arena",
+   "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-12T13:45:00+00:00",
    "state": "pre",
@@ -3054,9 +3072,9 @@
    "uid": "ibu-BT2627SWRLCP03SMPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SMPU"
   },
-  "hash": "2d0b367562dce3342b576d660a93e2951048b8ca",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "d23ed62eb8ed5c753dcee86e71a67a2a0d115e7e",
+  "modified": "2026-12-09T21:16:33.894672+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SMSP": {
@@ -3064,7 +3082,7 @@
    "all_day": false,
    "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
    "duration_min": 60,
-   "location": "Le Grand-Bornand Biathlon Arena",
+   "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-11T13:15:00+00:00",
    "state": "pre",
@@ -3072,9 +3090,9 @@
    "uid": "ibu-BT2627SWRLCP03SMSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SMSP"
   },
-  "hash": "f94d430be3949241a3b1e000527fa4e8d607078b",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "df2e72c375e4339e9e4563ec2f00ddc5bb3f4d27",
+  "modified": "2026-12-09T21:16:33.894672+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SWMS": {
@@ -3082,7 +3100,7 @@
    "all_day": false,
    "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
    "duration_min": 60,
-   "location": "Le Grand-Bornand Biathlon Arena",
+   "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-13T11:15:00+00:00",
    "state": "pre",
@@ -3090,9 +3108,9 @@
    "uid": "ibu-BT2627SWRLCP03SWMS",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SWMS"
   },
-  "hash": "31adf488053fc1f2def07af5d61ce9e4b41b3c9e",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "1cf3c516cc5fd8d8667e9b06f20f592d6b12a111",
+  "modified": "2026-12-09T21:16:33.894672+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SWPU": {
@@ -3100,7 +3118,7 @@
    "all_day": false,
    "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
    "duration_min": 60,
-   "location": "Le Grand-Bornand Biathlon Arena",
+   "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-12T11:15:00+00:00",
    "state": "pre",
@@ -3108,9 +3126,9 @@
    "uid": "ibu-BT2627SWRLCP03SWPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SWPU"
   },
-  "hash": "1d8a89a09d67794aa42e996837a7772fef69b5b2",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "22e9f19675564d39d2dca494243d42de7eb8a03f",
+  "modified": "2026-12-09T21:16:33.894672+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SWSP": {
@@ -3118,7 +3136,7 @@
    "all_day": false,
    "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
    "duration_min": 60,
-   "location": "Le Grand-Bornand Biathlon Arena",
+   "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-10T13:15:00+00:00",
    "state": "pre",
@@ -3126,9 +3144,9 @@
    "uid": "ibu-BT2627SWRLCP03SWSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SWSP"
   },
-  "hash": "dc65cbab37e564a4da1e3f96fc5b6af476f4a781",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "2b861dfaa1f16e2511c030423855ae4003f5d0d7",
+  "modified": "2026-12-09T21:16:33.894672+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP04SMRL": {
@@ -3995,21 +4013,39 @@
   "seq": 0,
   "sport": "esport"
  },
- "lq-rocketleague-1796846400-gentle_mates-a_determiner": {
+ "lq-rocketleague-1796846700-gentle_mates-pwr": {
   "event": {
    "all_day": false,
    "description": "🏆 RLCS 2027 - Kick-Off",
    "duration_min": 180,
    "location": "",
    "sport": "esport",
-   "start": "2026-12-09T20:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [RL] Gentle Mates – À déterminer",
-   "uid": "lq-rocketleague-1796846400-gentle_mates-a_determiner",
+   "start": "2026-12-09T20:05:00+00:00",
+   "state": "post",
+   "title": "🎮 [RL] Gentle Mates 3–0 PWR ✅",
+   "uid": "lq-rocketleague-1796846700-gentle_mates-pwr",
    "url": "https://liquipedia.net/rocketleague/"
   },
-  "hash": "ec8d65b794667783786c1c7693d94ce80ce5f453",
-  "modified": "2026-12-07T03:34:26.896900+00:00",
+  "hash": "e6d94f2afc9613d7941db5643bc33d73d251e78d",
+  "modified": "2026-12-09T21:16:33.894672+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-valorant-1797620400-gentle_mates-bbl_esports": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Project Blender: Phase 3\nBo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-18T19:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [Valo] Gentle Mates – BBL Esports",
+   "uid": "lq-valorant-1797620400-gentle_mates-bbl_esports",
+   "url": "https://liquipedia.net/valorant/"
+  },
+  "hash": "fa5ee3f89212829548212d180b826336e17ec509",
+  "modified": "2026-12-09T21:16:33.894672+00:00",
   "seq": 0,
   "sport": "esport"
  },
