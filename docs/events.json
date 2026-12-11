@@ -1802,19 +1802,19 @@
  "espn-foot-401915495": {
   "event": {
    "all_day": false,
-   "description": "🏆 UEFA Europa League",
+   "description": "🏆 UEFA Europa League\nStatut : Full Time",
    "duration_min": 120,
    "location": "Stade Vélodrome, Marseille",
    "sport": "foot",
    "start": "2026-12-10T17:45:00+00:00",
-   "state": "pre",
-   "title": "⚽ Marseille – Celta Vigo",
+   "state": "post",
+   "title": "⚽ Marseille 1–1 Celta Vigo 🤝",
    "uid": "espn-foot-401915495",
    "url": "https://www.espn.com/soccer/match/_/gameId/401915495/celta-vigo-marseille"
   },
-  "hash": "0f7341730957d9341a739691d506416f60acc047",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "1781b4419e0dfe7c88be2a2ae7496e5a1401b1ee",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 1,
   "sport": "foot"
  },
  "espn-foot-401915507": {
@@ -1840,7 +1840,7 @@
    "all_day": false,
    "description": "🏆 UEFA Nations League",
    "duration_min": 120,
-   "location": "",
+   "location": "Stade de France, Saint-Denis",
    "sport": "foot",
    "start": "2027-03-28T18:45:00+00:00",
    "state": "pre",
@@ -1848,9 +1848,9 @@
    "uid": "espn-foot-401936101",
    "url": "https://www.espn.com/soccer/match/_/gameId/401936101/spain-france"
   },
-  "hash": "261e68a61fdc5169714185c689e50b909ec22ff2",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "67f554691a0e80e899f8dbbe67cec43c12cfe72c",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 1,
   "sport": "foot"
  },
  "espn-foot-401936104": {
@@ -1858,7 +1858,7 @@
    "all_day": false,
    "description": "🏆 UEFA Nations League",
    "duration_min": 120,
-   "location": "",
+   "location": "Mestalla Stadium, Manises",
    "sport": "foot",
    "start": "2027-03-25T19:45:00+00:00",
    "state": "pre",
@@ -1866,9 +1866,9 @@
    "uid": "espn-foot-401936104",
    "url": "https://www.espn.com/soccer/match/_/gameId/401936104/france-spain"
   },
-  "hash": "28bb1cbfb6c0cc61edc5fceeb3eed8abca4f2b31",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "d12347e62cbbd9b4b1d6c65066b6cd07c4cdefe7",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 1,
   "sport": "foot"
  },
  "espn-foot-401937566": {
@@ -3116,19 +3116,19 @@
  "ibu-BT2627SWRLCP03SWSP": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
+   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)\n\nPodium :\n🥇 🇸🇪 OEBERG E.\n🥈 🇮🇹 VITTOZZI L.\n🥉 🇳🇴 KNOTTEN K.\n\n🇫🇷 Français :\n6e – MICHELON O.\n12e – GUIGONNAT G.\n15e – JEANMONNOT L.",
    "duration_min": 60,
    "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-10T13:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Femmes 7.5km Sprint – Le Grand Bornand",
+   "state": "post",
+   "title": "🎿 Femmes 7.5km Sprint – Le Grand Bornand · 🥇 🇸🇪 OEBERG E.",
    "uid": "ibu-BT2627SWRLCP03SWSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SWSP"
   },
-  "hash": "2b861dfaa1f16e2511c030423855ae4003f5d0d7",
-  "modified": "2026-12-09T21:16:33.894672+00:00",
-  "seq": 1,
+  "hash": "d430d7d02166cb85c313f06f1e36d582ee7b002c",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP04SMRL": {
@@ -3851,6 +3851,222 @@
   "seq": 0,
   "sport": "biathlon"
  },
+ "lq-callofduty-1796410800-paris_gentle-huntsmen": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-04T19:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Paris Gentle Mates 3–1 Huntsmen ✅",
+   "uid": "lq-callofduty-1796410800-paris_gentle-huntsmen",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "5d2658d5d80b7c077e84ff045016e22f741f03f2",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1796497200-paris_gentle-houston_empi": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-05T19:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Paris Gentle Mates 1–3 Houston Empire ❌",
+   "uid": "lq-callofduty-1796497200-paris_gentle-houston_empi",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "7ab3c912a9a5fbc8112a87e76fd92516337083ef",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1796583600-paris_gentle-huntsmen": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-06T19:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Paris Gentle Mates 3–0 Huntsmen ✅",
+   "uid": "lq-callofduty-1796583600-paris_gentle-huntsmen",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "69b9d27ea42e3d78e5ebf1dd5acd81d8ddb60202",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1797015600-toronto_koi-paris_gentle": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Kickoff Classic\nPlayoffs - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-11T19:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CoD] Toronto KOI – Paris Gentle Mates",
+   "uid": "lq-callofduty-1797015600-toronto_koi-paris_gentle",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "b506c1e9c9fb3fa549311b66f6f5038a36055fc3",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-counterstrike-1796450400-ninjas_in_py-team_vitalit": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nRound 4 - Bo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-05T06:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CS2] Ninjas in Pyjamas 0–2 Team Vitality ✅",
+   "uid": "lq-counterstrike-1796450400-ninjas_in_py-team_vitalit",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "0a8a53f409dd247c9b5ea7da4625899a334e9e2d",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-counterstrike-1796979600-team_vitalit-the_one": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nBo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-11T09:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CS2] Team Vitality – The One",
+   "uid": "lq-counterstrike-1796979600-team_vitalit-the_one",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "c159d0d25384524fa00491e58f76687bb0a8b69e",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-counterstrike-1796979600-the_one-team_vitalit": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 PGL Major Singapore 2026\nBo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-11T09:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CS2] The One – Team Vitality",
+   "uid": "lq-counterstrike-1796979600-the_one-team_vitalit",
+   "url": "https://liquipedia.net/counterstrike/"
+  },
+  "hash": "612b107c62340267809a036dcb2bbc64a83e1b53",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-rocketleague-1796846700-gentle_mates-pwr": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 RLCS 2027 - Kick-Off",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-09T20:05:00+00:00",
+   "state": "post",
+   "title": "🎮 [RL] Gentle Mates 3–0 PWR ✅",
+   "uid": "lq-rocketleague-1796846700-gentle_mates-pwr",
+   "url": "https://liquipedia.net/rocketleague/"
+  },
+  "hash": "e6d94f2afc9613d7941db5643bc33d73d251e78d",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-rocketleague-1796915400-gentle_mates-twisted_mind": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 RLCS 2027 - Kick-Off",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-10T15:10:00+00:00",
+   "state": "post",
+   "title": "🎮 [RL] Gentle Mates 3–2 Twisted Minds ✅",
+   "uid": "lq-rocketleague-1796915400-gentle_mates-twisted_mind",
+   "url": "https://liquipedia.net/rocketleague/"
+  },
+  "hash": "62541547e2fea3899ffd4b4d35256efa7a9c7db0",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-rocketleague-1797087600-gentle_mates-furia": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 RLCS 2027 - Kick-Off",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-12T15:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [RL] Gentle Mates – FURIA",
+   "uid": "lq-rocketleague-1797087600-gentle_mates-furia",
+   "url": "https://liquipedia.net/rocketleague/"
+  },
+  "hash": "248fd5be3e889c5e9dc517ea6cc6eefb41a73838",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-valorant-1797620400-bbl_esports-gentle_mates": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Project Blender: Phase 3\nBo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-18T19:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [Valo] BBL Esports – Gentle Mates",
+   "uid": "lq-valorant-1797620400-bbl_esports-gentle_mates",
+   "url": "https://liquipedia.net/valorant/"
+  },
+  "hash": "d25e6ef726ff4e57b2a003f2fe8b72df46fe4682",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-valorant-1797620400-gentle_mates-bbl_esports": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Project Blender: Phase 3\nBo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-18T19:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [Valo] Gentle Mates – BBL Esports",
+   "uid": "lq-valorant-1797620400-gentle_mates-bbl_esports",
+   "url": "https://liquipedia.net/valorant/"
+  },
+  "hash": "fa5ee3f89212829548212d180b826336e17ec509",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
  "pdc-516967": {
   "event": {
    "all_day": false,
@@ -3959,21 +4175,21 @@
   "seq": 0,
   "sport": "hand"
  },
- "tsdb-2602935": {
+ "tsdb-2602941": {
   "event": {
    "all_day": false,
-   "description": "🏆 French LNH Division 1\nJournée 13",
+   "description": "🏆 French LNH Division 1\nJournée 14",
    "duration_min": 90,
-   "location": "Stade Pierre-de-Coubertin Paris",
+   "location": "Le palais des sports de Beaulieu",
    "sport": "hand",
-   "start": "2026-12-06T16:00:00+00:00",
+   "start": "2026-12-13T16:00:00+00:00",
    "state": "pre",
-   "title": "🤾 Paris Saint-Germain Handball – Sélestat Alsace Handball",
-   "uid": "tsdb-2602935",
+   "title": "🤾 HBC Nantes – Paris Saint-Germain Handball",
+   "uid": "tsdb-2602941",
    "url": ""
   },
-  "hash": "f2ff18a25c7c1c6b9d7ea13838960db900c45f58",
-  "modified": "2026-12-04T06:51:55.327067+00:00",
+  "hash": "b03f492ea025db7fc5cb9796aa54589dd7532d2f",
+  "modified": "2026-12-11T05:57:42.278557+00:00",
   "seq": 0,
   "sport": "hand"
  },

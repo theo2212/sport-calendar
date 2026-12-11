@@ -105,36 +105,28 @@
  "esport": {
   "jeux": {
    "callofduty": {
-    "erreurs": [
-     "Liquipedia:Matches: https://liquipedia.net/callofduty/api.php -> HTTP 429",
-     "Gentle_Mates: https://liquipedia.net/callofduty/api.php -> HTTP 429"
-    ],
-    "matchs_suivis": 0
+    "cartes_Liquipedia:Matches": 64,
+    "cartes_Gentle_Mates": 0,
+    "matchs_suivis": 4
    },
    "rocketleague": {
-    "erreurs": [
-     "Liquipedia:Matches: https://liquipedia.net/rocketleague/api.php -> HTTP 429",
-     "Gentle_Mates: https://liquipedia.net/rocketleague/api.php -> HTTP 429"
-    ],
-    "matchs_suivis": 0
+    "cartes_Liquipedia:Matches": 56,
+    "cartes_Gentle_Mates": 1,
+    "matchs_suivis": 3
    },
    "valorant": {
-    "erreurs": [
-     "Liquipedia:Matches: https://liquipedia.net/valorant/api.php -> HTTP 429",
-     "Gentle_Mates: https://liquipedia.net/valorant/api.php -> HTTP 429"
-    ],
-    "matchs_suivis": 0
+    "cartes_Liquipedia:Matches": 90,
+    "cartes_Gentle_Mates": 1,
+    "matchs_suivis": 2
    },
    "counterstrike": {
-    "erreurs": [
-     "Liquipedia:Matches: https://liquipedia.net/counterstrike/api.php -> HTTP 429",
-     "Vitality: https://liquipedia.net/counterstrike/api.php -> HTTP 429"
-    ],
-    "matchs_suivis": 0
+    "cartes_Liquipedia:Matches": 61,
+    "cartes_Vitality": 1,
+    "matchs_suivis": 3
    }
   },
   "ok": true,
-  "nb_evenements": 0
+  "nb_evenements": 12
  },
  "biathlon": {
   "saison": "2627",
@@ -163,14 +155,15 @@
   "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-10T10:29:42.238266+00:00",
-  "total": 223,
+  "genere_le": "2026-12-11T05:57:42.278557+00:00",
+  "total": 235,
   "par_sport": {
    "foot": 33,
    "basket": 72,
    "rugby": 41,
    "hand": 3,
    "flechettes": 4,
+   "esport": 12,
    "biathlon": 70
   },
   "sources_en_panne": []
