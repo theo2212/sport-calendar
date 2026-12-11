@@ -3062,19 +3062,19 @@
  "ibu-BT2627SWRLCP03SMSP": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
+   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)\n\nPodium :\n🥇 🇸🇪 SAMUELSSON S.\n🥈 🇺🇸 WRIGHT C.\n🥉 🇸🇪 PONSILUOMA M.\n\n🇫🇷 Français :\n6e – PERROT E.\n12e – CLAUDE Fabien\n16e – LOMBARDOT O.",
    "duration_min": 60,
    "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-11T13:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Hommes 10km Sprint – Le Grand Bornand",
+   "state": "post",
+   "title": "🎿 Hommes 10km Sprint – Le Grand Bornand · 🥇 🇸🇪 SAMUELSSON S.",
    "uid": "ibu-BT2627SWRLCP03SMSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SMSP"
   },
-  "hash": "df2e72c375e4339e9e4563ec2f00ddc5bb3f4d27",
-  "modified": "2026-12-09T21:16:33.894672+00:00",
-  "seq": 1,
+  "hash": "a5a4fee7ccc7d628432d66cfac227a5606657aab",
+  "modified": "2026-12-11T23:42:35.390979+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SWMS": {
@@ -3941,24 +3941,6 @@
   "seq": 0,
   "sport": "esport"
  },
- "lq-counterstrike-1796979600-team_vitalit-the_one": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 PGL Major Singapore 2026\nBo3",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-11T09:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [CS2] Team Vitality – The One",
-   "uid": "lq-counterstrike-1796979600-team_vitalit-the_one",
-   "url": "https://liquipedia.net/counterstrike/"
-  },
-  "hash": "c159d0d25384524fa00491e58f76687bb0a8b69e",
-  "modified": "2026-12-11T05:57:42.278557+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
  "lq-counterstrike-1796979600-the_one-team_vitalit": {
   "event": {
    "all_day": false,
@@ -3967,14 +3949,14 @@
    "location": "",
    "sport": "esport",
    "start": "2026-12-11T09:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [CS2] The One – Team Vitality",
+   "state": "post",
+   "title": "🎮 [CS2] The One 2–0 Team Vitality ❌",
    "uid": "lq-counterstrike-1796979600-the_one-team_vitalit",
    "url": "https://liquipedia.net/counterstrike/"
   },
-  "hash": "612b107c62340267809a036dcb2bbc64a83e1b53",
-  "modified": "2026-12-11T05:57:42.278557+00:00",
-  "seq": 0,
+  "hash": "20d79b43904de02cce62a1f28a5e482d356d9abc",
+  "modified": "2026-12-11T23:42:35.390979+00:00",
+  "seq": 1,
   "sport": "esport"
  },
  "lq-rocketleague-1796846700-gentle_mates-pwr": {
@@ -4010,6 +3992,24 @@
   },
   "hash": "62541547e2fea3899ffd4b4d35256efa7a9c7db0",
   "modified": "2026-12-11T05:57:42.278557+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-rocketleague-1797087600-furia-gentle_mates": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 RLCS 2027 - Kick-Off",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-12T15:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [RL] FURIA – Gentle Mates",
+   "uid": "lq-rocketleague-1797087600-furia-gentle_mates",
+   "url": "https://liquipedia.net/rocketleague/"
+  },
+  "hash": "5e6b052d2f68a3823d1fdd4e3b111ca039edd084",
+  "modified": "2026-12-11T23:42:35.390979+00:00",
   "seq": 0,
   "sport": "esport"
  },
@@ -4128,15 +4128,33 @@
    "duration_min": 150,
    "location": "Alexandra Palace, London",
    "sport": "flechettes",
-   "start": "2026-12-11T21:15:00+00:00",
-   "state": "pre",
-   "title": "🎯 L. Littler – C. Kist",
+   "start": "2026-12-11T21:18:07+00:00",
+   "state": "post",
+   "title": "🎯 L. Littler 3–0 C. Kist ✅",
    "uid": "pdc-518512",
    "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship"
   },
-  "hash": "2b69fa2620bb1cc87324520d776ca4e88d38d573",
-  "modified": "2026-12-02T05:53:33.446435+00:00",
-  "seq": 1,
+  "hash": "159cd5fa8cc795cdb13b40e341a38e52683bb661",
+  "modified": "2026-12-11T23:42:35.390979+00:00",
+  "seq": 2,
+  "sport": "flechettes"
+ },
+ "pdc-518576": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 2026/27 World Championship",
+   "duration_min": 150,
+   "location": "Alexandra Palace, London",
+   "sport": "flechettes",
+   "start": "2026-12-20T12:30:00+00:00",
+   "state": "pre",
+   "title": "🎯 L. Littler – ",
+   "uid": "pdc-518576",
+   "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship"
+  },
+  "hash": "c33e7e6d14bcf55d38a344bfdc781614fbed80ec",
+  "modified": "2026-12-11T23:42:35.390979+00:00",
+  "seq": 0,
   "sport": "flechettes"
  },
  "tsdb-2465532": {
@@ -4201,14 +4219,14 @@
    "location": "Stade Pierre-de-Coubertin Paris",
    "sport": "hand",
    "start": "2026-12-10T19:45:00+00:00",
-   "state": "pre",
-   "title": "🤾 Paris Saint-Germain Handball – Veszprém KC",
+   "state": "post",
+   "title": "🤾 Paris Saint-Germain Handball 29–38 Veszprém KC ✅",
    "uid": "tsdb-2626024",
    "url": ""
   },
-  "hash": "a7894f99483d32449882c72a1f3fc2d767e6a45a",
-  "modified": "2026-12-07T03:34:26.896900+00:00",
-  "seq": 0,
+  "hash": "5adc301a9f3d0762c524a7a41e989c4ad211e23d",
+  "modified": "2026-12-11T23:42:35.390979+00:00",
+  "seq": 1,
   "sport": "hand"
  },
  "tsdb-2631027": {
