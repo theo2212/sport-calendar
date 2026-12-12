@@ -92,19 +92,19 @@
  "espn-basket-401909456": {
   "event": {
    "all_day": false,
-   "description": "🏆 Regular Season",
+   "description": "🏆 Regular Season\nStatut : Final",
    "duration_min": 150,
    "location": "Hinkle Fieldhouse, Indianapolis",
    "sport": "basket",
    "start": "2026-12-12T01:00:00+00:00",
-   "state": "pre",
-   "title": "🏀 Celtics – Spurs",
+   "state": "post",
+   "title": "🏀 Celtics 94–84 Spurs ❌",
    "uid": "espn-basket-401909456",
    "url": "https://www.espn.com/nba/game/_/gameId/401909456/spurs-celtics"
   },
-  "hash": "6b7c9a29c0a78c0a512f9607f8bee9b16eac643e",
-  "modified": "2026-12-09T21:16:33.894672+00:00",
-  "seq": 0,
+  "hash": "ed1dcec22e107c5160f932386029ba7d3544896c",
+  "modified": "2026-12-12T14:53:50.705472+00:00",
+  "seq": 1,
   "sport": "basket"
  },
  "espn-basket-401909479": {
@@ -121,24 +121,6 @@
    "url": "https://www.espn.com/nba/game/_/gameId/401909479/spurs-heat"
   },
   "hash": "486901d6838c335da173025ba4ab39526fcf8c89",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
-  "sport": "basket"
- },
- "espn-basket-401909969": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Regular Season\nStatut : Final",
-   "duration_min": 150,
-   "location": "United Center, Chicago",
-   "sport": "basket",
-   "start": "2026-11-12T01:00:00+00:00",
-   "state": "post",
-   "title": "🏀 Bulls 119–124 Spurs ✅",
-   "uid": "espn-basket-401909969",
-   "url": "https://www.espn.com/nba/game/_/gameId/401909969/spurs-bulls"
-  },
-  "hash": "ffb01215b314e79acc3537799b859f8724b41d5b",
   "modified": "2026-11-22T03:04:40.876568+00:00",
   "seq": 0,
   "sport": "basket"
@@ -1892,19 +1874,19 @@
  "espn-rugby-604260": {
   "event": {
    "all_day": false,
-   "description": "🏆 Champions Cup",
+   "description": "🏆 Champions Cup\nStatut : Second Half",
    "duration_min": 120,
    "location": "Ellis Park, Johannesburg",
    "sport": "rugby",
-   "start": "2026-12-12T13:00:00+00:00",
-   "state": "pre",
-   "title": "🏉 Lions – Stade Toulousain",
+   "start": "2026-12-12T13:20:00+00:00",
+   "state": "in",
+   "title": "🏉 🔴 Lions 0–21 Stade Toulousain",
    "uid": "espn-rugby-604260",
    "url": "https://www.espn.com/rugby/match/_/gameId/604260/league/271937"
   },
-  "hash": "c663af2600863b5b4559486a1f1592e9772e1f88",
-  "modified": "2026-11-22T03:08:13.177273+00:00",
-  "seq": 0,
+  "hash": "ed1339730ddf04568c36002259e70553baabb7ce",
+  "modified": "2026-12-12T14:53:50.705472+00:00",
+  "seq": 1,
   "sport": "rugby"
  },
  "espn-rugby-604268": {
@@ -3049,14 +3031,14 @@
    "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-12T13:45:00+00:00",
-   "state": "pre",
-   "title": "🎿 Hommes 12.5km Poursuite – Le Grand Bornand",
+   "state": "in",
+   "title": "🎿 🔴 Hommes 12.5km Poursuite – Le Grand Bornand",
    "uid": "ibu-BT2627SWRLCP03SMPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SMPU"
   },
-  "hash": "d23ed62eb8ed5c753dcee86e71a67a2a0d115e7e",
-  "modified": "2026-12-09T21:16:33.894672+00:00",
-  "seq": 1,
+  "hash": "0f5b7c7d8d3093cf6a063f7ce30d1f54e071aee0",
+  "modified": "2026-12-12T14:53:50.705472+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SMSP": {
@@ -3098,19 +3080,19 @@
  "ibu-BT2627SWRLCP03SWPU": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
+   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)\n\nPodium :\n🥇 🇳🇴 KIRKEEIDE M.\n🥈 🇸🇪 OEBERG E.\n🥉 🇫🇷 MICHELON O.\n\n🇫🇷 Français :\n3e – MICHELON O.\n5e – JEANMONNOT L.\n7e – SIMON J.",
    "duration_min": 60,
    "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-12T11:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Femmes 10km Poursuite – Le Grand Bornand",
+   "state": "post",
+   "title": "🎿 Femmes 10km Poursuite – Le Grand Bornand · 🥇 🇳🇴 KIRKEEIDE M.",
    "uid": "ibu-BT2627SWRLCP03SWPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SWPU"
   },
-  "hash": "22e9f19675564d39d2dca494243d42de7eb8a03f",
-  "modified": "2026-12-09T21:16:33.894672+00:00",
-  "seq": 1,
+  "hash": "4a24da829ebb1d3958e550b539dc67bdd2da4d37",
+  "modified": "2026-12-12T14:53:50.705472+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SWSP": {
@@ -3851,24 +3833,6 @@
   "seq": 0,
   "sport": "biathlon"
  },
- "lq-callofduty-1796410800-paris_gentle-huntsmen": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 CDL '27 Kickoff Classic\nGroup A - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-04T19:00:00+00:00",
-   "state": "post",
-   "title": "🎮 [CoD] Paris Gentle Mates 3–1 Huntsmen ✅",
-   "uid": "lq-callofduty-1796410800-paris_gentle-huntsmen",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "5d2658d5d80b7c077e84ff045016e22f741f03f2",
-  "modified": "2026-12-11T05:57:42.278557+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
  "lq-callofduty-1796497200-paris_gentle-houston_empi": {
   "event": {
    "all_day": false,
@@ -3913,13 +3877,157 @@
    "location": "",
    "sport": "esport",
    "start": "2026-12-11T19:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [CoD] Toronto KOI – Paris Gentle Mates",
+   "state": "post",
+   "title": "🎮 [CoD] Toronto KOI 3–0 Paris Gentle Mates ❌",
    "uid": "lq-callofduty-1797015600-toronto_koi-paris_gentle",
    "url": "https://liquipedia.net/callofduty/"
   },
-  "hash": "b506c1e9c9fb3fa549311b66f6f5038a36055fc3",
-  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "hash": "8db658741f4fcd8af0957ed86517e94617e09fed",
+  "modified": "2026-12-12T14:53:50.705472+00:00",
+  "seq": 1,
+  "sport": "esport"
+ },
+ "lq-callofduty-1797102000-paris_gentle-los_angeles_": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Kickoff Classic\nPlayoffs - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-12T19:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CoD] Paris Gentle Mates – Los Angeles Thieves",
+   "uid": "lq-callofduty-1797102000-paris_gentle-los_angeles_",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "51f3168d745748a53df35e428adfa37475d08ed5",
+  "modified": "2026-12-12T14:53:50.705472+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1800039600-paris_gentle-faze_vegas": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '26 Major 1 Qual.\nWeek 1 - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2027-01-15T19:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CoD] Paris Gentle Mates – FaZe Vegas",
+   "uid": "lq-callofduty-1800039600-paris_gentle-faze_vegas",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "21a1042db0a31e07a5f85e6f798bae1d13e5cc8c",
+  "modified": "2026-12-12T14:53:50.705472+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1800136800-paris_gentle-carolina_roy": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '26 Major 1 Qual.\nWeek 1 - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2027-01-16T22:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CoD] Paris Gentle Mates – Carolina Royal Ravens",
+   "uid": "lq-callofduty-1800136800-paris_gentle-carolina_roy",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "f37d8256fb86cc312071b0be8fc8c21095eb5cea",
+  "modified": "2026-12-12T14:53:50.705472+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1800817200-paris_gentle-los_angeles_": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '26 Major 1 Qual.\nWeek 2 - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2027-01-24T19:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CoD] Paris Gentle Mates – Los Angeles Thieves",
+   "uid": "lq-callofduty-1800817200-paris_gentle-los_angeles_",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "25b999a6e1a3cb434f351dbfb147baa9bd5406e9",
+  "modified": "2026-12-12T14:53:50.705472+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1801249200-paris_gentle-optic_texas": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '26 Major 1 Qual.\nWeek 3 - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2027-01-29T19:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CoD] Paris Gentle Mates – OpTic Texas",
+   "uid": "lq-callofduty-1801249200-paris_gentle-optic_texas",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "1d98622676500e5c3470c61f8ed21ea919201d71",
+  "modified": "2026-12-12T14:53:50.705472+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1801422000-paris_gentle-m80_boston": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '26 Major 1 Qual.\nWeek 3 - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2027-01-31T19:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CoD] Paris Gentle Mates – M80 Boston",
+   "uid": "lq-callofduty-1801422000-paris_gentle-m80_boston",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "49a9e5a3692c1ce0f668be8ce926861c801744f5",
+  "modified": "2026-12-12T14:53:50.705472+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1801859400-paris_gentle-miami_hereti": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '26 Major 1 Qual.\nWeek 4 - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2027-02-05T20:30:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CoD] Paris Gentle Mates – Miami Heretics",
+   "uid": "lq-callofduty-1801859400-paris_gentle-miami_hereti",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "24b1ab4ae25ab3c0e1c5d4fa192cfffa3b8fd53e",
+  "modified": "2026-12-12T14:53:50.705472+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1801940400-vancouver_su-paris_gentle": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '26 Major 1 Qual.\nWeek 4 - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2027-02-06T19:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CoD] Vancouver Surge – Paris Gentle Mates",
+   "uid": "lq-callofduty-1801940400-vancouver_su-paris_gentle",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "dab5b56b1f43c681c3f48522256eced6a2b59b16",
+  "modified": "2026-12-12T14:53:50.705472+00:00",
   "seq": 0,
   "sport": "esport"
  },
