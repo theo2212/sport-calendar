@@ -1277,24 +1277,6 @@
   "seq": 3,
   "sport": "basket"
  },
- "espn-foot-401861151": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 UEFA Nations League\nStatut : Full Time",
-   "duration_min": 120,
-   "location": "San Siro, Milano",
-   "sport": "foot",
-   "start": "2026-11-12T19:45:00+00:00",
-   "state": "post",
-   "title": "⚽ Italy 3–1 France ❌",
-   "uid": "espn-foot-401861151",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401861151/france-italy"
-  },
-  "hash": "d6906219ecbdf76454a4a6ca4ca1e9a4f92e3731",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
-  "sport": "foot"
- },
  "espn-foot-401861177": {
   "event": {
    "all_day": false,
@@ -1874,19 +1856,19 @@
  "espn-rugby-604260": {
   "event": {
    "all_day": false,
-   "description": "🏆 Champions Cup\nStatut : Second Half",
+   "description": "🏆 Champions Cup\nStatut : FT",
    "duration_min": 120,
    "location": "Ellis Park, Johannesburg",
    "sport": "rugby",
    "start": "2026-12-12T13:20:00+00:00",
-   "state": "in",
-   "title": "🏉 🔴 Lions 0–21 Stade Toulousain",
+   "state": "post",
+   "title": "🏉 Lions 7–28 Stade Toulousain ✅",
    "uid": "espn-rugby-604260",
    "url": "https://www.espn.com/rugby/match/_/gameId/604260/league/271937"
   },
-  "hash": "ed1339730ddf04568c36002259e70553baabb7ce",
-  "modified": "2026-12-12T14:53:50.705472+00:00",
-  "seq": 1,
+  "hash": "3c0dcdf6417c1d22095bbc2e99118f2c65678cde",
+  "modified": "2026-12-13T06:29:14.253570+00:00",
+  "seq": 2,
   "sport": "rugby"
  },
  "espn-rugby-604268": {
@@ -3026,19 +3008,19 @@
  "ibu-BT2627SWRLCP03SMPU": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
+   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)\n\nPodium :\n🥇 🇳🇴 LAEGREID S.\n🥈 🇮🇹 GIACOMEL T.\n🥉 🇸🇪 SAMUELSSON S.\n\n🇫🇷 Français :\n4e – PERROT E.\n10e – LOMBARDOT O.\n12e – CLAUDE E.",
    "duration_min": 60,
    "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-12T13:45:00+00:00",
-   "state": "in",
-   "title": "🎿 🔴 Hommes 12.5km Poursuite – Le Grand Bornand",
+   "state": "post",
+   "title": "🎿 Hommes 12.5km Poursuite – Le Grand Bornand · 🥇 🇳🇴 LAEGREID S.",
    "uid": "ibu-BT2627SWRLCP03SMPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SMPU"
   },
-  "hash": "0f5b7c7d8d3093cf6a063f7ce30d1f54e071aee0",
-  "modified": "2026-12-12T14:53:50.705472+00:00",
-  "seq": 2,
+  "hash": "f7b42abd9c08151a1098087a91fb9c799b40d17c",
+  "modified": "2026-12-13T06:29:14.253570+00:00",
+  "seq": 3,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SMSP": {
@@ -4111,31 +4093,49 @@
    "location": "",
    "sport": "esport",
    "start": "2026-12-12T15:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [RL] FURIA – Gentle Mates",
+   "state": "post",
+   "title": "🎮 [RL] FURIA 0–4 Gentle Mates ✅",
    "uid": "lq-rocketleague-1797087600-furia-gentle_mates",
    "url": "https://liquipedia.net/rocketleague/"
   },
-  "hash": "5e6b052d2f68a3823d1fdd4e3b111ca039edd084",
-  "modified": "2026-12-11T23:42:35.390979+00:00",
-  "seq": 0,
+  "hash": "15c95b4182f7dd0854c499f4a1cbefa854772b07",
+  "modified": "2026-12-13T06:29:14.253570+00:00",
+  "seq": 1,
   "sport": "esport"
  },
- "lq-rocketleague-1797087600-gentle_mates-furia": {
+ "lq-rocketleague-1797107100-gen.g_mobil1-gentle_mates": {
   "event": {
    "all_day": false,
    "description": "🏆 RLCS 2027 - Kick-Off",
    "duration_min": 180,
    "location": "",
    "sport": "esport",
-   "start": "2026-12-12T15:00:00+00:00",
+   "start": "2026-12-12T20:25:00+00:00",
    "state": "pre",
-   "title": "🎮 [RL] Gentle Mates – FURIA",
-   "uid": "lq-rocketleague-1797087600-gentle_mates-furia",
+   "title": "🎮 [RL] Gen.G Mobil1 Racing – Gentle Mates",
+   "uid": "lq-rocketleague-1797107100-gen.g_mobil1-gentle_mates",
    "url": "https://liquipedia.net/rocketleague/"
   },
-  "hash": "248fd5be3e889c5e9dc517ea6cc6eefb41a73838",
-  "modified": "2026-12-11T05:57:42.278557+00:00",
+  "hash": "c0791c188fae5184b3f359b032505837715f6e1f",
+  "modified": "2026-12-13T06:29:14.253570+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-rocketleague-1797192000-gentle_mates-a_determiner": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 RLCS 2027 - Kick-Off",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-13T20:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [RL] Gentle Mates – À déterminer",
+   "uid": "lq-rocketleague-1797192000-gentle_mates-a_determiner",
+   "url": "https://liquipedia.net/rocketleague/"
+  },
+  "hash": "84344a44987cb26fd0acf16ecbc38a2b2a44d6d5",
+  "modified": "2026-12-13T06:29:14.253570+00:00",
   "seq": 0,
   "sport": "esport"
  },
@@ -4256,13 +4256,13 @@
    "sport": "flechettes",
    "start": "2026-12-20T12:30:00+00:00",
    "state": "pre",
-   "title": "🎯 L. Littler – ",
+   "title": "🎯 L. Littler – A. Sevada",
    "uid": "pdc-518576",
    "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship"
   },
-  "hash": "c33e7e6d14bcf55d38a344bfdc781614fbed80ec",
-  "modified": "2026-12-11T23:42:35.390979+00:00",
-  "seq": 0,
+  "hash": "c9cf0234d8d17582ee1839a26e09a6cf4f79c327",
+  "modified": "2026-12-13T06:29:14.253570+00:00",
+  "seq": 1,
   "sport": "flechettes"
  },
  "tsdb-2465532": {

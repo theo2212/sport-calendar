@@ -7,11 +7,11 @@
    },
    "France": {
     "trouve": "France (id 478, uefa.nations)",
-    "matchs": 4
+    "matchs": 3
    }
   },
   "ok": true,
-  "nb_evenements": 33
+  "nb_evenements": 32
  },
  "basket": {
   "par_equipe": {
@@ -26,32 +26,32 @@
  "rugby": {
   "ligues": {
    "270559": {
-    "requetes": 90,
+    "requetes": 91,
     "erreurs": 0,
     "matchs_vus": 119
    },
    "271937": {
-    "requetes": 93,
+    "requetes": 94,
     "erreurs": 0,
     "matchs_vus": 36
    },
    "272073": {
-    "requetes": 93,
+    "requetes": 94,
     "erreurs": 0,
     "matchs_vus": 27
    },
    "180659": {
-    "requetes": 90,
+    "requetes": 91,
     "erreurs": 0,
     "matchs_vus": 0
    },
    "289234": {
-    "requetes": 91,
+    "requetes": 92,
     "erreurs": 0,
     "matchs_vus": 2
    },
    "164205": {
-    "requetes": 90,
+    "requetes": 91,
     "erreurs": 0,
     "matchs_vus": 0
    }
@@ -112,21 +112,21 @@
    "rocketleague": {
     "cartes_Liquipedia:Matches": 100,
     "cartes_Gentle_Mates": 1,
-    "matchs_suivis": 4
+    "matchs_suivis": 5
    },
    "valorant": {
-    "cartes_Liquipedia:Matches": 73,
+    "cartes_Liquipedia:Matches": 68,
     "cartes_Gentle_Mates": 1,
     "matchs_suivis": 2
    },
    "counterstrike": {
-    "cartes_Liquipedia:Matches": 64,
+    "cartes_Liquipedia:Matches": 63,
     "cartes_Vitality": 0,
     "matchs_suivis": 2
    }
   },
   "ok": true,
-  "nb_evenements": 19
+  "nb_evenements": 20
  },
  "biathlon": {
   "saison": "2627",
@@ -155,15 +155,15 @@
   "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-12T14:53:50.705472+00:00",
+  "genere_le": "2026-12-13T06:29:14.253570+00:00",
   "total": 242,
   "par_sport": {
-   "foot": 33,
+   "foot": 32,
    "basket": 71,
    "rugby": 41,
    "hand": 3,
    "flechettes": 5,
-   "esport": 19,
+   "esport": 20,
    "biathlon": 70
   },
   "sources_en_panne": []
