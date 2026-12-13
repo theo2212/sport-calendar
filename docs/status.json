@@ -105,28 +105,28 @@
  "esport": {
   "jeux": {
    "callofduty": {
-    "cartes_Liquipedia:Matches": 100,
+    "cartes_Liquipedia:Matches": 96,
     "cartes_Gentle_Mates": 0,
-    "matchs_suivis": 11
+    "matchs_suivis": 13
    },
    "rocketleague": {
     "cartes_Liquipedia:Matches": 100,
-    "cartes_Gentle_Mates": 1,
+    "cartes_Gentle_Mates": 0,
     "matchs_suivis": 5
    },
    "valorant": {
-    "cartes_Liquipedia:Matches": 68,
+    "cartes_Liquipedia:Matches": 66,
     "cartes_Gentle_Mates": 1,
     "matchs_suivis": 2
    },
    "counterstrike": {
-    "cartes_Liquipedia:Matches": 63,
+    "cartes_Liquipedia:Matches": 68,
     "cartes_Vitality": 0,
     "matchs_suivis": 2
    }
   },
   "ok": true,
-  "nb_evenements": 20
+  "nb_evenements": 22
  },
  "biathlon": {
   "saison": "2627",
@@ -155,15 +155,15 @@
   "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-13T06:29:14.253570+00:00",
-  "total": 242,
+  "genere_le": "2026-12-13T23:52:42.538299+00:00",
+  "total": 244,
   "par_sport": {
    "foot": 32,
    "basket": 71,
    "rugby": 41,
    "hand": 3,
    "flechettes": 5,
-   "esport": 20,
+   "esport": 22,
    "biathlon": 70
   },
   "sources_en_panne": []
