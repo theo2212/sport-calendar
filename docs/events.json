@@ -3895,13 +3895,49 @@
    "location": "",
    "sport": "esport",
    "start": "2026-12-13T19:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [CoD] OpTic Texas – Paris Gentle Mates",
+   "state": "post",
+   "title": "🎮 [CoD] OpTic Texas 1–3 Paris Gentle Mates ✅",
    "uid": "lq-callofduty-1797188400-optic_texas-paris_gentle",
    "url": "https://liquipedia.net/callofduty/"
   },
-  "hash": "3cb55d88fc1428891ff12f1fa70de4d6f19be369",
-  "modified": "2026-12-13T23:52:42.538299+00:00",
+  "hash": "79e0e8bb54da30674e6459453aec6d73c6fc0ed1",
+  "modified": "2026-12-15T12:46:55.064095+00:00",
+  "seq": 1,
+  "sport": "esport"
+ },
+ "lq-callofduty-1797199200-toronto_koi-paris_gentle": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Kickoff Classic\nPlayoffs - Bo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-13T22:00:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] Toronto KOI 2–3 Paris Gentle Mates ✅",
+   "uid": "lq-callofduty-1797199200-toronto_koi-paris_gentle",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "b6f5bca3305d3ce2caf923994fe3ee29d167eda7",
+  "modified": "2026-12-15T12:46:55.064095+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-callofduty-1797204600-faze_vegas-paris_gentle": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Kickoff Classic\nPlayoffs - Bo7",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-13T23:30:00+00:00",
+   "state": "post",
+   "title": "🎮 [CoD] FaZe Vegas 4–1 Paris Gentle Mates ❌",
+   "uid": "lq-callofduty-1797204600-faze_vegas-paris_gentle",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "835dc095caad82c0f923a940d742921f0a0f19f5",
+  "modified": "2026-12-15T12:46:55.064095+00:00",
   "seq": 0,
   "sport": "esport"
  },
@@ -4031,24 +4067,6 @@
   "seq": 1,
   "sport": "esport"
  },
- "lq-counterstrike-1796450400-ninjas_in_py-team_vitalit": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 PGL Major Singapore 2026\nRound 4 - Bo3",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2026-12-05T06:00:00+00:00",
-   "state": "post",
-   "title": "🎮 [CS2] Ninjas in Pyjamas 0–2 Team Vitality ✅",
-   "uid": "lq-counterstrike-1796450400-ninjas_in_py-team_vitalit",
-   "url": "https://liquipedia.net/counterstrike/"
-  },
-  "hash": "0a8a53f409dd247c9b5ea7da4625899a334e9e2d",
-  "modified": "2026-12-11T05:57:42.278557+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
  "lq-counterstrike-1796979600-the_one-team_vitalit": {
   "event": {
    "all_day": false,
@@ -4139,21 +4157,21 @@
   "seq": 1,
   "sport": "esport"
  },
- "lq-rocketleague-1797192000-gentle_mates-a_determiner": {
+ "lq-rocketleague-1797195000-gentle_mates-twisted_mind": {
   "event": {
    "all_day": false,
    "description": "🏆 RLCS 2027 - Kick-Off",
    "duration_min": 180,
    "location": "",
    "sport": "esport",
-   "start": "2026-12-13T20:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [RL] Gentle Mates – À déterminer",
-   "uid": "lq-rocketleague-1797192000-gentle_mates-a_determiner",
+   "start": "2026-12-13T20:50:00+00:00",
+   "state": "post",
+   "title": "🎮 [RL] Gentle Mates 4–1 Twisted Minds ✅",
+   "uid": "lq-rocketleague-1797195000-gentle_mates-twisted_mind",
    "url": "https://liquipedia.net/rocketleague/"
   },
-  "hash": "84344a44987cb26fd0acf16ecbc38a2b2a44d6d5",
-  "modified": "2026-12-13T06:29:14.253570+00:00",
+  "hash": "9ec4de1e254587e916ef260f19f89074b3b50c07",
+  "modified": "2026-12-15T12:46:55.064095+00:00",
   "seq": 0,
   "sport": "esport"
  },
@@ -4192,24 +4210,6 @@
   "modified": "2026-12-11T05:57:42.278557+00:00",
   "seq": 0,
   "sport": "esport"
- },
- "pdc-516967": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 2026 Grand Slam of Darts",
-   "duration_min": 150,
-   "location": "Aldersley Leisure Village, Wolverhampton",
-   "sport": "flechettes",
-   "start": "2026-11-14T21:45:06+00:00",
-   "state": "post",
-   "title": "🎯 L. Littler 5–2 B. Greaves ✅",
-   "uid": "pdc-516967",
-   "url": "https://www.pdc.tv/tournaments/mr-vegas-grand-slam-of-darts"
-  },
-  "hash": "09037d8feacccb1f741c38c6425f2e418b46d229",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
-  "sport": "flechettes"
  },
  "pdc-516968": {
   "event": {
