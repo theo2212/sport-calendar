@@ -107,24 +107,6 @@
   "seq": 0,
   "sport": "basket"
  },
- "espn-basket-401909988": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Regular Season\nStatut : Final",
-   "duration_min": 150,
-   "location": "Delta Center, Salt Lake City",
-   "sport": "basket",
-   "start": "2026-11-15T22:00:00+00:00",
-   "state": "post",
-   "title": "🏀 Jazz 102–110 Spurs ✅",
-   "uid": "espn-basket-401909988",
-   "url": "https://www.espn.com/nba/game/_/gameId/401909988/spurs-jazz"
-  },
-  "hash": "b8540d1dcdf1aae1252b1958e8a38d2026e3eaf6",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
-  "sport": "basket"
- },
  "espn-basket-401910004": {
   "event": {
    "all_day": false,
@@ -272,19 +254,19 @@
  "espn-basket-401910115": {
   "event": {
    "all_day": false,
-   "description": "🏆 Regular Season",
+   "description": "🏆 Regular Season\nStatut : Final",
    "duration_min": 150,
    "location": "Rocket Arena, Cleveland",
    "sport": "basket",
    "start": "2026-12-16T01:00:00+00:00",
-   "state": "pre",
-   "title": "🏀 Cavaliers – Spurs",
+   "state": "post",
+   "title": "🏀 Cavaliers 113–117 Spurs ✅",
    "uid": "espn-basket-401910115",
    "url": "https://www.espn.com/nba/game/_/gameId/401910115/spurs-cavaliers"
   },
-  "hash": "ee7b16c534151da060dde354870a9b13db9e7284",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "3c1df548ec4f003ee9c99e8526d0caf1ec29d320",
+  "modified": "2026-12-16T07:00:34.530110+00:00",
+  "seq": 1,
   "sport": "basket"
  },
  "espn-basket-401910123": {
@@ -1258,24 +1240,6 @@
   "modified": "2026-12-09T21:16:33.894672+00:00",
   "seq": 3,
   "sport": "basket"
- },
- "espn-foot-401861177": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 UEFA Nations League\nStatut : Full Time",
-   "duration_min": 120,
-   "location": "Stade Atlantique, Bordeaux",
-   "sport": "foot",
-   "start": "2026-11-15T19:45:00+00:00",
-   "state": "post",
-   "title": "⚽ France 2–1 Türkiye ✅",
-   "uid": "espn-foot-401861177",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401861177/turkiye-france"
-  },
-  "hash": "7b0378d9cc8ba2940cd46818de514262de40946c",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
-  "sport": "foot"
  },
  "espn-foot-401876192": {
   "event": {

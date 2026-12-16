@@ -7,51 +7,51 @@
    },
    "France": {
     "trouve": "France (id 478, uefa.nations)",
-    "matchs": 3
+    "matchs": 2
    }
   },
   "ok": true,
-  "nb_evenements": 32
+  "nb_evenements": 31
  },
  "basket": {
   "par_equipe": {
    "Spurs": {
     "trouve": "San Antonio Spurs (id 24, nba)",
-    "matchs": 70
+    "matchs": 69
    }
   },
   "ok": true,
-  "nb_evenements": 70
+  "nb_evenements": 69
  },
  "rugby": {
   "ligues": {
    "270559": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
     "matchs_vus": 119
    },
    "271937": {
-    "requetes": 94,
+    "requetes": 93,
     "erreurs": 0,
     "matchs_vus": 36
    },
    "272073": {
-    "requetes": 94,
+    "requetes": 93,
     "erreurs": 0,
     "matchs_vus": 27
    },
    "180659": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
     "matchs_vus": 0
    },
    "289234": {
-    "requetes": 92,
+    "requetes": 91,
     "erreurs": 0,
     "matchs_vus": 2
    },
    "164205": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
     "matchs_vus": 0
    }
@@ -155,11 +155,11 @@
   "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-15T12:46:55.064095+00:00",
-  "total": 243,
+  "genere_le": "2026-12-16T07:00:34.530110+00:00",
+  "total": 241,
   "par_sport": {
-   "foot": 32,
-   "basket": 70,
+   "foot": 31,
+   "basket": 69,
    "rugby": 41,
    "hand": 3,
    "flechettes": 4,
