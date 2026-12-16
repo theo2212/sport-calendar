@@ -4175,6 +4175,42 @@
   "seq": 0,
   "sport": "esport"
  },
+ "lq-valorant-1799942400-gentle_mates-mix_my_miks": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 VCT EMEA Kickoff\nBo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2027-01-14T16:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [Valo] Gentle Mates – Mix My Miks",
+   "uid": "lq-valorant-1799942400-gentle_mates-mix_my_miks",
+   "url": "https://liquipedia.net/valorant/"
+  },
+  "hash": "9a9ddd44b6bb7cffccf96a178bc89f94b6cd62cd",
+  "modified": "2026-12-16T18:59:06.124749+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-valorant-1799942400-mix_my_miks-gentle_mates": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 VCT EMEA Kickoff\nBo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2027-01-14T16:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [Valo] Mix My Miks – Gentle Mates",
+   "uid": "lq-valorant-1799942400-mix_my_miks-gentle_mates",
+   "url": "https://liquipedia.net/valorant/"
+  },
+  "hash": "147b86343661c9ae2371e499f49a9a8010f16122",
+  "modified": "2026-12-16T18:59:06.124749+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
  "pdc-516968": {
   "event": {
    "all_day": false,
