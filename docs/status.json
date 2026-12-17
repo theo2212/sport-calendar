@@ -96,37 +96,45 @@
   "joueurs": {
    "Luke Littler": {
     "trouve": "Luke Littler (id 40676)",
-    "matchs": 4
+    "matchs": 3
    }
   },
   "ok": true,
-  "nb_evenements": 4
+  "nb_evenements": 3
  },
  "esport": {
   "jeux": {
    "callofduty": {
-    "cartes_Liquipedia:Matches": 92,
-    "cartes_Gentle_Mates": 0,
-    "matchs_suivis": 15
+    "erreurs": [
+     "Liquipedia:Matches: https://liquipedia.net/callofduty/api.php -> ConnectionError: HTTPSConnectionPool(host='liquipedia.net', port=443): Max retries exceeded with url: /callofduty/api.php?action=parse&",
+     "Gentle_Mates: https://liquipedia.net/callofduty/api.php -> ConnectionError: HTTPSConnectionPool(host='liquipedia.net', port=443): Max retries exceeded with url: /callofduty/api.php?action=parse&page=G"
+    ],
+    "matchs_suivis": 0
    },
    "rocketleague": {
-    "cartes_Liquipedia:Matches": 100,
-    "cartes_Gentle_Mates": 0,
-    "matchs_suivis": 5
+    "erreurs": [
+     "Liquipedia:Matches: https://liquipedia.net/rocketleague/api.php -> ConnectionError: HTTPSConnectionPool(host='liquipedia.net', port=443): Max retries exceeded with url: /rocketleague/api.php?action=pa",
+     "Gentle_Mates: https://liquipedia.net/rocketleague/api.php -> ConnectionError: HTTPSConnectionPool(host='liquipedia.net', port=443): Max retries exceeded with url: /rocketleague/api.php?action=parse&pa"
+    ],
+    "matchs_suivis": 0
    },
    "valorant": {
-    "cartes_Liquipedia:Matches": 100,
-    "cartes_Gentle_Mates": 2,
-    "matchs_suivis": 4
+    "erreurs": [
+     "Liquipedia:Matches: https://liquipedia.net/valorant/api.php -> ConnectionError: HTTPSConnectionPool(host='liquipedia.net', port=443): Max retries exceeded with url: /valorant/api.php?action=parse&page",
+     "Gentle_Mates: https://liquipedia.net/valorant/api.php -> ConnectionError: HTTPSConnectionPool(host='liquipedia.net', port=443): Max retries exceeded with url: /valorant/api.php?action=parse&page=Gentl"
+    ],
+    "matchs_suivis": 0
    },
    "counterstrike": {
-    "cartes_Liquipedia:Matches": 65,
-    "cartes_Vitality": 0,
-    "matchs_suivis": 1
+    "erreurs": [
+     "Liquipedia:Matches: https://liquipedia.net/counterstrike/api.php -> ConnectionError: HTTPSConnectionPool(host='liquipedia.net', port=443): Max retries exceeded with url: /counterstrike/api.php?action=",
+     "Vitality: https://liquipedia.net/counterstrike/api.php -> ConnectionError: HTTPSConnectionPool(host='liquipedia.net', port=443): Max retries exceeded with url: /counterstrike/api.php?action=parse&page"
+    ],
+    "matchs_suivis": 0
    }
   },
   "ok": true,
-  "nb_evenements": 25
+  "nb_evenements": 0
  },
  "biathlon": {
   "saison": "2627",
@@ -155,15 +163,14 @@
   "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-16T18:59:06.124749+00:00",
-  "total": 243,
+  "genere_le": "2026-12-17T01:26:44.134300+00:00",
+  "total": 217,
   "par_sport": {
    "foot": 31,
    "basket": 69,
    "rugby": 41,
    "hand": 3,
-   "flechettes": 4,
-   "esport": 25,
+   "flechettes": 3,
    "biathlon": 70
   },
   "sources_en_panne": []
