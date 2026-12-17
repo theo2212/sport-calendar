@@ -3905,6 +3905,24 @@
   "seq": 0,
   "sport": "esport"
  },
+ "lq-callofduty-1799532000-paris_gentle-a_determiner": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 CDL '27 Stage 1 Minor 2\nBo5",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2027-01-09T22:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [CoD] Paris Gentle Mates – À déterminer",
+   "uid": "lq-callofduty-1799532000-paris_gentle-a_determiner",
+   "url": "https://liquipedia.net/callofduty/"
+  },
+  "hash": "2c4b4798e3e2140a41951e677a0be10a6b36b6a6",
+  "modified": "2026-12-17T16:40:08.212714+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
  "lq-callofduty-1800039600-paris_gentle-faze_vegas": {
   "event": {
    "all_day": false,
@@ -4009,24 +4027,6 @@
    "url": "https://liquipedia.net/callofduty/"
   },
   "hash": "2085f3e1219d4fe247bd175faed5907d0407edda",
-  "modified": "2026-12-17T08:33:08.052172+00:00",
-  "seq": 0,
-  "sport": "esport"
- },
- "lq-callofduty-1801940400-vancouver_su-paris_gentle": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 CDL '27 Major 1 Qual.\nWeek 4 - Bo5",
-   "duration_min": 180,
-   "location": "",
-   "sport": "esport",
-   "start": "2027-02-06T19:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [CoD] Vancouver Surge – Paris Gentle Mates",
-   "uid": "lq-callofduty-1801940400-vancouver_su-paris_gentle",
-   "url": "https://liquipedia.net/callofduty/"
-  },
-  "hash": "9c6a5bffe7f17c92b108284375310be878c5e789",
   "modified": "2026-12-17T08:33:08.052172+00:00",
   "seq": 0,
   "sport": "esport"

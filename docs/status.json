@@ -105,7 +105,7 @@
  "esport": {
   "jeux": {
    "callofduty": {
-    "cartes_Liquipedia:Matches": 92,
+    "cartes_Liquipedia:Matches": 100,
     "cartes_Gentle_Mates": 0,
     "matchs_suivis": 15
    },
@@ -155,7 +155,7 @@
   "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-17T08:33:08.052172+00:00",
+  "genere_le": "2026-12-17T16:40:08.212714+00:00",
   "total": 242,
   "par_sport": {
    "foot": 31,
