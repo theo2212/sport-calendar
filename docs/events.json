@@ -2450,36 +2450,54 @@
  "espn-rugby-604536": {
   "event": {
    "all_day": false,
-   "description": "🏆 Top 14\n⏰ Horaire à confirmer",
+   "description": "🏆 Top 14",
    "duration_min": 120,
    "location": "Stade Aime Giral, Perpignan",
    "sport": "rugby",
-   "start": "2027-06-05T00:00:00+00:00",
+   "start": "2027-06-06T19:05:00+00:00",
    "state": "pre",
    "title": "🏉 Perpignan – Stade Toulousain",
    "uid": "espn-rugby-604536",
    "url": "https://www.espn.com/rugby/match/_/gameId/604536/league/270559"
   },
-  "hash": "d998862c9e779d116235deb63b3bbfa498ebf064",
-  "modified": "2026-12-07T03:34:26.896900+00:00",
-  "seq": 0,
+  "hash": "ae01d3f08324265c03076c76ca22ac559d44a4c7",
+  "modified": "2026-12-18T22:08:06.103803+00:00",
+  "seq": 1,
   "sport": "rugby"
  },
  "espn-rugby-604537": {
   "event": {
    "all_day": false,
-   "description": "🏆 Top 14\n⏰ Horaire à confirmer",
+   "description": "🏆 Top 14",
    "duration_min": 120,
    "location": "Stade Chaban-Delmas, Bordeaux",
    "sport": "rugby",
-   "start": "2027-06-05T00:00:00+00:00",
+   "start": "2027-06-06T19:05:00+00:00",
    "state": "pre",
    "title": "🏉 Bordeaux Begles – Castres Olympique",
    "uid": "espn-rugby-604537",
    "url": "https://www.espn.com/rugby/match/_/gameId/604537/league/270559"
   },
-  "hash": "24e2fbe475a89d665b77008f065f5162fb5b2923",
-  "modified": "2026-12-07T03:34:26.896900+00:00",
+  "hash": "0354400667153f3d3076ce158c5e17fa71da5d46",
+  "modified": "2026-12-18T22:08:06.103803+00:00",
+  "seq": 1,
+  "sport": "rugby"
+ },
+ "espn-rugby-605134": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Top 14",
+   "duration_min": 120,
+   "location": "",
+   "sport": "rugby",
+   "start": "2027-01-02T15:30:00+00:00",
+   "state": "pre",
+   "title": "🏉 Perpignan – Bordeaux",
+   "uid": "espn-rugby-605134",
+   "url": "https://www.espn.com/rugby/match/_/gameId/605134/league/270559"
+  },
+  "hash": "cb76295edc4faede63a86fce10bd073867410160",
+  "modified": "2026-12-18T22:08:06.103803+00:00",
   "seq": 0,
   "sport": "rugby"
  },
@@ -4103,39 +4121,57 @@
   "seq": 0,
   "sport": "esport"
  },
- "lq-valorant-1797620400-bbl_esports-gentle_mates": {
+ "lq-valorant-1797615000-bbl_esports-gentle_mates": {
   "event": {
    "all_day": false,
    "description": "🏆 Project Blender: Phase 3\nBo3",
    "duration_min": 180,
    "location": "",
    "sport": "esport",
-   "start": "2026-12-18T19:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [Valo] BBL Esports – Gentle Mates",
-   "uid": "lq-valorant-1797620400-bbl_esports-gentle_mates",
+   "start": "2026-12-18T17:30:00+00:00",
+   "state": "post",
+   "title": "🎮 [Valo] BBL Esports 0–2 Gentle Mates ✅",
+   "uid": "lq-valorant-1797615000-bbl_esports-gentle_mates",
    "url": "https://liquipedia.net/valorant/"
   },
-  "hash": "d25e6ef726ff4e57b2a003f2fe8b72df46fe4682",
-  "modified": "2026-12-18T16:21:08.891265+00:00",
+  "hash": "a5870e6efb66df867f0a6dd71d6c316542e3506d",
+  "modified": "2026-12-18T22:08:06.103803+00:00",
   "seq": 0,
   "sport": "esport"
  },
- "lq-valorant-1797620400-gentle_mates-bbl_esports": {
+ "lq-valorant-1797696000-gentle_mates-team_liquid": {
   "event": {
    "all_day": false,
    "description": "🏆 Project Blender: Phase 3\nBo3",
    "duration_min": 180,
    "location": "",
    "sport": "esport",
-   "start": "2026-12-18T19:00:00+00:00",
+   "start": "2026-12-19T16:00:00+00:00",
    "state": "pre",
-   "title": "🎮 [Valo] Gentle Mates – BBL Esports",
-   "uid": "lq-valorant-1797620400-gentle_mates-bbl_esports",
+   "title": "🎮 [Valo] Gentle Mates – Team Liquid",
+   "uid": "lq-valorant-1797696000-gentle_mates-team_liquid",
    "url": "https://liquipedia.net/valorant/"
   },
-  "hash": "fa5ee3f89212829548212d180b826336e17ec509",
-  "modified": "2026-12-18T16:21:08.891265+00:00",
+  "hash": "67bb1c78dd4268e811623d7c1426bcb3983417d7",
+  "modified": "2026-12-18T22:08:06.103803+00:00",
+  "seq": 0,
+  "sport": "esport"
+ },
+ "lq-valorant-1797696000-team_liquid-gentle_mates": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Project Blender: Phase 3\nBo3",
+   "duration_min": 180,
+   "location": "",
+   "sport": "esport",
+   "start": "2026-12-19T16:00:00+00:00",
+   "state": "pre",
+   "title": "🎮 [Valo] Team Liquid – Gentle Mates",
+   "uid": "lq-valorant-1797696000-team_liquid-gentle_mates",
+   "url": "https://liquipedia.net/valorant/"
+  },
+  "hash": "d0ccaf9d2244514d8d23c5519d63d51f23c4265b",
+  "modified": "2026-12-18T22:08:06.103803+00:00",
   "seq": 0,
   "sport": "esport"
  },
@@ -4174,24 +4210,6 @@
   "modified": "2026-12-18T16:21:08.891265+00:00",
   "seq": 0,
   "sport": "esport"
- },
- "pdc-517015": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 2026 Grand Slam of Darts",
-   "duration_min": 150,
-   "location": "Aldersley Leisure Village, Wolverhampton",
-   "sport": "flechettes",
-   "start": "2026-11-18T21:21:01+00:00",
-   "state": "post",
-   "title": "🎯 L. Littler 8–10 J. Wattimena ❌",
-   "uid": "pdc-517015",
-   "url": "https://www.pdc.tv/tournaments/mr-vegas-grand-slam-of-darts"
-  },
-  "hash": "165888c3568f6163f6b03cf86525f4deba3f8d17",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
-  "sport": "flechettes"
  },
  "pdc-518512": {
   "event": {
