@@ -17,11 +17,11 @@
   "par_equipe": {
    "Spurs": {
     "trouve": "San Antonio Spurs (id 24, nba)",
-    "matchs": 69
+    "matchs": 68
    }
   },
   "ok": true,
-  "nb_evenements": 69
+  "nb_evenements": 68
  },
  "rugby": {
   "ligues": {
@@ -120,7 +120,7 @@
     "matchs_suivis": 4
    },
    "counterstrike": {
-    "cartes_Liquipedia:Matches": 65,
+    "cartes_Liquipedia:Matches": 64,
     "cartes_Vitality": 0,
     "matchs_suivis": 1
    }
@@ -155,11 +155,11 @@
   "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-17T22:13:12.780653+00:00",
-  "total": 242,
+  "genere_le": "2026-12-18T01:32:48.515521+00:00",
+  "total": 241,
   "par_sport": {
    "foot": 31,
-   "basket": 69,
+   "basket": 68,
    "rugby": 41,
    "hand": 3,
    "flechettes": 3,
