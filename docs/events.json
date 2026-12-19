@@ -1982,19 +1982,19 @@
  "espn-rugby-604443": {
   "event": {
    "all_day": false,
-   "description": "🏆 Top 14",
+   "description": "🏆 Top 14\nStatut : FT",
    "duration_min": 120,
    "location": "Stade de France, Saint-Denis",
    "sport": "rugby",
    "start": "2026-12-19T20:00:00+00:00",
-   "state": "pre",
-   "title": "🏉 Stade Francais Paris – Stade Toulousain",
+   "state": "post",
+   "title": "🏉 Stade Francais Paris 32–28 Stade Toulousain ❌",
    "uid": "espn-rugby-604443",
    "url": "https://www.espn.com/rugby/match/_/gameId/604443/league/270559"
   },
-  "hash": "76328765886e0b276b7d6f53931b361109e5984d",
-  "modified": "2026-11-22T03:08:13.177273+00:00",
-  "seq": 0,
+  "hash": "b79ac4dc3ae5c2b2bd516d28038d3ae07418f280",
+  "modified": "2026-12-19T23:09:12.570726+00:00",
+  "seq": 1,
   "sport": "rugby"
  },
  "espn-rugby-604447": {
@@ -4147,14 +4147,14 @@
    "location": "",
    "sport": "esport",
    "start": "2026-12-19T15:30:00+00:00",
-   "state": "in",
-   "title": "🎮 🔴 [Valo] Team Liquid 1–1 Gentle Mates",
+   "state": "post",
+   "title": "🎮 [Valo] Team Liquid 1–2 Gentle Mates ✅",
    "uid": "lq-valorant-1797694200-team_liquid-gentle_mates",
    "url": "https://liquipedia.net/valorant/"
   },
-  "hash": "b0693399a6d865ddf45ba7c8c85aa6261e46ee4d",
-  "modified": "2026-12-19T18:37:27.238723+00:00",
-  "seq": 0,
+  "hash": "cdbaa976acd5ba55cc73137502d404e278c1f33e",
+  "modified": "2026-12-19T23:09:12.570726+00:00",
+  "seq": 1,
   "sport": "esport"
  },
  "lq-valorant-1797782400-gentle_mates-eintracht_fr": {
