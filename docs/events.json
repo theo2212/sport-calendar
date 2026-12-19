@@ -4139,39 +4139,39 @@
   "seq": 0,
   "sport": "esport"
  },
- "lq-valorant-1797696000-gentle_mates-team_liquid": {
+ "lq-valorant-1797694200-team_liquid-gentle_mates": {
   "event": {
    "all_day": false,
    "description": "🏆 Project Blender: Phase 3\nBo3",
    "duration_min": 180,
    "location": "",
    "sport": "esport",
-   "start": "2026-12-19T16:00:00+00:00",
-   "state": "pre",
-   "title": "🎮 [Valo] Gentle Mates – Team Liquid",
-   "uid": "lq-valorant-1797696000-gentle_mates-team_liquid",
+   "start": "2026-12-19T15:30:00+00:00",
+   "state": "in",
+   "title": "🎮 🔴 [Valo] Team Liquid 1–1 Gentle Mates",
+   "uid": "lq-valorant-1797694200-team_liquid-gentle_mates",
    "url": "https://liquipedia.net/valorant/"
   },
-  "hash": "67bb1c78dd4268e811623d7c1426bcb3983417d7",
-  "modified": "2026-12-18T22:08:06.103803+00:00",
+  "hash": "b0693399a6d865ddf45ba7c8c85aa6261e46ee4d",
+  "modified": "2026-12-19T18:37:27.238723+00:00",
   "seq": 0,
   "sport": "esport"
  },
- "lq-valorant-1797696000-team_liquid-gentle_mates": {
+ "lq-valorant-1797782400-gentle_mates-eintracht_fr": {
   "event": {
    "all_day": false,
-   "description": "🏆 Project Blender: Phase 3\nBo3",
+   "description": "🏆 Project Blender: Phase 3\nBo5",
    "duration_min": 180,
    "location": "",
    "sport": "esport",
-   "start": "2026-12-19T16:00:00+00:00",
+   "start": "2026-12-20T16:00:00+00:00",
    "state": "pre",
-   "title": "🎮 [Valo] Team Liquid – Gentle Mates",
-   "uid": "lq-valorant-1797696000-team_liquid-gentle_mates",
+   "title": "🎮 [Valo] Gentle Mates – Eintracht Frankfurt",
+   "uid": "lq-valorant-1797782400-gentle_mates-eintracht_fr",
    "url": "https://liquipedia.net/valorant/"
   },
-  "hash": "d0ccaf9d2244514d8d23c5519d63d51f23c4265b",
-  "modified": "2026-12-18T22:08:06.103803+00:00",
+  "hash": "45cfdbcd01a46bef98ddebe96abd1be89d0cd803",
+  "modified": "2026-12-19T18:37:27.238723+00:00",
   "seq": 0,
   "sport": "esport"
  },
