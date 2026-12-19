@@ -280,11 +280,11 @@
    "state": "pre",
    "title": "🏀 Spurs – Bulls",
    "uid": "espn-basket-401910144",
-   "url": "https://www.espn.com/nba/game/_/gameId/401910144/bulls-spurs"
+   "url": "https://www.espn.com/nba/game?gameId=401910144"
   },
-  "hash": "43cff850c34cf7c3e4bfa254acbeccd42b16e3e1",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "cbb53ec387324f5dc8210eb50293f2f9974adf32",
+  "modified": "2026-12-19T01:23:46.094943+00:00",
+  "seq": 1,
   "sport": "basket"
  },
  "espn-basket-401910155": {
