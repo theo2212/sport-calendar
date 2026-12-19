@@ -272,19 +272,19 @@
  "espn-basket-401910144": {
   "event": {
    "all_day": false,
-   "description": "🏆 Regular Season",
+   "description": "🏆 Regular Season\nStatut : Final",
    "duration_min": 150,
    "location": "Frost Bank Center, San Antonio",
    "sport": "basket",
    "start": "2026-12-19T01:00:00+00:00",
-   "state": "pre",
-   "title": "🏀 Spurs – Bulls",
+   "state": "post",
+   "title": "🏀 Spurs 107–111 Bulls ❌",
    "uid": "espn-basket-401910144",
-   "url": "https://www.espn.com/nba/game?gameId=401910144"
+   "url": "https://www.espn.com/nba/game/_/gameId/401910144/bulls-spurs"
   },
-  "hash": "cbb53ec387324f5dc8210eb50293f2f9974adf32",
-  "modified": "2026-12-19T01:23:46.094943+00:00",
-  "seq": 1,
+  "hash": "b1bfead7614a963c66fedb6d3170f5bfb9082c82",
+  "modified": "2026-12-19T08:01:37.023483+00:00",
+  "seq": 2,
   "sport": "basket"
  },
  "espn-basket-401910155": {
