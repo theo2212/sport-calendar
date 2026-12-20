@@ -107,24 +107,6 @@
   "seq": 0,
   "sport": "basket"
  },
- "espn-basket-401910022": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Regular Season\nStatut : Final",
-   "duration_min": 150,
-   "location": "Frost Bank Center, San Antonio",
-   "sport": "basket",
-   "start": "2026-11-20T01:00:00+00:00",
-   "state": "post",
-   "title": "🏀 Spurs 124–112 Clippers ✅",
-   "uid": "espn-basket-401910022",
-   "url": "https://www.espn.com/nba/game/_/gameId/401910022/clippers-spurs"
-  },
-  "hash": "b36505b0253d9272e25f7f17d6132e856dcaf1ec",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
-  "sport": "basket"
- },
  "espn-basket-401910027": {
   "event": {
    "all_day": false,
