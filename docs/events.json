@@ -1748,19 +1748,19 @@
  "espn-foot-401937566": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe de France",
+   "description": "🏆 Coupe de France\nStatut : Full Time",
    "duration_min": 120,
    "location": "Stadium Municipal de Toulouse, Toulouse",
    "sport": "foot",
    "start": "2026-12-20T13:45:00+00:00",
-   "state": "pre",
-   "title": "⚽ Castanet – Marseille",
+   "state": "post",
+   "title": "⚽ Castanet 0–5 Marseille ✅",
    "uid": "espn-foot-401937566",
    "url": "https://www.espn.com/soccer/match/_/gameId/401937566/marseille-castanet"
   },
-  "hash": "929e226f014c75d27bc9906017cc8f7bddeef96b",
-  "modified": "2026-12-04T06:51:55.327067+00:00",
-  "seq": 2,
+  "hash": "7b029044198b408972c95427ad73ee006ee98de1",
+  "modified": "2026-12-20T18:33:09.320269+00:00",
+  "seq": 3,
   "sport": "foot"
  },
  "espn-rugby-604260": {
