@@ -2510,13 +2510,13 @@
    "sport": "biathlon",
    "start": "2027-02-10T15:10:00+00:00",
    "state": "pre",
-   "title": "🎿 4x6 Relais mixte – Otepaa",
+   "title": "🎿 Relais mixte 4x6km – Otepaa",
    "uid": "ibu-BT2627SWRLCH__MXRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCH__MXRL"
   },
-  "hash": "d60e95a2baf24f8942a3cac05d794d87672a895e",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "86bbe541edbdc27ebbf36f47a0418fb4396cfc48",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCH__MXSR": {
@@ -2546,13 +2546,13 @@
    "sport": "biathlon",
    "start": "2027-02-17T16:10:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 20 km Individuel – Otepaa",
+   "title": "🎿 Hommes 20km Individuel – Otepaa",
    "uid": "ibu-BT2627SWRLCH__SMIN",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCH__SMIN"
   },
-  "hash": "f47a7f134c86adadf3f98ea32ae87915356d0b38",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "b3fad90e3f1ec4c386efa6666a0b34992f3ac077",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCH__SMMS": {
@@ -2564,13 +2564,13 @@
    "sport": "biathlon",
    "start": "2027-02-21T14:45:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 15 km Mass start – Otepaa",
+   "title": "🎿 Hommes 15km Mass start – Otepaa",
    "uid": "ibu-BT2627SWRLCH__SMMS",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCH__SMMS"
   },
-  "hash": "99177a0363a30a20a9da2c15882aa9ad92dbcfe0",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "a852358f7ee0e8f8b38c7d6b1a32757db90d5118",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCH__SMPU": {
@@ -2582,13 +2582,13 @@
    "sport": "biathlon",
    "start": "2027-02-14T15:05:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 12.5 km Poursuite – Otepaa",
+   "title": "🎿 Hommes 12.5km Poursuite – Otepaa",
    "uid": "ibu-BT2627SWRLCH__SMPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCH__SMPU"
   },
-  "hash": "0a2ce3b73f9ba7ba3e046abc0eb9560f58130eb9",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "33c23e8cdd777c47cfe88d3494e65fb1f7ca2683",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCH__SMRL": {
@@ -2600,13 +2600,13 @@
    "sport": "biathlon",
    "start": "2027-02-19T16:30:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 4x7.5 km Relais – Otepaa",
+   "title": "🎿 Hommes 4x7.5km Relais – Otepaa",
    "uid": "ibu-BT2627SWRLCH__SMRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCH__SMRL"
   },
-  "hash": "dbeea4cf9a10fc596e980db3aefc07b65c547204",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "a9b6de48175badc6d0852e5acafaabefd3a8c9c4",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCH__SMSP": {
@@ -2618,13 +2618,13 @@
    "sport": "biathlon",
    "start": "2027-02-12T15:30:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 10 km Sprint – Otepaa",
+   "title": "🎿 Hommes 10km Sprint – Otepaa",
    "uid": "ibu-BT2627SWRLCH__SMSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCH__SMSP"
   },
-  "hash": "692b16be4d291d87097e6c3aa340f8313275d8cd",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "c96c7ae373a9b248ac1517fe9d323f65e4c59082",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCH__SWIN": {
@@ -2636,13 +2636,13 @@
    "sport": "biathlon",
    "start": "2027-02-18T16:10:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 15 km Individuel – Otepaa",
+   "title": "🎿 Femmes 15km Individuel – Otepaa",
    "uid": "ibu-BT2627SWRLCH__SWIN",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCH__SWIN"
   },
-  "hash": "5cfcdf0a1533057d5368d46c2d54924c52aceb09",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "90e1754020e2e1616406f1b4512af96ea92cafe3",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCH__SWMS": {
@@ -2654,13 +2654,13 @@
    "sport": "biathlon",
    "start": "2027-02-21T17:10:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 12.5 km Mass start – Otepaa",
+   "title": "🎿 Femmes 12.5km Mass start – Otepaa",
    "uid": "ibu-BT2627SWRLCH__SWMS",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCH__SWMS"
   },
-  "hash": "4c7355c63a90a454209329d2268ac7bfdfa0cdcc",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "6fca8deaca487dc161e253b61dbf40a9dac50e99",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCH__SWPU": {
@@ -2672,13 +2672,13 @@
    "sport": "biathlon",
    "start": "2027-02-14T17:30:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 10 km Poursuite – Otepaa",
+   "title": "🎿 Femmes 10km Poursuite – Otepaa",
    "uid": "ibu-BT2627SWRLCH__SWPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCH__SWPU"
   },
-  "hash": "c696d305c69bf0d025e14a64fb2577a78625613f",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "3b918b407a2a948c7127e675987d516dcb8d3392",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCH__SWRL": {
@@ -2690,13 +2690,13 @@
    "sport": "biathlon",
    "start": "2027-02-20T16:30:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 4x6 km Relais – Otepaa",
+   "title": "🎿 Femmes 4x6km Relais – Otepaa",
    "uid": "ibu-BT2627SWRLCH__SWRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCH__SWRL"
   },
-  "hash": "17fe67f9a9468c904420df384df579758c1b7111",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "0ece5e11ca630689b8c05b9b7894070a5f413da2",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCH__SWSP": {
@@ -2708,229 +2708,337 @@
    "sport": "biathlon",
    "start": "2027-02-13T16:00:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 7.5 km Sprint – Otepaa",
+   "title": "🎿 Femmes 7.5km Sprint – Otepaa",
    "uid": "ibu-BT2627SWRLCH__SWSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCH__SWSP"
   },
-  "hash": "0ef7242a71dd30d829d7970ebdaca42348bb0e7d",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "338d96fc20dbc786b8794890f0ae55d13f7d8986",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP01MXRL": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)",
+   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)\n\nPodium :\n🥇 🇳🇴 NORWAY\n🥈 🇳🇴 JOHANSEN M.\n🥉 🇳🇴 KIRKEEIDE M.\n\n🇫🇷 Français :\n2e – FRANCE\n2e – SIMON J.\n2e – MICHELON O.",
    "duration_min": 60,
    "location": "Biathlon Stadium Kontiolahti",
    "sport": "biathlon",
    "start": "2026-11-28T14:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 4x6 Relais mixte – Kontiolahti",
+   "state": "post",
+   "title": "🎿 Relais mixte 4x6km – Kontiolahti · 🥇 🇳🇴 NORWAY",
    "uid": "ibu-BT2627SWRLCP01MXRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP01MXRL"
   },
-  "hash": "ed02c9ed0b64ab242c8b9470f139d9854f4e727b",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 2,
+  "hash": "bebed963b796a3d343d86e271c4faa9a8615ed6e",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 3,
+  "sport": "biathlon"
+ },
+ "ibu-BT2627SWRLCP01MXSR": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)\n\nPodium :\n🥇 🇸🇪 SWEDEN\n🥈 🇸🇪 HALVARSSON E.\n🥉 🇸🇪 SAMUELSSON S.\n\n🇫🇷 Français :\n3e – FRANCE\n3e – JEANMONNOT L.\n3e – PERROT E.",
+   "duration_min": 60,
+   "location": "Biathlon Stadium Kontiolahti",
+   "sport": "biathlon",
+   "start": "2026-11-28T12:10:00+00:00",
+   "state": "post",
+   "title": "🎿 Relais simple mixte – Kontiolahti · 🥇 🇸🇪 SWEDEN",
+   "uid": "ibu-BT2627SWRLCP01MXSR",
+   "url": "https://www.biathlonworld.com/results/BT2627SWRLCP01MXSR"
+  },
+  "hash": "4fe08b4c6f131080e970ef0bfad42ddc4a727bc7",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 0,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP01SMIN": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)",
+   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)\n\nPodium :\n🥇 🇺🇸 WRIGHT C.\n🥈 🇩🇪 STRELOW J.\n🥉 🇳🇴 CHRISTIANSEN V.\n\n🇫🇷 Français :\n8e – CLAUDE E.\n10e – LOMBARDOT O.\n11e – PERROT E.",
    "duration_min": 60,
    "location": "Biathlon Stadium Kontiolahti",
    "sport": "biathlon",
    "start": "2026-11-26T15:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Hommes 20 km Individuel – Kontiolahti",
+   "state": "post",
+   "title": "🎿 Hommes 20km Individuel – Kontiolahti · 🥇 🇺🇸 WRIGHT C.",
    "uid": "ibu-BT2627SWRLCP01SMIN",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP01SMIN"
   },
-  "hash": "f9b8276e159b421aa868252bbb63eb6770ff9add",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 3,
+  "hash": "fc9e7999e8d106ac79ce9433e3ee96fa1273628c",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 4,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP01SMSP": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)",
+   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)\n\nPodium :\n🥇 🇫🇷 PERROT E.\n🥈 🇺🇸 WRIGHT C.\n🥉 🇸🇪 SAMUELSSON S.\n\n🇫🇷 Français :\n1e – PERROT E.\n7e – PATUREL G.\n16e – LOMBARDOT O.",
    "duration_min": 60,
    "location": "Biathlon Stadium Kontiolahti",
    "sport": "biathlon",
    "start": "2026-11-29T12:00:00+00:00",
-   "state": "pre",
-   "title": "🎿 Hommes 10 km Sprint – Kontiolahti",
+   "state": "post",
+   "title": "🎿 Hommes 10km Sprint – Kontiolahti · 🥇 🇫🇷 PERROT E.",
    "uid": "ibu-BT2627SWRLCP01SMSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP01SMSP"
   },
-  "hash": "ef6b5f12a4a6d8e4f69a7b0b0e27d17e7ca96cbd",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 3,
+  "hash": "c3e35a1d5414a511322d78e2ea4ed314b9016f65",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 4,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP01SWIN": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)",
+   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)\n\nPodium :\n🥇 🇸🇪 OEBERG E.\n🥈 🇫🇮 LEINAMO S.\n🥉 🇫🇷 SIMON J.\n\n🇫🇷 Français :\n3e – SIMON J.\n4e – MICHELON O.\n11e – JEANMONNOT L.",
    "duration_min": 60,
    "location": "Biathlon Stadium Kontiolahti",
    "sport": "biathlon",
    "start": "2026-11-27T15:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Femmes 15 km Individuel – Kontiolahti",
+   "state": "post",
+   "title": "🎿 Femmes 15km Individuel – Kontiolahti · 🥇 🇸🇪 OEBERG E.",
    "uid": "ibu-BT2627SWRLCP01SWIN",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP01SWIN"
   },
-  "hash": "3da117ce73c327a06b68fee512c1a46bddc9bcc3",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 2,
+  "hash": "dfc284f9980b868c1f3324fc1de5457f67cdaca6",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 3,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP01SWSP": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)",
+   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)\n\nPodium :\n🥇 🇸🇪 OEBERG E.\n🥈 🇫🇷 BRAISAZ-BOUCHET\n🥉 🇵🇱 ZUK K.\n\n🇫🇷 Français :\n2e – BRAISAZ-BOUCHET\n4e – MICHELON O.\n8e – GUIGONNAT G.",
    "duration_min": 60,
    "location": "Biathlon Stadium Kontiolahti",
    "sport": "biathlon",
    "start": "2026-11-29T15:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Femmes 7.5 km Sprint – Kontiolahti",
+   "state": "post",
+   "title": "🎿 Femmes 7.5km Sprint – Kontiolahti · 🥇 🇸🇪 OEBERG E.",
    "uid": "ibu-BT2627SWRLCP01SWSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP01SWSP"
   },
-  "hash": "9aede0033b2a7130569889ccfb6a254dc351c4fb",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 2,
+  "hash": "fd9d58508dc2318ad25032928760c2c4f0e902b4",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 3,
+  "sport": "biathlon"
+ },
+ "ibu-BT2627SWRLCP02SMPU": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)\n\nPodium :\n🥇 🇫🇷 PERROT E.\n🥈 🇳🇴 LAEGREID S.\n🥉 🇺🇸 WRIGHT C.\n\n🇫🇷 Français :\n1e – PERROT E.\n4e – CLAUDE E.\n8e – FILLON MAILLET Q.",
+   "duration_min": 60,
+   "location": "Biathlon Stadium Hochfilzen",
+   "sport": "biathlon",
+   "start": "2026-12-05T13:30:00+00:00",
+   "state": "post",
+   "title": "🎿 Hommes 12.5km Poursuite – Hochfilzen · 🥇 🇫🇷 PERROT E.",
+   "uid": "ibu-BT2627SWRLCP02SMPU",
+   "url": "https://www.biathlonworld.com/results/BT2627SWRLCP02SMPU"
+  },
+  "hash": "0a7dbb159a424d97e6b3137b0742767643f42c97",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 0,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP02SMRL": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)",
+   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)\n\nPodium :\n🥇 🇳🇴 NORWAY\n🥈 🇳🇴 ULDAL M.\n🥉 🇳🇴 LAEGREID S.\n\n🇫🇷 Français :\n5e – FRANCE\n5e – CLAUDE Fabien\n5e – FILLON MAILLET Q.",
    "duration_min": 60,
    "location": "Biathlon Stadium Hochfilzen",
    "sport": "biathlon",
    "start": "2026-12-06T13:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Hommes 4x7.5 km Relais – Hochfilzen",
+   "state": "post",
+   "title": "🎿 Hommes 4x7.5km Relais – Hochfilzen · 🥇 🇳🇴 NORWAY",
    "uid": "ibu-BT2627SWRLCP02SMRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP02SMRL"
   },
-  "hash": "f5173bca7f796e34a689c8ef7a7e1a53c28fe241",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 3,
+  "hash": "cd009e27d0a253f370b00c75bcbb7c62dbc4234a",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 4,
+  "sport": "biathlon"
+ },
+ "ibu-BT2627SWRLCP02SMSP": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)\n\nPodium :\n🥇 🇳🇴 HEDEGART E.\n🥈 🇩🇪 NAWRATH P.\n🥉 🇫🇷 PERROT E.\n\n🇫🇷 Français :\n3e – PERROT E.\n8e – CLAUDE E.\n12e – FILLON MAILLET Q.",
+   "duration_min": 60,
+   "location": "Biathlon Stadium Hochfilzen",
+   "sport": "biathlon",
+   "start": "2026-12-04T13:15:00+00:00",
+   "state": "post",
+   "title": "🎿 Hommes 10km Sprint – Hochfilzen · 🥇 🇳🇴 HEDEGART E.",
+   "uid": "ibu-BT2627SWRLCP02SMSP",
+   "url": "https://www.biathlonworld.com/results/BT2627SWRLCP02SMSP"
+  },
+  "hash": "f1f1a911e8b0adb67607c332329dad5704157526",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 0,
+  "sport": "biathlon"
+ },
+ "ibu-BT2627SWRLCP02SWPU": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)\n\nPodium :\n🥇 🇫🇷 SIMON J.\n🥈 🇳🇴 KNOTTEN K.\n🥉 🇩🇪 HETTICH-WALZ J.\n\n🇫🇷 Français :\n1e – SIMON J.\n5e – MICHELON O.\n9e – BRAISAZ-BOUCHET",
+   "duration_min": 60,
+   "location": "Biathlon Stadium Hochfilzen",
+   "sport": "biathlon",
+   "start": "2026-12-05T11:15:00+00:00",
+   "state": "post",
+   "title": "🎿 Femmes 10km Poursuite – Hochfilzen · 🥇 🇫🇷 SIMON J.",
+   "uid": "ibu-BT2627SWRLCP02SWPU",
+   "url": "https://www.biathlonworld.com/results/BT2627SWRLCP02SWPU"
+  },
+  "hash": "7f748d2d2ff0edabcbc4ebf4e4f315a1e3feaf5c",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 0,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP02SWRL": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)",
+   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)\n\nPodium :\n🥇 🇫🇷 FRANCE\n🥈 🇫🇷 BENED C.\n🥉 🇫🇷 MICHELON O.\n\n🇫🇷 Français :\n1e – FRANCE\n1e – BENED C.\n1e – MICHELON O.",
    "duration_min": 60,
    "location": "Biathlon Stadium Hochfilzen",
    "sport": "biathlon",
    "start": "2026-12-06T10:30:00+00:00",
-   "state": "pre",
-   "title": "🎿 Femmes 4x6 km Relais – Hochfilzen",
+   "state": "post",
+   "title": "🎿 Femmes 4x6km Relais – Hochfilzen · 🥇 🇫🇷 FRANCE",
    "uid": "ibu-BT2627SWRLCP02SWRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP02SWRL"
   },
-  "hash": "f4c7574274d227c288e01aea23e6c1a6a76d919c",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 2,
+  "hash": "96d0d613338c2a39c1972ad079c6dfdf960a1c6b",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 3,
+  "sport": "biathlon"
+ },
+ "ibu-BT2627SWRLCP02SWSP": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Coupe du monde IBU – Hochfilzen (Austria)\n\nPodium :\n🥇 🇮🇹 VITTOZZI L.\n🥈 🇳🇴 KIRKEEIDE M.\n🥉 🇫🇷 MICHELON O.\n\n🇫🇷 Français :\n3e – MICHELON O.\n6e – SIMON J.\n13e – BRAISAZ-BOUCHET",
+   "duration_min": 60,
+   "location": "Biathlon Stadium Hochfilzen",
+   "sport": "biathlon",
+   "start": "2026-12-04T10:25:00+00:00",
+   "state": "post",
+   "title": "🎿 Femmes 7.5km Sprint – Hochfilzen · 🥇 🇮🇹 VITTOZZI L.",
+   "uid": "ibu-BT2627SWRLCP02SWSP",
+   "url": "https://www.biathlonworld.com/results/BT2627SWRLCP02SWSP"
+  },
+  "hash": "d23d1492ffe68829304b0192530809332822d79f",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 0,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SMMS": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
+   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)\n\nPodium :\n🥇 🇳🇴 ULDAL M.\n🥈 🇳🇴 BOTN J.\n🥉 🇫🇷 CLAUDE E.\n\n🇫🇷 Français :\n3e – CLAUDE E.\n5e – PERROT E.\n8e – PATUREL G.",
    "duration_min": 60,
    "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-13T13:45:00+00:00",
-   "state": "pre",
-   "title": "🎿 Hommes 15 km Mass start – Le Grand Bornand",
+   "state": "post",
+   "title": "🎿 Hommes 15km Mass start – Le Grand Bornand · 🥇 🇳🇴 ULDAL M.",
    "uid": "ibu-BT2627SWRLCP03SMMS",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SMMS"
   },
-  "hash": "ed1779447139d55a7f1cf8dcf95a142a69d7c792",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 3,
+  "hash": "ff521984da823f24ed57b851381d9c230951d090",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 4,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SMPU": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
+   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)\n\nPodium :\n🥇 🇳🇴 LAEGREID S.\n🥈 🇮🇹 GIACOMEL T.\n🥉 🇸🇪 SAMUELSSON S.\n\n🇫🇷 Français :\n4e – PERROT E.\n10e – LOMBARDOT O.\n12e – CLAUDE E.",
    "duration_min": 60,
    "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-12T13:45:00+00:00",
-   "state": "pre",
-   "title": "🎿 Hommes 12.5 km Poursuite – Le Grand Bornand",
+   "state": "post",
+   "title": "🎿 Hommes 12.5km Poursuite – Le Grand Bornand · 🥇 🇳🇴 LAEGREID S.",
    "uid": "ibu-BT2627SWRLCP03SMPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SMPU"
   },
-  "hash": "44e3a66d71ab5431d6343cee24c27b0867265bca",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 4,
+  "hash": "f7b42abd9c08151a1098087a91fb9c799b40d17c",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 5,
+  "sport": "biathlon"
+ },
+ "ibu-BT2627SWRLCP03SMSP": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)\n\nPodium :\n🥇 🇸🇪 SAMUELSSON S.\n🥈 🇺🇸 WRIGHT C.\n🥉 🇸🇪 PONSILUOMA M.\n\n🇫🇷 Français :\n6e – PERROT E.\n12e – CLAUDE Fabien\n16e – LOMBARDOT O.",
+   "duration_min": 60,
+   "location": "Biathlon stadium « Sylvie Becaert »",
+   "sport": "biathlon",
+   "start": "2026-12-11T13:15:00+00:00",
+   "state": "post",
+   "title": "🎿 Hommes 10km Sprint – Le Grand Bornand · 🥇 🇸🇪 SAMUELSSON S.",
+   "uid": "ibu-BT2627SWRLCP03SMSP",
+   "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SMSP"
+  },
+  "hash": "a5a4fee7ccc7d628432d66cfac227a5606657aab",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 0,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SWMS": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
+   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)\n\nPodium :\n🥇 🇫🇷 JEANMONNOT L.\n🥈 🇳🇴 KIRKEEIDE M.\n🥉 🇨🇭 BASERGA A.\n\n🇫🇷 Français :\n1e – JEANMONNOT L.\n6e – MICHELON O.\n12e – BRAISAZ-BOUCHET",
    "duration_min": 60,
    "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-13T11:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Femmes 12.5 km Mass start – Le Grand Bornand",
+   "state": "post",
+   "title": "🎿 Femmes 12.5km Mass start – Le Grand Bornand · 🥇 🇫🇷 JEANMONNOT L.",
    "uid": "ibu-BT2627SWRLCP03SWMS",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SWMS"
   },
-  "hash": "aed780e81488950f24180b7a8454c2983e99ff4f",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 3,
+  "hash": "c60e8033862be9fdc8c1b1664847127536adba00",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 4,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SWPU": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
+   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)\n\nPodium :\n🥇 🇳🇴 KIRKEEIDE M.\n🥈 🇸🇪 OEBERG E.\n🥉 🇫🇷 MICHELON O.\n\n🇫🇷 Français :\n3e – MICHELON O.\n5e – JEANMONNOT L.\n7e – SIMON J.",
    "duration_min": 60,
    "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-12T11:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Femmes 10 km Poursuite – Le Grand Bornand",
+   "state": "post",
+   "title": "🎿 Femmes 10km Poursuite – Le Grand Bornand · 🥇 🇳🇴 KIRKEEIDE M.",
    "uid": "ibu-BT2627SWRLCP03SWPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SWPU"
   },
-  "hash": "e286f86086a4167e83a06a470dee8ad32e821c5e",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 3,
+  "hash": "4a24da829ebb1d3958e550b539dc67bdd2da4d37",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 4,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP03SWSP": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)",
+   "description": "🏆 Coupe du monde IBU – Le Grand Bornand (France)\n\nPodium :\n🥇 🇸🇪 OEBERG E.\n🥈 🇮🇹 VITTOZZI L.\n🥉 🇳🇴 KNOTTEN K.\n\n🇫🇷 Français :\n6e – MICHELON O.\n12e – GUIGONNAT G.\n15e – JEANMONNOT L.",
    "duration_min": 60,
    "location": "Biathlon stadium « Sylvie Becaert »",
    "sport": "biathlon",
    "start": "2026-12-10T13:15:00+00:00",
-   "state": "pre",
-   "title": "🎿 Femmes 7.5 km Sprint – Le Grand Bornand",
+   "state": "post",
+   "title": "🎿 Femmes 7.5km Sprint – Le Grand Bornand · 🥇 🇸🇪 OEBERG E.",
    "uid": "ibu-BT2627SWRLCP03SWSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP03SWSP"
   },
-  "hash": "b15558cfdc3c756ced491ae51bb311553c3e325d",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 3,
+  "hash": "d430d7d02166cb85c313f06f1e36d582ee7b002c",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 4,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP04SMRL": {
@@ -3014,13 +3122,13 @@
    "sport": "biathlon",
    "start": "2027-01-10T13:45:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 12.5 km Poursuite – Ruhpolding",
+   "title": "🎿 Hommes 12.5km Poursuite – Ruhpolding",
    "uid": "ibu-BT2627SWRLCP05SMPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP05SMPU"
   },
-  "hash": "9529cfb7ca3ca8d08b7139f2451222e38ef1174a",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "211275c514a7d11476faf477cd9b4f32b1d1cce5",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP05SMRL": {
@@ -3032,13 +3140,13 @@
    "sport": "biathlon",
    "start": "2027-01-07T13:15:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 4x7.5 km Relais – Ruhpolding",
+   "title": "🎿 Hommes 4x7.5km Relais – Ruhpolding",
    "uid": "ibu-BT2627SWRLCP05SMRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP05SMRL"
   },
-  "hash": "4e500e4c856579baaa174b8b5494a594e5874ed4",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "2ed2888045d0fbd8d48a82aa99f22af8269f151b",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP05SMSP": {
@@ -3050,13 +3158,13 @@
    "sport": "biathlon",
    "start": "2027-01-09T13:30:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 10 km Sprint – Ruhpolding",
+   "title": "🎿 Hommes 10km Sprint – Ruhpolding",
    "uid": "ibu-BT2627SWRLCP05SMSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP05SMSP"
   },
-  "hash": "005b85542d2d6f85181cd215a8201162b5d0a1b0",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "500bee184a6c6a0ab7a9a6aeac4f2de80bcb2683",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP05SWPU": {
@@ -3068,13 +3176,13 @@
    "sport": "biathlon",
    "start": "2027-01-10T11:00:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 10 km Poursuite – Ruhpolding",
+   "title": "🎿 Femmes 10km Poursuite – Ruhpolding",
    "uid": "ibu-BT2627SWRLCP05SWPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP05SWPU"
   },
-  "hash": "7880bc4462f8a2ac6083ca416210dfdde8e37006",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "0fa5ca7336212e73f9ba886958a9cd22309118e1",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP05SWRL": {
@@ -3086,13 +3194,13 @@
    "sport": "biathlon",
    "start": "2027-01-06T13:15:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 4x6 km Relais – Ruhpolding",
+   "title": "🎿 Femmes 4x6km Relais – Ruhpolding",
    "uid": "ibu-BT2627SWRLCP05SWRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP05SWRL"
   },
-  "hash": "79eafc82dd7dcebe1d390436f5a8a5973d437c23",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "67dd1509297a73b33456d4c867484237b87bda6e",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP05SWSP": {
@@ -3104,13 +3212,13 @@
    "sport": "biathlon",
    "start": "2027-01-08T13:15:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 7.5 km Sprint – Ruhpolding",
+   "title": "🎿 Femmes 7.5km Sprint – Ruhpolding",
    "uid": "ibu-BT2627SWRLCP05SWSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP05SWSP"
   },
-  "hash": "6377cdbc0d6bda025506963cceb5afaa7b53ef6c",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "63b67070f9442fdebb509012b96b75b5993e4966",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP06MXRL": {
@@ -3122,13 +3230,13 @@
    "sport": "biathlon",
    "start": "2027-01-16T13:30:00+00:00",
    "state": "pre",
-   "title": "🎿 4x6 Relais mixte – Antholz-Anterselva",
+   "title": "🎿 Relais mixte 4x6km – Antholz-Anterselva",
    "uid": "ibu-BT2627SWRLCP06MXRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP06MXRL"
   },
-  "hash": "7a86ba6fa3de7aae48dd26e2d6fa47ddb824c110",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "3999e87589f0a2754d7a3f2949384de96db2fea5",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP06MXSR": {
@@ -3158,13 +3266,13 @@
    "sport": "biathlon",
    "start": "2027-01-14T13:15:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 20 km Individuel – Antholz-Anterselva",
+   "title": "🎿 Hommes 20km Individuel – Antholz-Anterselva",
    "uid": "ibu-BT2627SWRLCP06SMIN",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP06SMIN"
   },
-  "hash": "5dd2438d0d922a4e44bd924d2d19d37a41f06714",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "90236c9f5d48441b368ef31c2a9af0446658fe5a",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP06SMMS": {
@@ -3176,13 +3284,13 @@
    "sport": "biathlon",
    "start": "2027-01-17T11:45:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 15 km Mass start – Antholz-Anterselva",
+   "title": "🎿 Hommes 15km Mass start – Antholz-Anterselva",
    "uid": "ibu-BT2627SWRLCP06SMMS",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP06SMMS"
   },
-  "hash": "a6d53342d7405bfc4c866fe95cb7b6a2bca4a4eb",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "50bf75581e9509ac39c7209b1849961a655940e7",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP06SWIN": {
@@ -3194,13 +3302,13 @@
    "sport": "biathlon",
    "start": "2027-01-15T13:15:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 15 km Individuel – Antholz-Anterselva",
+   "title": "🎿 Femmes 15km Individuel – Antholz-Anterselva",
    "uid": "ibu-BT2627SWRLCP06SWIN",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP06SWIN"
   },
-  "hash": "1a4dd9c60753efffcb7e317aa3b2812dc686e5a5",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "3737386c1184e01dc28f81a4b75f3b41aad0bf0e",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP06SWMS": {
@@ -3212,13 +3320,13 @@
    "sport": "biathlon",
    "start": "2027-01-17T14:00:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 12.5 km Mass start – Antholz-Anterselva",
+   "title": "🎿 Femmes 12.5km Mass start – Antholz-Anterselva",
    "uid": "ibu-BT2627SWRLCP06SWMS",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP06SWMS"
   },
-  "hash": "38a57fa8fa5d563710e3a58c0d3b9e51caaba24b",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "a20d1b17eb002ec36fc96a102f9699f1ac281837",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP07SMMS": {
@@ -3230,13 +3338,13 @@
    "sport": "biathlon",
    "start": "2027-01-24T16:10:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 15 km Mass start – Nove Mesto na Morave",
+   "title": "🎿 Hommes 15km Mass start – Nove Mesto na Morave",
    "uid": "ibu-BT2627SWRLCP07SMMS",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP07SMMS"
   },
-  "hash": "251034fc8b8ee1bd222fe4c807eb3f70e7ad5ebf",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "2ee7dffb6d484ca35d83ca85e9526f06b36ec8f5",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP07SMRL": {
@@ -3248,13 +3356,13 @@
    "sport": "biathlon",
    "start": "2027-01-23T16:00:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 4x7.5 km Relais – Nove Mesto na Morave",
+   "title": "🎿 Hommes 4x7.5km Relais – Nove Mesto na Morave",
    "uid": "ibu-BT2627SWRLCP07SMRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP07SMRL"
   },
-  "hash": "3e48c68c84423e1e52ece3cc06340aa67b89ff2b",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "af0f240d9d18dc9980f7b675b0b4e9fdacfcaf67",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP07SMSP": {
@@ -3266,13 +3374,13 @@
    "sport": "biathlon",
    "start": "2027-01-22T15:30:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 10 km Sprint – Nove Mesto na Morave",
+   "title": "🎿 Hommes 10km Sprint – Nove Mesto na Morave",
    "uid": "ibu-BT2627SWRLCP07SMSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP07SMSP"
   },
-  "hash": "1b717f3850f91e4856abf558132d9d3d9ec69951",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "c53eb19dcc3dae65331897ab20b043781207f6e4",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP07SWMS": {
@@ -3284,13 +3392,13 @@
    "sport": "biathlon",
    "start": "2027-01-23T13:45:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 12.5 km Mass start – Nove Mesto na Morave",
+   "title": "🎿 Femmes 12.5km Mass start – Nove Mesto na Morave",
    "uid": "ibu-BT2627SWRLCP07SWMS",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP07SWMS"
   },
-  "hash": "285a78adb00f4a3cc7d8994e25007dbe97527531",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "0b19533da9f4a80a912f451ad0c86056edabbe26",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP07SWRL": {
@@ -3302,13 +3410,13 @@
    "sport": "biathlon",
    "start": "2027-01-24T13:35:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 4x6 km Relais – Nove Mesto na Morave",
+   "title": "🎿 Femmes 4x6km Relais – Nove Mesto na Morave",
    "uid": "ibu-BT2627SWRLCP07SWRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP07SWRL"
   },
-  "hash": "6b868e2261c6fb712c8852c40e49c0f6bac385c8",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "af40b94aac50d99db58bd3617acb6776ae4316ba",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP07SWSP": {
@@ -3320,13 +3428,13 @@
    "sport": "biathlon",
    "start": "2027-01-21T15:30:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 7.5 km Sprint – Nove Mesto na Morave",
+   "title": "🎿 Femmes 7.5km Sprint – Nove Mesto na Morave",
    "uid": "ibu-BT2627SWRLCP07SWSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP07SWSP"
   },
-  "hash": "504de70d80b164309b8c59c9c50e812292f51f56",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "35c349601273d94f41d45ba26337d9e4ca73c58c",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP08SMPU": {
@@ -3338,13 +3446,13 @@
    "sport": "biathlon",
    "start": "2027-03-06T12:45:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 12.5 km Poursuite – Oberhof",
+   "title": "🎿 Hommes 12.5km Poursuite – Oberhof",
    "uid": "ibu-BT2627SWRLCP08SMPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP08SMPU"
   },
-  "hash": "887460284d6e317419599ec4dc5aa03881473b1e",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "0839fdb5a05cf90abb01623e31830f7c7cedc280",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP08SMRL": {
@@ -3356,13 +3464,13 @@
    "sport": "biathlon",
    "start": "2027-03-07T11:45:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 4x7.5 km Relais – Oberhof",
+   "title": "🎿 Hommes 4x7.5km Relais – Oberhof",
    "uid": "ibu-BT2627SWRLCP08SMRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP08SMRL"
   },
-  "hash": "adcc7ef9b1af94688557d8c3b7fd806fcafaa757",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "b401d7c612a3d5c016866122bc0c3d1c83831b80",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP08SMSP": {
@@ -3374,13 +3482,13 @@
    "sport": "biathlon",
    "start": "2027-03-04T13:45:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 10 km Sprint – Oberhof",
+   "title": "🎿 Hommes 10km Sprint – Oberhof",
    "uid": "ibu-BT2627SWRLCP08SMSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP08SMSP"
   },
-  "hash": "2ae46f8e281f720b410ada42cc9c306025122861",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "447f5a1992b86d55590cd1e5aa2813b17d109ccb",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP08SWPU": {
@@ -3392,13 +3500,31 @@
    "sport": "biathlon",
    "start": "2027-03-06T15:00:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 10 km Poursuite – Oberhof",
+   "title": "🎿 Femmes 10km Poursuite – Oberhof",
    "uid": "ibu-BT2627SWRLCP08SWPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP08SWPU"
   },
-  "hash": "d7881993894c762f2e0d5a4f059136ba47d2d3b8",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "bcd7f71dde2c8416342f956e399a94f7cfa0ccb2",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
+  "sport": "biathlon"
+ },
+ "ibu-BT2627SWRLCP08SWRL": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Coupe du monde IBU – Oberhof (Germany)",
+   "duration_min": 60,
+   "location": "ARENA am Rennsteig",
+   "sport": "biathlon",
+   "start": "2027-03-07T14:50:00+00:00",
+   "state": "pre",
+   "title": "🎿 Femmes 4x6km Relais – Oberhof",
+   "uid": "ibu-BT2627SWRLCP08SWRL",
+   "url": "https://www.biathlonworld.com/results/BT2627SWRLCP08SWRL"
+  },
+  "hash": "e22d0cba7ba562da9fe2b0a87c6fa9d51c20a841",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 0,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP08SWSP": {
@@ -3410,13 +3536,13 @@
    "sport": "biathlon",
    "start": "2027-03-05T13:10:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 7.5 km Sprint – Oberhof",
+   "title": "🎿 Femmes 7.5km Sprint – Oberhof",
    "uid": "ibu-BT2627SWRLCP08SWSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP08SWSP"
   },
-  "hash": "b211b435b1c18e73532d240174ae429b89749b94",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "8a82defe219bac9ed4b32c0565b6b30a5f8efc1f",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP09MXRL": {
@@ -3428,13 +3554,67 @@
    "sport": "biathlon",
    "start": "2027-03-13T16:10:00+00:00",
    "state": "pre",
-   "title": "🎿 4x6 Relais mixte – Oestersund",
+   "title": "🎿 Relais mixte 4x6km – Oestersund",
    "uid": "ibu-BT2627SWRLCP09MXRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP09MXRL"
   },
-  "hash": "9282a617909eac17668eaddb5172e353c11d9122",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "0e18bb45fa5974b319229695c1ab9f848ddb581b",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
+  "sport": "biathlon"
+ },
+ "ibu-BT2627SWRLCP09MXSR": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Coupe du monde IBU – Oestersund (Sweden)",
+   "duration_min": 60,
+   "location": "Swedish National Biathlon Arena",
+   "sport": "biathlon",
+   "start": "2027-03-13T13:30:00+00:00",
+   "state": "pre",
+   "title": "🎿 Relais simple mixte – Oestersund",
+   "uid": "ibu-BT2627SWRLCP09MXSR",
+   "url": "https://www.biathlonworld.com/results/BT2627SWRLCP09MXSR"
+  },
+  "hash": "a7ef089a358c3d5912b70d6c991e7a8f65a3d3a0",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 0,
+  "sport": "biathlon"
+ },
+ "ibu-BT2627SWRLCP09SMIN": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Coupe du monde IBU – Oestersund (Sweden)",
+   "duration_min": 60,
+   "location": "Swedish National Biathlon Arena",
+   "sport": "biathlon",
+   "start": "2027-03-12T15:10:00+00:00",
+   "state": "pre",
+   "title": "🎿 Hommes 20km Individuel – Oestersund",
+   "uid": "ibu-BT2627SWRLCP09SMIN",
+   "url": "https://www.biathlonworld.com/results/BT2627SWRLCP09SMIN"
+  },
+  "hash": "b06749103f8cf1bd88548bda8332cc57798eeb04",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 0,
+  "sport": "biathlon"
+ },
+ "ibu-BT2627SWRLCP09SMMS": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Coupe du monde IBU – Oestersund (Sweden)",
+   "duration_min": 60,
+   "location": "Swedish National Biathlon Arena",
+   "sport": "biathlon",
+   "start": "2027-03-14T16:10:00+00:00",
+   "state": "pre",
+   "title": "🎿 Hommes 15km Mass start – Oestersund",
+   "uid": "ibu-BT2627SWRLCP09SMMS",
+   "url": "https://www.biathlonworld.com/results/BT2627SWRLCP09SMMS"
+  },
+  "hash": "5c8eaa5004da7f0b05a1a4f0bcfae12f99a58ffa",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 0,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP09SWIN": {
@@ -3446,13 +3626,13 @@
    "sport": "biathlon",
    "start": "2027-03-11T15:10:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 15 km Individuel – Oestersund",
+   "title": "🎿 Femmes 15km Individuel – Oestersund",
    "uid": "ibu-BT2627SWRLCP09SWIN",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP09SWIN"
   },
-  "hash": "b6bfd6e7cefb34b991d24b00fd5dd039d6eac930",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "5a675155c37619f4f45e05ef2c84a06b3354b2bc",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP09SWMS": {
@@ -3464,13 +3644,13 @@
    "sport": "biathlon",
    "start": "2027-03-14T13:30:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 12.5 km Mass start – Oestersund",
+   "title": "🎿 Femmes 12.5km Mass start – Oestersund",
    "uid": "ibu-BT2627SWRLCP09SWMS",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP09SWMS"
   },
-  "hash": "bececa282b4b564e8b96afc60d5bb076d7730ad5",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "cc2a675cf1887f81aac3c80a63be7ca457339a9f",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP10SMMS": {
@@ -3482,13 +3662,13 @@
    "sport": "biathlon",
    "start": "2027-03-21T12:30:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 15 km Mass start – Oslo Holmenkollen",
+   "title": "🎿 Hommes 15km Mass start – Oslo Holmenkollen",
    "uid": "ibu-BT2627SWRLCP10SMMS",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP10SMMS"
   },
-  "hash": "24287df68dade6b68367890e490807538a6c1a25",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "e34972e92073afb621108e121d1e0639d4e6dde3",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP10SMPU": {
@@ -3500,13 +3680,13 @@
    "sport": "biathlon",
    "start": "2027-03-20T13:45:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 12.5 km Poursuite – Oslo Holmenkollen",
+   "title": "🎿 Hommes 12.5km Poursuite – Oslo Holmenkollen",
    "uid": "ibu-BT2627SWRLCP10SMPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP10SMPU"
   },
-  "hash": "2c8d534e574272d4632d48f0034ce549c0c22b98",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "813c81f06f3261936df1189c3889d5e929d8af8f",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP10SMSP": {
@@ -3518,13 +3698,13 @@
    "sport": "biathlon",
    "start": "2027-03-18T15:30:00+00:00",
    "state": "pre",
-   "title": "🎿 Hommes 10 km Sprint – Oslo Holmenkollen",
+   "title": "🎿 Hommes 10km Sprint – Oslo Holmenkollen",
    "uid": "ibu-BT2627SWRLCP10SMSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP10SMSP"
   },
-  "hash": "a66f7cd984ed043eedad6f13874b9314277bacac",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "6e37b0f92b8935f719ab2d9bd9ff28f2c5968b5e",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP10SWMS": {
@@ -3536,13 +3716,13 @@
    "sport": "biathlon",
    "start": "2027-03-21T15:00:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 12.5 km Mass start – Oslo Holmenkollen",
+   "title": "🎿 Femmes 12.5km Mass start – Oslo Holmenkollen",
    "uid": "ibu-BT2627SWRLCP10SWMS",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP10SWMS"
   },
-  "hash": "984fcd3f35c6e439a0c37d5d3371f6979321f907",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "d1dbc4954192883242256cc02e3e45fc47cb8041",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP10SWPU": {
@@ -3554,13 +3734,13 @@
    "sport": "biathlon",
    "start": "2027-03-20T16:00:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 10 km Poursuite – Oslo Holmenkollen",
+   "title": "🎿 Femmes 10km Poursuite – Oslo Holmenkollen",
    "uid": "ibu-BT2627SWRLCP10SWPU",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP10SWPU"
   },
-  "hash": "8b7230e86435c9d564972dc2e10a29ca2d75d292",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "f21c43fbe305c371250749df0ca5caa5dca104d0",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP10SWSP": {
@@ -3572,13 +3752,13 @@
    "sport": "biathlon",
    "start": "2027-03-19T15:30:00+00:00",
    "state": "pre",
-   "title": "🎿 Femmes 7.5 km Sprint – Oslo Holmenkollen",
+   "title": "🎿 Femmes 7.5km Sprint – Oslo Holmenkollen",
    "uid": "ibu-BT2627SWRLCP10SWSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP10SWSP"
   },
-  "hash": "0d307492c652e4923ed763fe92055d7e9a0e774b",
-  "modified": "2026-12-21T15:41:43.277266+00:00",
-  "seq": 1,
+  "hash": "774abbad71b5a4e316ef1f8f69bdbfab4834adf1",
+  "modified": "2026-12-21T23:05:01.844379+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "lq-callofduty-1796497200-paris_gentle-houston_empi": {
