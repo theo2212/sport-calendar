@@ -4301,6 +4301,42 @@
   "seq": 0,
   "sport": "hand"
  },
+ "tsdb-2519656": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 FIBA Basketball World Cup\nJournée 4",
+   "duration_min": 150,
+   "location": "",
+   "sport": "basket",
+   "start": "2026-11-30T19:30:00+00:00",
+   "state": "post",
+   "title": "🏀 France Basketball 130–126 Sweden Basketball ✅",
+   "uid": "tsdb-2519656",
+   "url": ""
+  },
+  "hash": "552a7a1eff0dad8c13cfd07171cec2a0a8e79f03",
+  "modified": "2026-12-21T23:09:39.991262+00:00",
+  "seq": 0,
+  "sport": "basket"
+ },
+ "tsdb-2519664": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 FIBA Basketball World Cup\nJournée 5",
+   "duration_min": 150,
+   "location": "",
+   "sport": "basket",
+   "start": "2027-02-25T17:00:00+00:00",
+   "state": "pre",
+   "title": "🏀 Slovenia Basketball – France Basketball",
+   "uid": "tsdb-2519664",
+   "url": ""
+  },
+  "hash": "ef9bffd4e2dd9bbafe6f4cdb22a72fb6275835e8",
+  "modified": "2026-12-21T23:09:39.991262+00:00",
+  "seq": 0,
+  "sport": "basket"
+ },
  "tsdb-2602948": {
   "event": {
    "all_day": false,
@@ -4354,5 +4390,23 @@
   "modified": "2026-11-29T21:49:05.930787+00:00",
   "seq": 2,
   "sport": "rugby"
+ },
+ "tsdb-2633274": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 FIVB Volleyball Mens Nations League\nJournée 0",
+   "duration_min": 120,
+   "location": "",
+   "sport": "volley",
+   "start": "2027-06-09T10:00:00+00:00",
+   "state": "pre",
+   "title": "🏐 France Volleyball – Belgium Volleyball",
+   "uid": "tsdb-2633274",
+   "url": ""
+  },
+  "hash": "3e1543673c2e575ae9079c044dd4d514af4d22fe",
+  "modified": "2026-12-21T23:09:39.991262+00:00",
+  "seq": 0,
+  "sport": "volley"
  }
 }

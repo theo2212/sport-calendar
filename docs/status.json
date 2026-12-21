@@ -18,10 +18,22 @@
    "Spurs": {
     "trouve": "San Antonio Spurs (id 24, nba)",
     "matchs": 67
+   },
+   "France": {
+    "erreur": "équipe introuvable chez ESPN",
+    "matchs": 0
+   }
+  },
+  "repli_thesportsdb": {
+   "equipes": {
+    "France": {
+     "trouve": "France Basketball (id 136725)",
+     "matchs": 0
+    }
    }
   },
   "ok": true,
-  "nb_evenements": 67
+  "nb_evenements": 69
  },
  "rugby": {
   "ligues": {
@@ -86,11 +98,21 @@
    },
    "France": {
     "trouve": "France Handball (id 140566)",
-    "matchs": 1
+    "matchs": 0
    }
   },
   "ok": true,
   "nb_evenements": 3
+ },
+ "volley": {
+  "equipes": {
+   "France": {
+    "trouve": "France Volleyball (id 141821)",
+    "matchs": 1
+   }
+  },
+  "ok": true,
+  "nb_evenements": 1
  },
  "flechettes": {
   "joueurs": {
@@ -159,9 +181,10 @@
   "total": 242,
   "par_sport": {
    "foot": 32,
-   "basket": 67,
+   "basket": 69,
    "rugby": 42,
    "hand": 3,
+   "volley": 1,
    "flechettes": 3,
    "esport": 25,
    "biathlon": 70
