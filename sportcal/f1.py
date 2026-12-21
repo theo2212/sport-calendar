@@ -46,6 +46,8 @@ def _fetch_openf1(start, end, log):
             if not (start <= st <= end):
                 continue
             name = se.get("country_name") or se.get("location") or "?"
+            if name in ("United States", "USA"):          # Miami, Austin, Las Vegas…
+                name = {"Austin": "États-Unis"}.get(se.get("location"), se.get("location") or name)
             name = FR.get(name, name)
             title = f"{EMOJI['f1']} GP {name}"
             desc = [f"🏆 Formule 1 {year}", se.get("circuit_short_name", "")]
