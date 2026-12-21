@@ -131,20 +131,20 @@
  "biathlon": {
   "saison": "2627",
   "etapes": [
-   "Kontiolahti : 6 courses (api)",
-   "Hochfilzen : 6 courses (api)",
-   "Le Grand Bornand : 6 courses (api)",
-   "Pokljuka : 4 courses (api)",
-   "Ruhpolding : 6 courses (api)",
-   "Antholz-Anterselva : 6 courses (api)",
-   "Nove Mesto na Morave : 6 courses (api)",
-   "Otepaa : 12 courses (api)",
-   "Oberhof : 6 courses (api)",
-   "Oestersund : 6 courses (api)",
-   "Oslo Holmenkollen : 6 courses (api)"
+   "Kontiolahti : 5 courses (startlist)",
+   "Hochfilzen : 2 courses (startlist)",
+   "Le Grand Bornand : 5 courses (startlist)",
+   "Pokljuka : 4 courses (page)",
+   "Ruhpolding : 6 courses (startlist)",
+   "Antholz-Anterselva : 6 courses (startlist)",
+   "Nove Mesto na Morave : 6 courses (startlist)",
+   "Otepaa : 12 courses (startlist)",
+   "Oberhof : 5 courses (startlist)",
+   "Oestersund : 3 courses (startlist)",
+   "Oslo Holmenkollen : 6 courses (startlist)"
   ],
   "ok": true,
-  "nb_evenements": 70
+  "nb_evenements": 60
  },
  "f1": {
   "avertissements": [
@@ -155,8 +155,8 @@
   "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-21T05:50:39.490259+00:00",
-  "total": 242,
+  "genere_le": "2026-12-21T15:41:43.277266+00:00",
+  "total": 232,
   "par_sport": {
    "foot": 32,
    "basket": 67,
@@ -164,7 +164,7 @@
    "hand": 3,
    "flechettes": 3,
    "esport": 25,
-   "biathlon": 70
+   "biathlon": 60
   },
   "sources_en_panne": []
  }
