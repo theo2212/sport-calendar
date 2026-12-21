@@ -2501,6 +2501,204 @@
   "seq": 0,
   "sport": "rugby"
  },
+ "f1-2026-1300": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Formule 1 2026\nLas Vegas\n\nPodium :\n🥇 Verstappen (Red Bull Racing)\n🥈 Norris (McLaren)\n🥉 Piastri (McLaren)",
+   "duration_min": 120,
+   "location": "Las Vegas, United States",
+   "sport": "f1",
+   "start": "2026-11-22T04:00:00+00:00",
+   "state": "post",
+   "title": "🏎️ GP États-Unis · 🏆 Verstappen (Red Bull Racing)",
+   "uid": "f1-2026-1300",
+   "url": ""
+  },
+  "hash": "88a6db95410de6f7c9fc29e1ad0c5da677c9bdf8",
+  "modified": "2026-12-21T23:33:19.731593+00:00",
+  "seq": 0,
+  "sport": "f1"
+ },
+ "f1-2026-1301": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Formule 1 2026\nLusail\n\nPodium :\n🥇 Antonelli (Mercedes)\n🥈 Russell (Mercedes)\n🥉 Piastri (McLaren)",
+   "duration_min": 120,
+   "location": "Lusail, Qatar",
+   "sport": "f1",
+   "start": "2026-11-29T16:00:00+00:00",
+   "state": "post",
+   "title": "🏎️ GP Qatar · 🏆 Antonelli (Mercedes)",
+   "uid": "f1-2026-1301",
+   "url": ""
+  },
+  "hash": "564bca9bb94eb3dd8db5c8297b692f0686d12841",
+  "modified": "2026-12-21T23:33:19.731593+00:00",
+  "seq": 0,
+  "sport": "f1"
+ },
+ "f1-2026-1302": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Formule 1 2026\nYas Marina Circuit\n\nPodium :\n🥇 Verstappen (Red Bull Racing)\n🥈 Piastri (McLaren)\n🥉 Antonelli (Mercedes)",
+   "duration_min": 120,
+   "location": "Yas Marina, United Arab Emirates",
+   "sport": "f1",
+   "start": "2026-12-06T13:00:00+00:00",
+   "state": "post",
+   "title": "🏎️ GP Abu Dhabi · 🏆 Verstappen (Red Bull Racing)",
+   "uid": "f1-2026-1302",
+   "url": ""
+  },
+  "hash": "e50260591b484e79c395e8fefa542a6741562b9e",
+  "modified": "2026-12-21T23:33:19.731593+00:00",
+  "seq": 0,
+  "sport": "f1"
+ },
+ "f1-2027-1310": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Formule 1 2027\nSakhir",
+   "duration_min": 120,
+   "location": "Bahrain, Bahrain",
+   "sport": "f1",
+   "start": "2027-03-14T15:00:00+00:00",
+   "state": "pre",
+   "title": "🏎️ GP Bahreïn",
+   "uid": "f1-2027-1310",
+   "url": ""
+  },
+  "hash": "5700381f1d7fd2264ff83aa08d0dae429d246728",
+  "modified": "2026-12-21T23:33:19.731593+00:00",
+  "seq": 0,
+  "sport": "f1"
+ },
+ "f1-2027-1311": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Formule 1 2027\nJeddah",
+   "duration_min": 120,
+   "location": "Jeddah, Saudi Arabia",
+   "sport": "f1",
+   "start": "2027-03-21T18:00:00+00:00",
+   "state": "pre",
+   "title": "🏎️ GP Arabie saoudite",
+   "uid": "f1-2027-1311",
+   "url": ""
+  },
+  "hash": "07cbfef9036d4707cc15964cfe323feef66fec07",
+  "modified": "2026-12-21T23:33:19.731593+00:00",
+  "seq": 0,
+  "sport": "f1"
+ },
+ "f1-2027-1312": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Formule 1 2027\nMelbourne",
+   "duration_min": 120,
+   "location": "Melbourne, Australia",
+   "sport": "f1",
+   "start": "2027-04-04T05:00:00+00:00",
+   "state": "pre",
+   "title": "🏎️ GP Australie",
+   "uid": "f1-2027-1312",
+   "url": ""
+  },
+  "hash": "783978e646fe0bef6b299c89fc4986a223642860",
+  "modified": "2026-12-21T23:33:19.731593+00:00",
+  "seq": 0,
+  "sport": "f1"
+ },
+ "f1-2027-1313": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Formule 1 2027\nSuzuka",
+   "duration_min": 120,
+   "location": "Suzuka, Japan",
+   "sport": "f1",
+   "start": "2027-04-11T06:00:00+00:00",
+   "state": "pre",
+   "title": "🏎️ GP Japon",
+   "uid": "f1-2027-1313",
+   "url": ""
+  },
+  "hash": "df4f4144dde9750bec65fc2ab64773dc1ac35bd0",
+  "modified": "2026-12-21T23:33:19.731593+00:00",
+  "seq": 0,
+  "sport": "f1"
+ },
+ "f1-2027-1314": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Formule 1 2027\nShanghai",
+   "duration_min": 120,
+   "location": "Shanghai, China",
+   "sport": "f1",
+   "start": "2027-04-18T07:00:00+00:00",
+   "state": "pre",
+   "title": "🏎️ GP Chine",
+   "uid": "f1-2027-1314",
+   "url": ""
+  },
+  "hash": "8deeed0455890400e8054fd9a10ac5793630aa04",
+  "modified": "2026-12-21T23:33:19.731593+00:00",
+  "seq": 0,
+  "sport": "f1"
+ },
+ "f1-2027-1315": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Formule 1 2027\nMiami",
+   "duration_min": 120,
+   "location": "Miami Gardens, United States",
+   "sport": "f1",
+   "start": "2027-05-02T20:00:00+00:00",
+   "state": "pre",
+   "title": "🏎️ GP États-Unis",
+   "uid": "f1-2027-1315",
+   "url": ""
+  },
+  "hash": "465bdce0b26c151e35b0b1795432a1a050c0f518",
+  "modified": "2026-12-21T23:33:19.731593+00:00",
+  "seq": 0,
+  "sport": "f1"
+ },
+ "f1-2027-1316": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Formule 1 2027\nMontreal",
+   "duration_min": 120,
+   "location": "Montréal, Canada",
+   "sport": "f1",
+   "start": "2027-05-23T19:00:00+00:00",
+   "state": "pre",
+   "title": "🏎️ GP Canada",
+   "uid": "f1-2027-1316",
+   "url": ""
+  },
+  "hash": "299fdc5de9fa2faf60529d10294c039fe810a706",
+  "modified": "2026-12-21T23:33:19.731593+00:00",
+  "seq": 0,
+  "sport": "f1"
+ },
+ "f1-2027-1317": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Formule 1 2027\nMonte Carlo",
+   "duration_min": 120,
+   "location": "Monte Carlo, Monaco",
+   "sport": "f1",
+   "start": "2027-06-06T13:00:00+00:00",
+   "state": "pre",
+   "title": "🏎️ GP Monaco",
+   "uid": "f1-2027-1317",
+   "url": ""
+  },
+  "hash": "889cd1dce5b4168f7d96ab6aab53858d02aee479",
+  "modified": "2026-12-21T23:33:19.731593+00:00",
+  "seq": 0,
+  "sport": "f1"
+ },
  "ibu-BT2627SWRLCH__MXRL": {
   "event": {
    "all_day": false,

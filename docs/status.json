@@ -184,12 +184,13 @@
    "https://api.jolpi.ca/ergast/f1/2026.json -> HTTP 403",
    "https://api.jolpi.ca/ergast/f1/2027.json -> HTTP 403"
   ],
+  "source": "openf1",
   "ok": true,
-  "nb_evenements": 0
+  "nb_evenements": 11
  },
  "_resume": {
-  "genere_le": "2026-12-21T23:21:20.931777+00:00",
-  "total": 247,
+  "genere_le": "2026-12-21T23:33:19.731593+00:00",
+  "total": 258,
   "par_sport": {
    "foot": 32,
    "basket": 70,
@@ -198,7 +199,8 @@
    "volley": 1,
    "flechettes": 3,
    "esport": 25,
-   "biathlon": 70
+   "biathlon": 70,
+   "f1": 11
   },
   "sources_en_panne": []
  }
