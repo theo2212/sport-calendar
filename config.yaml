@@ -19,6 +19,9 @@ foot:
 
 basket:
   - Spurs
+  - France            # équipe de France masculine
+  - nom: France
+    genre: F          # équipe de France féminine
 
 rugby:
   - nom: Toulouse
@@ -30,7 +33,12 @@ rugby:
 hand:
   - nom: Paris Saint-Germain
     id: 136776      # identifiant TheSportsDB (la recherche par nom est capricieuse)
-  - France
+  - France            # équipe de France masculine
+  - nom: France
+    genre: F          # équipe de France féminine
+
+volley:
+  - France            # équipe de France masculine
 
 flechettes:
   - Luke Littler
