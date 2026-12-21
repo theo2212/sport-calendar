@@ -4355,6 +4355,24 @@
   "seq": 0,
   "sport": "hand"
  },
+ "tsdb-2625716": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 EuroBasket Women\nJournée 4",
+   "duration_min": 150,
+   "location": "",
+   "sport": "basket",
+   "start": "2027-02-10T17:00:00+00:00",
+   "state": "pre",
+   "title": "🏀 Great Britain Basketball Women – France Basketball Women",
+   "uid": "tsdb-2625716",
+   "url": ""
+  },
+  "hash": "9f7440d087ce1003ce9cd8aedcf85a78940c5b08",
+  "modified": "2026-12-21T23:21:20.931777+00:00",
+  "seq": 0,
+  "sport": "basket"
+ },
  "tsdb-2626024": {
   "event": {
    "all_day": false,
@@ -4364,13 +4382,13 @@
    "sport": "hand",
    "start": "2026-12-10T19:45:00+00:00",
    "state": "post",
-   "title": "🤾 Paris Saint-Germain Handball 29–38 Veszprém KC ✅",
+   "title": "🤾 Paris Saint-Germain Handball 29–38 Veszprém KC ❌",
    "uid": "tsdb-2626024",
    "url": ""
   },
-  "hash": "5adc301a9f3d0762c524a7a41e989c4ad211e23d",
-  "modified": "2026-12-11T23:42:35.390979+00:00",
-  "seq": 1,
+  "hash": "19072b14aeedd84d5ca0cd954206f826d62766cd",
+  "modified": "2026-12-21T23:21:20.931777+00:00",
+  "seq": 2,
   "sport": "hand"
  },
  "tsdb-2631027": {
@@ -4408,5 +4426,23 @@
   "modified": "2026-12-21T23:09:39.991262+00:00",
   "seq": 0,
   "sport": "volley"
+ },
+ "tsdb-2654493": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 European Womens Handball Championship\nJournée 200",
+   "duration_min": 90,
+   "location": "Spodek",
+   "sport": "hand",
+   "start": "2026-12-20T17:00:00+00:00",
+   "state": "post",
+   "title": "🤾 France Handball Women 28–18 Germany Handball Women ✅",
+   "uid": "tsdb-2654493",
+   "url": ""
+  },
+  "hash": "0faa053a23dea254b5f4dcbf361152a3b0c3a48c",
+  "modified": "2026-12-21T23:21:20.931777+00:00",
+  "seq": 0,
+  "sport": "hand"
  }
 }

@@ -22,18 +22,25 @@
    "France": {
     "erreur": "équipe introuvable chez ESPN",
     "matchs": 0
+   },
+   "France (F)": {
+    "matchs": 0
    }
   },
   "repli_thesportsdb": {
    "equipes": {
     "France": {
      "trouve": "France Basketball (id 136725)",
-     "matchs": 0
+     "matchs": 2
+    },
+    "France (F)": {
+     "trouve": "France Basketball Women (id 141525)",
+     "matchs": 1
     }
    }
   },
   "ok": true,
-  "nb_evenements": 69
+  "nb_evenements": 70
  },
  "rugby": {
   "ligues": {
@@ -98,11 +105,15 @@
    },
    "France": {
     "trouve": "France Handball (id 140566)",
-    "matchs": 0
+    "matchs": 1
+   },
+   "France (F)": {
+    "trouve": "France Handball Women (id 141746)",
+    "matchs": 1
    }
   },
   "ok": true,
-  "nb_evenements": 3
+  "nb_evenements": 4
  },
  "volley": {
   "equipes": {
@@ -177,13 +188,13 @@
   "nb_evenements": 0
  },
  "_resume": {
-  "genere_le": "2026-12-21T23:05:01.844379+00:00",
-  "total": 242,
+  "genere_le": "2026-12-21T23:21:20.931777+00:00",
+  "total": 247,
   "par_sport": {
    "foot": 32,
-   "basket": 69,
+   "basket": 70,
    "rugby": 42,
-   "hand": 3,
+   "hand": 4,
    "volley": 1,
    "flechettes": 3,
    "esport": 25,
