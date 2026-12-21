@@ -26,14 +26,21 @@ def _get(path):
 def _resolve(spec, sport_name):
     if spec.get("id"):
         return {"idTeam": spec["id"], "strTeam": spec["nom"]}, None
+    female = str(spec.get("genre", "M")).upper() == "F"
     queries = [spec["nom"], f"{spec['nom']} {sport_name}"]
+    if female:
+        queries = [f"{spec['nom']} Women", f"{spec['nom']} Women {sport_name}", f"{spec['nom']} Women's {sport_name}"] + queries
     for q in queries:
         teams = (_get(f"/searchteams.php?t={quote(q)}") or {}).get("teams") or []
         teams = [t for t in teams if t.get("strSport") == sport_name]
-        want = "Female" if str(spec.get("genre", "M")).upper() == "F" else "Male"
-        g = [t for t in teams if (t.get("strGender") or want) == want]
-        if g or teams:
-            return (g or teams)[0], None
+        if female:
+            teams = [t for t in teams if t.get("strGender") == "Female" or "women" in norm(t.get("strTeam", ""))]
+        else:
+            teams = [t for t in teams if t.get("strGender") != "Female" and "women" not in norm(t.get("strTeam", ""))]
+        if teams:
+            return teams[0], None
+    if female:
+        return None, None
     # Joueur individuel (fléchettes, tennis…) : on suit son « équipe » et on filtre sur son nom
     players = (_get(f"/searchplayers.php?p={quote(spec['nom'])}") or {}).get("player") or []
     players = [p for p in players if p.get("strSport") == sport_name]
@@ -48,7 +55,8 @@ def fetch(sport: str, teams: list[dict], start: datetime, end: datetime, log: di
     found: dict[str, Event] = {}
     log["equipes"] = {}
     for spec in teams:
-        info = log["equipes"].setdefault(spec["nom"], {})
+        key = spec["nom"] + (" (F)" if str(spec.get("genre", "M")).upper() == "F" else "")
+        info = log["equipes"].setdefault(key, {})
         try:
             team, player = _resolve(spec, sport_name)
         except Exception as exc:
@@ -97,7 +105,7 @@ def _build(sport, ev, team, start_w, end_w):
         state, title = "postponed", f"{emoji} [Reporté] {h} – {a}"
     elif hs not in (None, "") and as_ not in (None, "") and (status in FINISHED or start < datetime.now(timezone.utc)):
         state = "post"
-        we_home = norm(team.get("strTeam", "")) == norm(h)
+        we_home = str(ev.get("idHomeTeam")) == str(team["idTeam"]) if ev.get("idHomeTeam") else norm(team.get("strTeam", "")) == norm(h)
         mark = result_mark(hs if we_home else as_, as_ if we_home else hs) if h and a else ""
         title = f"{emoji} {h} {hs}–{as_} {a} {mark}".strip()
     else:

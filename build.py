@@ -58,7 +58,8 @@ def collect(cfg: dict, start, end, status: dict) -> dict[str, list[Event] | None
                 elif sport in espn.SPORT_PATH:
                     evs = espn.fetch(sport, teams, start, end, log)
                     # Équipe sans aucun match chez ESPN → on tente TheSportsDB
-                    missing = [t for t in teams if log.get("par_equipe", {}).get(t["nom"], {}).get("matchs", 0) == 0]
+                    missing = [t for t in teams if log.get("par_equipe", {}).get(
+                        t["nom"] + (" (F)" if str(t.get("genre", "M")).upper() == "F" else ""), {}).get("matchs", 0) == 0]
                     if missing:
                         log["repli_thesportsdb"] = {}
                         evs += thesportsdb.fetch(sport, missing, start, end, log["repli_thesportsdb"])

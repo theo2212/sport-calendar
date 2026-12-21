@@ -60,7 +60,10 @@ def _fetch_schedule(sport, teams, start, end, log):
     cache: dict = {}
     log["par_equipe"] = {}
     for spec in teams:
-        info = log["par_equipe"].setdefault(spec["nom"], {})
+        info = log["par_equipe"].setdefault(spec["nom"] + (" (F)" if str(spec.get("genre", "M")).upper() == "F" else ""), {})
+        if str(spec.get("genre", "M")).upper() == "F" and not spec.get("espn_id"):
+            info["matchs"] = 0           # équipes féminines : pas chez ESPN → repli
+            continue
         if spec.get("espn_id"):
             team, lg = {"id": spec["espn_id"], "displayName": spec["nom"]}, spec.get("ligue", "all")
         else:
