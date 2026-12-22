@@ -1601,24 +1601,6 @@
   "seq": 1,
   "sport": "foot"
  },
- "espn-foot-401876400": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 French Ligue 1\nStatut : Full Time",
-   "duration_min": 120,
-   "location": "Stade Vélodrome, Marseille",
-   "sport": "foot",
-   "start": "2026-11-22T19:45:00+00:00",
-   "state": "post",
-   "title": "⚽ Marseille 2–3 Le Mans ❌",
-   "uid": "espn-foot-401876400",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401876400/le-mans-marseille"
-  },
-  "hash": "cc27c445cc61309ff2951801adbbf37527ce09ec",
-  "modified": "2026-11-23T02:53:19.283864+00:00",
-  "seq": 2,
-  "sport": "foot"
- },
  "espn-foot-401915429": {
   "event": {
    "all_day": false,
