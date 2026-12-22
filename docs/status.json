@@ -17,7 +17,7 @@
   "par_equipe": {
    "Spurs": {
     "trouve": "San Antonio Spurs (id 24, nba)",
-    "matchs": 67
+    "matchs": 66
    },
    "France": {
     "erreur": "équipe introuvable chez ESPN",
@@ -40,7 +40,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 70
+  "nb_evenements": 69
  },
  "rugby": {
   "ligues": {
@@ -67,7 +67,7 @@
    "289234": {
     "requetes": 92,
     "erreurs": 0,
-    "matchs_vus": 2
+    "matchs_vus": 1
    },
    "164205": {
     "requetes": 91,
@@ -186,21 +186,21 @@
   ],
   "source": "openf1",
   "ok": true,
-  "nb_evenements": 11
+  "nb_evenements": 10
  },
  "_resume": {
-  "genere_le": "2026-12-21T23:33:19.731593+00:00",
-  "total": 258,
+  "genere_le": "2026-12-22T06:49:57.566212+00:00",
+  "total": 256,
   "par_sport": {
    "foot": 32,
-   "basket": 70,
+   "basket": 69,
    "rugby": 42,
    "hand": 4,
    "volley": 1,
    "flechettes": 3,
    "esport": 25,
    "biathlon": 70,
-   "f1": 11
+   "f1": 10
   },
   "sources_en_panne": []
  }
