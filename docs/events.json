@@ -1748,19 +1748,19 @@
  "espn-foot-401947472": {
   "event": {
    "all_day": false,
-   "description": "🏆 Coupe de France\n⏰ Horaire à confirmer",
+   "description": "🏆 Coupe de France",
    "duration_min": 120,
-   "location": "",
+   "location": "Stade Robert Sayer, Thaon-les-Vosges",
    "sport": "foot",
-   "start": "2027-01-09T20:00:00+00:00",
+   "start": "2027-01-10T20:10:00+00:00",
    "state": "pre",
    "title": "⚽ Thaon – Marseille",
    "uid": "espn-foot-401947472",
    "url": "https://www.espn.com/soccer/match/_/gameId/401947472/marseille-es-thaon"
   },
-  "hash": "6f0e9521c37f0c406f91d13ac7b12cbbebb4167e",
-  "modified": "2026-12-20T23:40:14.896740+00:00",
-  "seq": 0,
+  "hash": "7bcafa79facf4d4f652c4095a0d42c8fd5f2269a",
+  "modified": "2026-12-22T15:56:44.384105+00:00",
+  "seq": 1,
   "sport": "foot"
  },
  "espn-rugby-604260": {
@@ -2660,6 +2660,24 @@
   },
   "hash": "889cd1dce5b4168f7d96ab6aab53858d02aee479",
   "modified": "2026-12-21T23:33:19.731593+00:00",
+  "seq": 0,
+  "sport": "f1"
+ },
+ "f1-2027-1318": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 Formule 1 2027\nAlgarve International Circuit",
+   "duration_min": 120,
+   "location": "Portimão, Portugal",
+   "sport": "f1",
+   "start": "2027-06-20T14:00:00+00:00",
+   "state": "pre",
+   "title": "🏎️ GP Portugal",
+   "uid": "f1-2027-1318",
+   "url": ""
+  },
+  "hash": "ea4949c0b052fabb7b8a7a9278679489b20e5679",
+  "modified": "2026-12-22T15:56:44.384105+00:00",
   "seq": 0,
   "sport": "f1"
  },
