@@ -45,32 +45,32 @@
  "rugby": {
   "ligues": {
    "270559": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
     "matchs_vus": 120
    },
    "271937": {
-    "requetes": 94,
+    "requetes": 93,
     "erreurs": 0,
     "matchs_vus": 36
    },
    "272073": {
-    "requetes": 94,
+    "requetes": 93,
     "erreurs": 0,
     "matchs_vus": 27
    },
    "180659": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
     "matchs_vus": 0
    },
    "289234": {
-    "requetes": 92,
+    "requetes": 91,
     "erreurs": 0,
     "matchs_vus": 1
    },
    "164205": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
     "matchs_vus": 0
    }
@@ -189,7 +189,7 @@
   "nb_evenements": 11
  },
  "_resume": {
-  "genere_le": "2026-12-22T21:32:11.145183+00:00",
+  "genere_le": "2026-12-23T02:32:15.627393+00:00",
   "total": 256,
   "par_sport": {
    "foot": 31,
