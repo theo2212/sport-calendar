@@ -17,7 +17,7 @@
   "par_equipe": {
    "Spurs": {
     "trouve": "San Antonio Spurs (id 24, nba)",
-    "matchs": 66
+    "matchs": 65
    },
    "France": {
     "erreur": "équipe introuvable chez ESPN",
@@ -40,7 +40,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 69
+  "nb_evenements": 68
  },
  "rugby": {
   "ligues": {
@@ -189,11 +189,11 @@
   "nb_evenements": 11
  },
  "_resume": {
-  "genere_le": "2026-12-23T19:05:24.576582+00:00",
-  "total": 256,
+  "genere_le": "2026-12-24T08:57:46.419546+00:00",
+  "total": 255,
   "par_sport": {
    "foot": 31,
-   "basket": 69,
+   "basket": 68,
    "rugby": 42,
    "hand": 4,
    "volley": 1,
