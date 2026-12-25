@@ -65,9 +65,9 @@
     "matchs_vus": 0
    },
    "289234": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
-    "matchs_vus": 1
+    "matchs_vus": 0
    },
    "164205": {
     "requetes": 90,
@@ -189,7 +189,7 @@
   "nb_evenements": 11
  },
  "_resume": {
-  "genere_le": "2026-12-24T23:02:25.853202+00:00",
+  "genere_le": "2026-12-25T06:21:21.915186+00:00",
   "total": 255,
   "par_sport": {
    "foot": 31,
