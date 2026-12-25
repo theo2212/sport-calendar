@@ -2,19 +2,19 @@
  "espn-basket-401909097": {
   "event": {
    "all_day": false,
-   "description": "🏆 Regular Season",
+   "description": "🏆 Regular Season\nStatut : Final",
    "duration_min": 150,
    "location": "Madison Square Garden, New York",
    "sport": "basket",
    "start": "2026-12-25T17:00:00+00:00",
-   "state": "pre",
-   "title": "🏀 Knicks – Spurs",
+   "state": "post",
+   "title": "🏀 Knicks 91–93 Spurs ✅",
    "uid": "espn-basket-401909097",
    "url": "https://www.espn.com/nba/game/_/gameId/401909097/spurs-knicks"
   },
-  "hash": "540b58a0e28d17845c1caeacaf55081ca6220bb8",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "69f40523ac091c68a6e410e32bc7795589dae455",
+  "modified": "2026-12-25T21:21:48.569169+00:00",
+  "seq": 1,
   "sport": "basket"
  },
  "espn-basket-401909325": {
