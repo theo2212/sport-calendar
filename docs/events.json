@@ -17,24 +17,6 @@
   "seq": 1,
   "sport": "basket"
  },
- "espn-basket-401909325": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Regular Season\nStatut : Final",
-   "duration_min": 150,
-   "location": "Moda Center, Portland",
-   "sport": "basket",
-   "start": "2026-11-26T03:00:00+00:00",
-   "state": "post",
-   "title": "🏀 Trail Blazers 116–111 Spurs ❌",
-   "uid": "espn-basket-401909325",
-   "url": "https://www.espn.com/nba/game/_/gameId/401909325/spurs-trail-blazers"
-  },
-  "hash": "1b4d3c131f1fa1a5acf0ce3dc471952be1ca32eb",
-  "modified": "2026-11-26T13:59:12.177918+00:00",
-  "seq": 2,
-  "sport": "basket"
- },
  "espn-basket-401909333": {
   "event": {
    "all_day": false,
