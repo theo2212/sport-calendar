@@ -3,7 +3,7 @@
   "par_equipe": {
    "Marseille": {
     "trouve": "Marseille (id 176, fra.1)",
-    "matchs": 29
+    "matchs": 28
    },
    "France": {
     "trouve": "France (id 478, uefa.nations)",
@@ -11,7 +11,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 31
+  "nb_evenements": 30
  },
  "basket": {
   "par_equipe": {
@@ -177,7 +177,7 @@
    "Oslo Holmenkollen : 6 courses (api)"
   ],
   "ok": true,
-  "nb_evenements": 70
+  "nb_evenements": 69
  },
  "f1": {
   "avertissements": [
@@ -189,17 +189,17 @@
   "nb_evenements": 11
  },
  "_resume": {
-  "genere_le": "2026-12-26T11:03:08.476663+00:00",
-  "total": 254,
+  "genere_le": "2026-12-26T21:59:12.343456+00:00",
+  "total": 252,
   "par_sport": {
-   "foot": 31,
+   "foot": 30,
    "basket": 67,
    "rugby": 42,
    "hand": 4,
    "volley": 1,
    "flechettes": 3,
    "esport": 25,
-   "biathlon": 70,
+   "biathlon": 69,
    "f1": 11
   },
   "sources_en_panne": []
