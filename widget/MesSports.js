@@ -16,13 +16,18 @@ const MAX = { small: 3, medium: 4, large: 9, extraLarge: 9 }[size] || 9;
 // ── Récupération (avec cache hors-ligne) ─────────────────────
 const fm = FileManager.local();
 const cache = fm.joinPath(fm.cacheDirectory(), `messports-${sport || "all"}.ics`);
-let ics;
-try {
-  ics = await new Request(URL_ICS).loadString();
-  fm.writeString(cache, ics);
-} catch (e) {
-  ics = fm.fileExists(cache) ? fm.readString(cache) : "";
+let ics = "", fromCache = false;
+for (let attempt = 0; attempt < 2 && !ics; attempt++) {
+  try {
+    const req = new Request(URL_ICS + "?t=" + Date.now());   // évite un cache réseau périmé
+    req.timeoutInterval = 20;
+    const txt = await req.loadString();
+    // On ne garde la réponse que si c'est un vrai calendrier avec des matchs
+    if (txt && txt.includes("BEGIN:VCALENDAR") && txt.includes("BEGIN:VEVENT")) ics = txt;
+  } catch (e) {}
 }
+if (ics) fm.writeString(cache, ics);
+else if (fm.fileExists(cache)) { ics = fm.readString(cache); fromCache = true; }
 
 // ── Lecture du .ics ──────────────────────────────────────────
 function parse(text) {
@@ -82,13 +87,13 @@ h.font = Font.boldSystemFont(size === "small" ? 13 : 15);
 h.textColor = Color.white();
 head.addSpacer();
 if (size !== "small") {
-  const u = head.addText(`maj ${fmtTime.string(now)}`);
+  const u = head.addText(`${fromCache ? "hors ligne" : "maj"} ${fmtTime.string(now)}`);
   u.font = Font.systemFont(10); u.textColor = new Color("#9FB3C8");
 }
 w.addSpacer(8);
 
 if (!items.length) {
-  const t = w.addText("Aucun match à venir 💤");
+  const t = w.addText(all.length ? "Aucun match à venir 💤" : "Pas de réseau, réessai bientôt 📶");
   t.font = Font.systemFont(13); t.textColor = new Color("#C9D6E3");
 }
 
@@ -119,7 +124,7 @@ for (const e of items) {
   w.addSpacer(size === "large" ? 5 : 3);
 }
 w.addSpacer();
-w.refreshAfterDate = new Date(Date.now() + 30 * 60e3);
+w.refreshAfterDate = new Date(Date.now() + (all.length ? 30 : 5) * 60e3);
 
 Script.setWidget(w);
 if (!config.runsInWidget) await w.presentLarge();
