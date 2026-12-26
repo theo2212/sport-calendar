@@ -6,9 +6,11 @@
 //  ex. « foot », « rugby », « biathlon »… (vide = tout)
 // ─────────────────────────────────────────────────────────────
 
-const BASE = "https://raw.githubusercontent.com/theo2212/sport-calendar/main/docs/";
+// Hébergement principal (Render), GitHub en secours
+const BASES = ["https://sport-calendar-theo.onrender.com/",
+               "https://raw.githubusercontent.com/theo2212/sport-calendar/main/docs/"];
 const sport = (args.widgetParameter || "").trim().toLowerCase();
-const URL_ICS = BASE + (sport ? `sport-${sport}.ics` : "calendar.ics");
+const FILE = sport ? `sport-${sport}.ics` : "calendar.ics";
 
 const size = config.widgetFamily || "large";
 const MAX = { small: 3, medium: 4, large: 9, extraLarge: 9 }[size] || 9;
@@ -17,9 +19,10 @@ const MAX = { small: 3, medium: 4, large: 9, extraLarge: 9 }[size] || 9;
 const fm = FileManager.local();
 const cache = fm.joinPath(fm.cacheDirectory(), `messports-${sport || "all"}.ics`);
 let ics = "", fromCache = false;
-for (let attempt = 0; attempt < 2 && !ics; attempt++) {
+for (const base of BASES) {
+  if (ics) break;
   try {
-    const req = new Request(URL_ICS + "?t=" + Date.now());   // évite un cache réseau périmé
+    const req = new Request(base + FILE + "?t=" + Date.now());   // évite un cache réseau périmé
     req.timeoutInterval = 20;
     const txt = await req.loadString();
     // On ne garde la réponse que si c'est un vrai calendrier avec des matchs
