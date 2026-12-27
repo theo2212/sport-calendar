@@ -1910,19 +1910,19 @@
  "espn-rugby-604447": {
   "event": {
    "all_day": false,
-   "description": "🏆 Top 14",
+   "description": "🏆 Top 14\nStatut : FT",
    "duration_min": 120,
    "location": "Stade Pierre Fabre, Castres",
    "sport": "rugby",
    "start": "2026-12-27T15:00:00+00:00",
-   "state": "pre",
-   "title": "🏉 Castres Olympique – Bordeaux Begles",
+   "state": "post",
+   "title": "🏉 Castres Olympique 17–45 Bordeaux Begles ✅",
    "uid": "espn-rugby-604447",
    "url": "https://www.espn.com/rugby/match/_/gameId/604447/league/270559"
   },
-  "hash": "ba530422ccc828b283adf9acfb15bdf2c584c661",
-  "modified": "2026-12-01T06:59:11.317243+00:00",
-  "seq": 1,
+  "hash": "4eea0af543c6758001cb7c9e11c201a00a1cb27d",
+  "modified": "2026-12-27T16:59:34.296871+00:00",
+  "seq": 2,
   "sport": "rugby"
  },
  "espn-rugby-604451": {
@@ -2877,24 +2877,6 @@
   "hash": "c3e35a1d5414a511322d78e2ea4ed314b9016f65",
   "modified": "2026-12-21T23:05:01.844379+00:00",
   "seq": 4,
-  "sport": "biathlon"
- },
- "ibu-BT2627SWRLCP01SWIN": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)\n\nPodium :\n🥇 🇸🇪 OEBERG E.\n🥈 🇫🇮 LEINAMO S.\n🥉 🇫🇷 SIMON J.\n\n🇫🇷 Français :\n3e – SIMON J.\n4e – MICHELON O.\n11e – JEANMONNOT L.",
-   "duration_min": 60,
-   "location": "Biathlon Stadium Kontiolahti",
-   "sport": "biathlon",
-   "start": "2026-11-27T15:15:00+00:00",
-   "state": "post",
-   "title": "🎿 Femmes 15km Individuel – Kontiolahti · 🥇 🇸🇪 OEBERG E.",
-   "uid": "ibu-BT2627SWRLCP01SWIN",
-   "url": "https://www.biathlonworld.com/results/BT2627SWRLCP01SWIN"
-  },
-  "hash": "dfc284f9980b868c1f3324fc1de5457f67cdaca6",
-  "modified": "2026-12-21T23:05:01.844379+00:00",
-  "seq": 3,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP01SWSP": {
