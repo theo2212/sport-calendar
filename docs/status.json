@@ -80,7 +80,7 @@
     "matchs": 20
    },
    "Bordeaux": {
-    "matchs": 20
+    "matchs": 19
    },
    "France": {
     "matchs": 0
@@ -95,7 +95,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 42
+  "nb_evenements": 41
  },
  "hand": {
   "equipes": {
@@ -177,7 +177,7 @@
    "Oslo Holmenkollen : 6 courses (api)"
   ],
   "ok": true,
-  "nb_evenements": 68
+  "nb_evenements": 66
  },
  "f1": {
   "avertissements": [
@@ -189,17 +189,17 @@
   "nb_evenements": 11
  },
  "_resume": {
-  "genere_le": "2026-12-28T06:52:17.749924+00:00",
-  "total": 251,
+  "genere_le": "2026-12-28T19:11:41.505322+00:00",
+  "total": 248,
   "par_sport": {
    "foot": 30,
    "basket": 66,
-   "rugby": 42,
+   "rugby": 41,
    "hand": 4,
    "volley": 1,
    "flechettes": 4,
    "esport": 25,
-   "biathlon": 68,
+   "biathlon": 66,
    "f1": 11
   },
   "sources_en_panne": []
