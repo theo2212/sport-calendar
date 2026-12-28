@@ -17,7 +17,7 @@
   "par_equipe": {
    "Spurs": {
     "trouve": "San Antonio Spurs (id 24, nba)",
-    "matchs": 64
+    "matchs": 63
    },
    "France": {
     "erreur": "équipe introuvable chez ESPN",
@@ -40,7 +40,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 67
+  "nb_evenements": 66
  },
  "rugby": {
   "ligues": {
@@ -129,11 +129,11 @@
   "joueurs": {
    "Luke Littler": {
     "trouve": "Luke Littler (id 40676)",
-    "matchs": 3
+    "matchs": 4
    }
   },
   "ok": true,
-  "nb_evenements": 3
+  "nb_evenements": 4
  },
  "esport": {
   "jeux": {
@@ -189,15 +189,15 @@
   "nb_evenements": 11
  },
  "_resume": {
-  "genere_le": "2026-12-27T22:25:16.021494+00:00",
+  "genere_le": "2026-12-28T06:52:17.749924+00:00",
   "total": 251,
   "par_sport": {
    "foot": 30,
-   "basket": 67,
+   "basket": 66,
    "rugby": 42,
    "hand": 4,
    "volley": 1,
-   "flechettes": 3,
+   "flechettes": 4,
    "esport": 25,
    "biathlon": 68,
    "f1": 11

@@ -17,24 +17,6 @@
   "seq": 1,
   "sport": "basket"
  },
- "espn-basket-401909333": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Regular Season\nStatut : Final",
-   "duration_min": 150,
-   "location": "Frost Bank Center, San Antonio",
-   "sport": "basket",
-   "start": "2026-11-28T02:30:00+00:00",
-   "state": "post",
-   "title": "🏀 Spurs 99–96 Lakers ✅",
-   "uid": "espn-basket-401909333",
-   "url": "https://www.espn.com/nba/game/_/gameId/401909333/lakers-spurs"
-  },
-  "hash": "e244ebce7cc08b2aad76ca15d9ce86cd3e7b1d4a",
-  "modified": "2026-11-28T13:11:31.907014+00:00",
-  "seq": 2,
-  "sport": "basket"
- },
  "espn-basket-401909451": {
   "event": {
    "all_day": false,
@@ -272,19 +254,19 @@
  "espn-basket-401910202": {
   "event": {
    "all_day": false,
-   "description": "🏆 Regular Season",
+   "description": "🏆 Regular Season\nStatut : Final",
    "duration_min": 150,
    "location": "Frost Bank Center, San Antonio",
    "sport": "basket",
    "start": "2026-12-28T00:00:00+00:00",
-   "state": "pre",
-   "title": "🏀 Spurs – Hawks",
+   "state": "post",
+   "title": "🏀 Spurs 132–96 Hawks ✅",
    "uid": "espn-basket-401910202",
    "url": "https://www.espn.com/nba/game/_/gameId/401910202/hawks-spurs"
   },
-  "hash": "332c45757f5380537b20916a2a34311b7cec50de",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "02e656f5c8365d572cf736113b41f7102e760bd8",
+  "modified": "2026-12-28T06:52:17.749924+00:00",
+  "seq": 1,
   "sport": "basket"
  },
  "espn-basket-401910215": {
@@ -4326,15 +4308,33 @@
    "duration_min": 150,
    "location": "Alexandra Palace, London",
    "sport": "flechettes",
-   "start": "2026-12-27T22:20:00+00:00",
-   "state": "pre",
-   "title": "🎯 L. Littler – S. Williams",
+   "start": "2026-12-27T22:17:48+00:00",
+   "state": "post",
+   "title": "🎯 L. Littler 4–2 S. Williams ✅",
    "uid": "pdc-518608",
    "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship"
   },
-  "hash": "4310f6a8f45698f0340a88231251083f43da68f4",
-  "modified": "2026-12-27T22:25:16.021494+00:00",
-  "seq": 2,
+  "hash": "7a2b9de9c5506cb6eb9ca6e6073e10692aa4fed9",
+  "modified": "2026-12-28T06:52:17.749924+00:00",
+  "seq": 3,
+  "sport": "flechettes"
+ },
+ "pdc-518624": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 2026/27 World Championship",
+   "duration_min": 150,
+   "location": "Alexandra Palace, London",
+   "sport": "flechettes",
+   "start": "2026-12-29T22:15:00+00:00",
+   "state": "pre",
+   "title": "🎯 L. Littler – C. Dekker",
+   "uid": "pdc-518624",
+   "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship"
+  },
+  "hash": "1a94cf8de6cbd2a8a64da35a8dbfb3b5a32d19bb",
+  "modified": "2026-12-28T06:52:17.749924+00:00",
+  "seq": 0,
   "sport": "flechettes"
  },
  "tsdb-2465532": {
