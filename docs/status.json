@@ -47,7 +47,7 @@
    "270559": {
     "requetes": 91,
     "erreurs": 0,
-    "matchs_vus": 120
+    "matchs_vus": 114
    },
    "271937": {
     "requetes": 94,
@@ -77,7 +77,7 @@
   },
   "par_equipe": {
    "Toulouse": {
-    "matchs": 20
+    "matchs": 19
    },
    "Bordeaux": {
     "matchs": 19
@@ -95,7 +95,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 41
+  "nb_evenements": 40
  },
  "hand": {
   "equipes": {
@@ -189,12 +189,12 @@
   "nb_evenements": 11
  },
  "_resume": {
-  "genere_le": "2026-12-28T19:11:41.505322+00:00",
-  "total": 248,
+  "genere_le": "2026-12-29T03:01:58.529797+00:00",
+  "total": 247,
   "par_sport": {
    "foot": 30,
    "basket": 66,
-   "rugby": 41,
+   "rugby": 40,
    "hand": 4,
    "volley": 1,
    "flechettes": 4,
