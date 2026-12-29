@@ -2771,42 +2771,6 @@
   "seq": 2,
   "sport": "biathlon"
  },
- "ibu-BT2627SWRLCP01SMSP": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)\n\nPodium :\n🥇 🇫🇷 PERROT E.\n🥈 🇺🇸 WRIGHT C.\n🥉 🇸🇪 SAMUELSSON S.\n\n🇫🇷 Français :\n1e – PERROT E.\n7e – PATUREL G.\n16e – LOMBARDOT O.",
-   "duration_min": 60,
-   "location": "Biathlon Stadium Kontiolahti",
-   "sport": "biathlon",
-   "start": "2026-11-29T12:00:00+00:00",
-   "state": "post",
-   "title": "🎿 Hommes 10km Sprint – Kontiolahti · 🥇 🇫🇷 PERROT E.",
-   "uid": "ibu-BT2627SWRLCP01SMSP",
-   "url": "https://www.biathlonworld.com/results/BT2627SWRLCP01SMSP"
-  },
-  "hash": "c3e35a1d5414a511322d78e2ea4ed314b9016f65",
-  "modified": "2026-12-21T23:05:01.844379+00:00",
-  "seq": 4,
-  "sport": "biathlon"
- },
- "ibu-BT2627SWRLCP01SWSP": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Coupe du monde IBU – Kontiolahti (Finland)\n\nPodium :\n🥇 🇸🇪 OEBERG E.\n🥈 🇫🇷 BRAISAZ-BOUCHET\n🥉 🇵🇱 ZUK K.\n\n🇫🇷 Français :\n2e – BRAISAZ-BOUCHET\n4e – MICHELON O.\n8e – GUIGONNAT G.",
-   "duration_min": 60,
-   "location": "Biathlon Stadium Kontiolahti",
-   "sport": "biathlon",
-   "start": "2026-11-29T15:15:00+00:00",
-   "state": "post",
-   "title": "🎿 Femmes 7.5km Sprint – Kontiolahti · 🥇 🇸🇪 OEBERG E.",
-   "uid": "ibu-BT2627SWRLCP01SWSP",
-   "url": "https://www.biathlonworld.com/results/BT2627SWRLCP01SWSP"
-  },
-  "hash": "fd9d58508dc2318ad25032928760c2c4f0e902b4",
-  "modified": "2026-12-21T23:05:01.844379+00:00",
-  "seq": 3,
-  "sport": "biathlon"
- },
  "ibu-BT2627SWRLCP02SMPU": {
   "event": {
    "all_day": false,

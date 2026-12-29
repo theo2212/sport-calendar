@@ -164,7 +164,6 @@
  "biathlon": {
   "saison": "2627",
   "etapes": [
-   "Kontiolahti : 6 courses (api)",
    "Hochfilzen : 6 courses (api)",
    "Le Grand Bornand : 6 courses (api)",
    "Pokljuka : 4 courses (api)",
@@ -177,7 +176,7 @@
    "Oslo Holmenkollen : 6 courses (api)"
   ],
   "ok": true,
-  "nb_evenements": 66
+  "nb_evenements": 64
  },
  "f1": {
   "avertissements": [
@@ -189,8 +188,8 @@
   "nb_evenements": 11
  },
  "_resume": {
-  "genere_le": "2026-12-29T03:01:58.529797+00:00",
-  "total": 247,
+  "genere_le": "2026-12-29T12:44:08.825066+00:00",
+  "total": 245,
   "par_sport": {
    "foot": 30,
    "basket": 66,
@@ -199,7 +198,7 @@
    "volley": 1,
    "flechettes": 4,
    "esport": 25,
-   "biathlon": 66,
+   "biathlon": 64,
    "f1": 11
   },
   "sources_en_panne": []
