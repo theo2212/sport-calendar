@@ -3,7 +3,7 @@
   "par_equipe": {
    "Marseille": {
     "trouve": "Marseille (id 176, fra.1)",
-    "matchs": 28
+    "matchs": 27
    },
    "France": {
     "trouve": "France (id 478, uefa.nations)",
@@ -11,13 +11,13 @@
    }
   },
   "ok": true,
-  "nb_evenements": 30
+  "nb_evenements": 29
  },
  "basket": {
   "par_equipe": {
    "Spurs": {
     "trouve": "San Antonio Spurs (id 24, nba)",
-    "matchs": 63
+    "matchs": 62
    },
    "France": {
     "erreur": "équipe introuvable chez ESPN",
@@ -40,7 +40,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 66
+  "nb_evenements": 65
  },
  "rugby": {
   "ligues": {
@@ -90,12 +90,12 @@
    "equipes": {
     "France": {
      "trouve": "France Rugby (id 137128)",
-     "matchs": 2
+     "matchs": 1
     }
    }
   },
   "ok": true,
-  "nb_evenements": 40
+  "nb_evenements": 39
  },
  "hand": {
   "equipes": {
@@ -185,21 +185,21 @@
   ],
   "source": "openf1",
   "ok": true,
-  "nb_evenements": 11
+  "nb_evenements": 10
  },
  "_resume": {
-  "genere_le": "2026-12-29T12:44:08.825066+00:00",
-  "total": 245,
+  "genere_le": "2026-12-29T21:17:21.029953+00:00",
+  "total": 241,
   "par_sport": {
-   "foot": 30,
-   "basket": 66,
-   "rugby": 40,
+   "foot": 29,
+   "basket": 65,
+   "rugby": 39,
    "hand": 4,
    "volley": 1,
    "flechettes": 4,
    "esport": 25,
    "biathlon": 64,
-   "f1": 11
+   "f1": 10
   },
   "sources_en_panne": []
  }

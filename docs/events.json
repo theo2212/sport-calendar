@@ -71,24 +71,6 @@
   "seq": 0,
   "sport": "basket"
  },
- "espn-basket-401910052": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Regular Season\nStatut : Final",
-   "duration_min": 150,
-   "location": "Frost Bank Center, San Antonio",
-   "sport": "basket",
-   "start": "2026-11-29T21:00:00+00:00",
-   "state": "post",
-   "title": "🏀 Spurs 126–105 Celtics ✅",
-   "uid": "espn-basket-401910052",
-   "url": "https://www.espn.com/nba/game/_/gameId/401910052/celtics-spurs"
-  },
-  "hash": "39940b35621527a9b3798ea7ddeb54c0c0ced355",
-  "modified": "2026-11-30T03:30:01.055896+00:00",
-  "seq": 2,
-  "sport": "basket"
- },
  "espn-basket-401910066": {
   "event": {
    "all_day": false,
@@ -1529,24 +1511,6 @@
   "seq": 1,
   "sport": "foot"
  },
- "espn-foot-401876393": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 French Ligue 1\nStatut : Full Time",
-   "duration_min": 120,
-   "location": "Stade de l'Abbé-Deschamps, Auxerre",
-   "sport": "foot",
-   "start": "2026-11-29T14:00:00+00:00",
-   "state": "post",
-   "title": "⚽ Auxerre 0–2 Marseille ✅",
-   "uid": "espn-foot-401876393",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401876393/marseille-aj-auxerre"
-  },
-  "hash": "80500e8e7daba3a9205f554e1cfad037e15b8d69",
-  "modified": "2026-11-29T21:49:05.930787+00:00",
-  "seq": 1,
-  "sport": "foot"
- },
  "espn-foot-401915429": {
   "event": {
    "all_day": false,
@@ -2356,24 +2320,6 @@
   "modified": "2026-12-18T22:08:06.103803+00:00",
   "seq": 0,
   "sport": "rugby"
- },
- "f1-2026-1301": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Formule 1 2026\nLusail\n\nPodium :\n🥇 Antonelli (Mercedes)\n🥈 Russell (Mercedes)\n🥉 Piastri (McLaren)",
-   "duration_min": 120,
-   "location": "Lusail, Qatar",
-   "sport": "f1",
-   "start": "2026-11-29T16:00:00+00:00",
-   "state": "post",
-   "title": "🏎️ GP Qatar · 🏆 Antonelli (Mercedes)",
-   "uid": "f1-2026-1301",
-   "url": ""
-  },
-  "hash": "564bca9bb94eb3dd8db5c8297b692f0686d12841",
-  "modified": "2026-12-21T23:33:19.731593+00:00",
-  "seq": 0,
-  "sport": "f1"
  },
  "f1-2026-1302": {
   "event": {
@@ -4309,14 +4255,14 @@
    "location": "Stade Pierre-de-Coubertin Paris",
    "sport": "hand",
    "start": "2026-12-23T19:00:00+00:00",
-   "state": "pre",
-   "title": "🤾 Paris Saint-Germain Handball – USAM Nîmes Gard",
+   "state": "post",
+   "title": "🤾 Paris Saint-Germain Handball 37–33 USAM Nîmes Gard ✅",
    "uid": "tsdb-2602948",
    "url": ""
   },
-  "hash": "2484fa5fca3dfb6c73bae11c5c1d236d90e136c4",
-  "modified": "2026-12-14T14:24:54.425079+00:00",
-  "seq": 0,
+  "hash": "6593caaad222193f957e68d47151393e4779e216",
+  "modified": "2026-12-29T21:17:21.029953+00:00",
+  "seq": 1,
   "sport": "hand"
  },
  "tsdb-2602955": {
@@ -4354,24 +4300,6 @@
   "modified": "2026-12-21T23:21:20.931777+00:00",
   "seq": 0,
   "sport": "basket"
- },
- "tsdb-2631027": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Nations Championship\nJournée 200",
-   "duration_min": 120,
-   "location": "Twickenham Stadium",
-   "sport": "rugby",
-   "start": "2026-11-29T16:40:00+00:00",
-   "state": "post",
-   "title": "🏉 France Rugby 40–34 South Africa Rugby ✅",
-   "uid": "tsdb-2631027",
-   "url": ""
-  },
-  "hash": "548bb8ab7f2fb45991b2803bfee08bb68cfe1ac2",
-  "modified": "2026-11-29T21:49:05.930787+00:00",
-  "seq": 2,
-  "sport": "rugby"
  },
  "tsdb-2633274": {
   "event": {
