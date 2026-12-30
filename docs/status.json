@@ -45,32 +45,32 @@
  "rugby": {
   "ligues": {
    "270559": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
-    "matchs_vus": 114
+    "matchs_vus": 113
    },
    "271937": {
-    "requetes": 94,
+    "requetes": 93,
     "erreurs": 0,
     "matchs_vus": 36
    },
    "272073": {
-    "requetes": 94,
+    "requetes": 93,
     "erreurs": 0,
     "matchs_vus": 27
    },
    "180659": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
     "matchs_vus": 0
    },
    "289234": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
     "matchs_vus": 0
    },
    "164205": {
-    "requetes": 91,
+    "requetes": 90,
     "erreurs": 0,
     "matchs_vus": 0
    }
@@ -129,11 +129,11 @@
   "joueurs": {
    "Luke Littler": {
     "trouve": "Luke Littler (id 40676)",
-    "matchs": 4
+    "matchs": 5
    }
   },
   "ok": true,
-  "nb_evenements": 4
+  "nb_evenements": 5
  },
  "esport": {
   "jeux": {
@@ -188,15 +188,15 @@
   "nb_evenements": 10
  },
  "_resume": {
-  "genere_le": "2026-12-29T21:17:21.029953+00:00",
-  "total": 241,
+  "genere_le": "2026-12-30T02:45:54.720548+00:00",
+  "total": 242,
   "par_sport": {
    "foot": 29,
    "basket": 65,
    "rugby": 39,
    "hand": 4,
    "volley": 1,
-   "flechettes": 4,
+   "flechettes": 5,
    "esport": 25,
    "biathlon": 64,
    "f1": 10

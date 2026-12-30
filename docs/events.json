@@ -262,11 +262,11 @@
    "state": "pre",
    "title": "🏀 Grizzlies – Spurs",
    "uid": "espn-basket-401910215",
-   "url": "https://www.espn.com/nba/game/_/gameId/401910215/spurs-grizzlies"
+   "url": "https://www.espn.com/nba/game?gameId=401910215"
   },
-  "hash": "06795a39a64f90e5c1ca05bcd9f121b64730b7b1",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "5ca1c5cdca8e081a21c3f701ff332750dd7b33b3",
+  "modified": "2026-12-30T02:45:54.720548+00:00",
+  "seq": 1,
   "sport": "basket"
  },
  "espn-basket-401910226": {
@@ -4164,14 +4164,32 @@
    "duration_min": 150,
    "location": "Alexandra Palace, London",
    "sport": "flechettes",
-   "start": "2026-12-29T22:15:00+00:00",
-   "state": "pre",
-   "title": "🎯 L. Littler – C. Dekker",
+   "start": "2026-12-29T22:04:41+00:00",
+   "state": "post",
+   "title": "🎯 L. Littler 4–1 C. Dekker ✅",
    "uid": "pdc-518624",
    "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship"
   },
-  "hash": "1a94cf8de6cbd2a8a64da35a8dbfb3b5a32d19bb",
-  "modified": "2026-12-28T06:52:17.749924+00:00",
+  "hash": "135d1ab36df3a17e8c92fe1ac6e420d4add1dc91",
+  "modified": "2026-12-30T02:45:54.720548+00:00",
+  "seq": 1,
+  "sport": "flechettes"
+ },
+ "pdc-518632": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 2026/27 World Championship",
+   "duration_min": 150,
+   "location": "Alexandra Palace, London",
+   "sport": "flechettes",
+   "start": "2027-01-01T12:30:00+00:00",
+   "state": "pre",
+   "title": "🎯 L. Littler – R. Cross",
+   "uid": "pdc-518632",
+   "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship"
+  },
+  "hash": "40360d9f6a89e10bf6697bf462404ae692f581c6",
+  "modified": "2026-12-30T02:45:54.720548+00:00",
   "seq": 0,
   "sport": "flechettes"
  },
