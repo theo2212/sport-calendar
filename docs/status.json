@@ -17,7 +17,7 @@
   "par_equipe": {
    "Spurs": {
     "trouve": "San Antonio Spurs (id 24, nba)",
-    "matchs": 62
+    "matchs": 61
    },
    "France": {
     "erreur": "équipe introuvable chez ESPN",
@@ -31,7 +31,7 @@
    "equipes": {
     "France": {
      "trouve": "France Basketball (id 136725)",
-     "matchs": 2
+     "matchs": 1
     },
     "France (F)": {
      "trouve": "France Basketball Women (id 141525)",
@@ -40,7 +40,7 @@
    }
   },
   "ok": true,
-  "nb_evenements": 65
+  "nb_evenements": 63
  },
  "rugby": {
   "ligues": {
@@ -153,7 +153,7 @@
     "matchs_suivis": 5
    },
    "counterstrike": {
-    "cartes_Liquipedia:Matches": 51,
+    "cartes_Liquipedia:Matches": 50,
     "cartes_Vitality": 0,
     "matchs_suivis": 0
    }
@@ -188,11 +188,11 @@
   "nb_evenements": 10
  },
  "_resume": {
-  "genere_le": "2026-12-30T02:45:54.720548+00:00",
-  "total": 242,
+  "genere_le": "2026-12-31T01:06:57.685461+00:00",
+  "total": 240,
   "par_sport": {
    "foot": 29,
-   "basket": 65,
+   "basket": 63,
    "rugby": 39,
    "hand": 4,
    "volley": 1,
