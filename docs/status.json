@@ -179,17 +179,15 @@
   "nb_evenements": 64
  },
  "f1": {
-  "avertissements": [
-   "https://api.jolpi.ca/ergast/f1/2026.json -> HTTP 403",
-   "https://api.jolpi.ca/ergast/f1/2027.json -> HTTP 403"
-  ],
-  "source": "openf1",
+  "2026": 23,
+  "2027": 0,
+  "source": "jolpica",
   "ok": true,
-  "nb_evenements": 10
+  "nb_evenements": 1
  },
  "_resume": {
-  "genere_le": "2026-12-31T01:06:57.685461+00:00",
-  "total": 240,
+  "genere_le": "2026-12-31T09:33:05.681121+00:00",
+  "total": 231,
   "par_sport": {
    "foot": 29,
    "basket": 63,
@@ -199,7 +197,7 @@
    "flechettes": 5,
    "esport": 25,
    "biathlon": 64,
-   "f1": 10
+   "f1": 1
   },
   "sources_en_panne": []
  }
