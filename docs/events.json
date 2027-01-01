@@ -254,19 +254,19 @@
  "espn-basket-401910226": {
   "event": {
    "all_day": false,
-   "description": "🏆 Regular Season",
+   "description": "🏆 Regular Season\nStatut : Final",
    "duration_min": 150,
    "location": "Spectrum Center, Charlotte",
    "sport": "basket",
    "start": "2026-12-31T18:00:00+00:00",
-   "state": "pre",
-   "title": "🏀 Hornets – Spurs",
+   "state": "post",
+   "title": "🏀 Hornets 93–115 Spurs ✅",
    "uid": "espn-basket-401910226",
    "url": "https://www.espn.com/nba/game/_/gameId/401910226/spurs-hornets"
   },
-  "hash": "74589f67a86a6d17bf1566a15ea741319f05d912",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "9814bb6b6bd4d6a635ffd22d09887925ff70f3c7",
+  "modified": "2027-01-01T07:09:15.911966+00:00",
+  "seq": 1,
   "sport": "basket"
  },
  "espn-basket-401910235": {
@@ -2760,15 +2760,15 @@
    "duration_min": 60,
    "location": "Sports Centre Triglav Pokljuka",
    "sport": "biathlon",
-   "start": "2027-01-03T10:35:00+00:00",
+   "start": "2027-01-02T10:25:00+00:00",
    "state": "pre",
    "title": "🎿 Hommes 4x7.5km Relais – Pokljuka",
    "uid": "ibu-BT2627SWRLCP04SMRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP04SMRL"
   },
-  "hash": "22be9a3035d4b0bb98905a53a8e8fc74219d530b",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "420fcbc3831644b13be56cba85eca132a83bae0a",
+  "modified": "2027-01-01T07:09:15.911966+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP04SMSP": {
@@ -2778,15 +2778,15 @@
    "duration_min": 60,
    "location": "Sports Centre Triglav Pokljuka",
    "sport": "biathlon",
-   "start": "2027-01-02T10:25:00+00:00",
+   "start": "2027-01-03T10:35:00+00:00",
    "state": "pre",
    "title": "🎿 Hommes 10km Sprint – Pokljuka",
    "uid": "ibu-BT2627SWRLCP04SMSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP04SMSP"
   },
-  "hash": "0a1f1719725d63ec3be5abf83c0e235bfc589593",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "475f4b2dd3d493ec3d62f9e09e53b6b4ecc9f50b",
+  "modified": "2027-01-01T07:09:15.911966+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP04SWRL": {
@@ -2796,15 +2796,15 @@
    "duration_min": 60,
    "location": "Sports Centre Triglav Pokljuka",
    "sport": "biathlon",
-   "start": "2027-01-03T13:15:00+00:00",
+   "start": "2027-01-02T13:10:00+00:00",
    "state": "pre",
    "title": "🎿 Femmes 4x6km Relais – Pokljuka",
    "uid": "ibu-BT2627SWRLCP04SWRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP04SWRL"
   },
-  "hash": "99991eb64a459a7a6f37066f8dc5fb9a09ad236e",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "5efa48688b1b8670e69bec84253394b5fec35063",
+  "modified": "2027-01-01T07:09:15.911966+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP04SWSP": {
@@ -2814,15 +2814,15 @@
    "duration_min": 60,
    "location": "Sports Centre Triglav Pokljuka",
    "sport": "biathlon",
-   "start": "2027-01-02T13:10:00+00:00",
+   "start": "2027-01-03T13:15:00+00:00",
    "state": "pre",
    "title": "🎿 Femmes 7.5km Sprint – Pokljuka",
    "uid": "ibu-BT2627SWRLCP04SWSP",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP04SWSP"
   },
-  "hash": "dc75062401c442ad4260a71a39c1a2bd5b52c259",
-  "modified": "2026-11-22T04:17:44.898899+00:00",
-  "seq": 0,
+  "hash": "1e40553508363822d6c71adf68acd2405d7ade2d",
+  "modified": "2027-01-01T07:09:15.911966+00:00",
+  "seq": 1,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP05SMPU": {
