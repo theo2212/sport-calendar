@@ -2760,15 +2760,15 @@
    "duration_min": 60,
    "location": "Sports Centre Triglav Pokljuka",
    "sport": "biathlon",
-   "start": "2027-01-02T10:25:00+00:00",
+   "start": "2027-01-02T10:30:00+00:00",
    "state": "pre",
    "title": "🎿 Hommes 4x7.5km Relais – Pokljuka",
    "uid": "ibu-BT2627SWRLCP04SMRL",
    "url": "https://www.biathlonworld.com/results/BT2627SWRLCP04SMRL"
   },
-  "hash": "420fcbc3831644b13be56cba85eca132a83bae0a",
-  "modified": "2027-01-01T07:09:15.911966+00:00",
-  "seq": 1,
+  "hash": "d0534e6114fb52c41919d26908bf3a4e5cfa1db0",
+  "modified": "2027-01-01T16:46:41.067833+00:00",
+  "seq": 2,
   "sport": "biathlon"
  },
  "ibu-BT2627SWRLCP04SMSP": {
