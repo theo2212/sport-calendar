@@ -71,24 +71,6 @@
   "seq": 0,
   "sport": "basket"
  },
- "espn-basket-401910088": {
-  "event": {
-   "all_day": false,
-   "description": "🏆 Regular Season\nStatut : Final",
-   "duration_min": 150,
-   "location": "Frost Bank Center, San Antonio",
-   "sport": "basket",
-   "start": "2026-12-03T01:00:00+00:00",
-   "state": "post",
-   "title": "🏀 Spurs 120–109 Raptors ✅",
-   "uid": "espn-basket-401910088",
-   "url": "https://www.espn.com/nba/game/_/gameId/401910088/raptors-spurs"
-  },
-  "hash": "6a84afa8bddc55ae9ab99484891e3d0433e85ffe",
-  "modified": "2026-12-03T07:43:02.522105+00:00",
-  "seq": 2,
-  "sport": "basket"
- },
  "espn-basket-401910102": {
   "event": {
    "all_day": false,
@@ -272,19 +254,19 @@
  "espn-basket-401910235": {
   "event": {
    "all_day": false,
-   "description": "🏆 Regular Season",
+   "description": "🏆 Regular Season\nStatut : Final",
    "duration_min": 150,
    "location": "Capital One Arena, Washington",
    "sport": "basket",
    "start": "2027-01-01T22:00:00+00:00",
-   "state": "pre",
-   "title": "🏀 Wizards – Spurs",
+   "state": "post",
+   "title": "🏀 Wizards 101–120 Spurs ✅",
    "uid": "espn-basket-401910235",
-   "url": "https://www.espn.com/nba/game?gameId=401910235"
+   "url": "https://www.espn.com/nba/game/_/gameId/401910235/spurs-wizards"
   },
-  "hash": "f5389cc1a32c840a3b46c98b688c7a24ba78346d",
-  "modified": "2027-01-01T23:49:29.370770+00:00",
-  "seq": 1,
+  "hash": "e3b248b5e320e4f8e3bcabd498ef2b4d289b8ecf",
+  "modified": "2027-01-02T06:40:25.983516+00:00",
+  "seq": 2,
   "sport": "basket"
  },
  "espn-basket-401910257": {
