@@ -280,11 +280,11 @@
    "state": "pre",
    "title": "🏀 Wizards – Spurs",
    "uid": "espn-basket-401910235",
-   "url": "https://www.espn.com/nba/game/_/gameId/401910235/spurs-wizards"
+   "url": "https://www.espn.com/nba/game?gameId=401910235"
   },
-  "hash": "ecd639af0521c993bc32aa5720878ed9b8766749",
-  "modified": "2026-11-22T03:04:40.876568+00:00",
-  "seq": 0,
+  "hash": "f5389cc1a32c840a3b46c98b688c7a24ba78346d",
+  "modified": "2027-01-01T23:49:29.370770+00:00",
+  "seq": 1,
   "sport": "basket"
  },
  "espn-basket-401910257": {
@@ -4002,15 +4002,33 @@
    "duration_min": 150,
    "location": "Alexandra Palace, London",
    "sport": "flechettes",
-   "start": "2027-01-01T21:00:00+00:00",
-   "state": "pre",
-   "title": "🎯 L. Littler – R. Cross",
+   "start": "2027-01-01T20:53:01+00:00",
+   "state": "post",
+   "title": "🎯 L. Littler 5–3 R. Cross ✅",
    "uid": "pdc-518632",
    "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship"
   },
-  "hash": "859738377645065db0f5f373f6f12e8082adb350",
-  "modified": "2026-12-31T01:06:57.685461+00:00",
-  "seq": 1,
+  "hash": "9665d21356b2fa517450fa2acb23b3e9cd449bad",
+  "modified": "2027-01-01T23:49:29.370770+00:00",
+  "seq": 2,
+  "sport": "flechettes"
+ },
+ "pdc-518636": {
+  "event": {
+   "all_day": false,
+   "description": "🏆 2026/27 World Championship",
+   "duration_min": 150,
+   "location": "Alexandra Palace, London",
+   "sport": "flechettes",
+   "start": "2027-01-02T21:45:00+00:00",
+   "state": "pre",
+   "title": "🎯 L. Littler – L. Humphries",
+   "uid": "pdc-518636",
+   "url": "https://www.pdc.tv/tournaments/paddy-power-world-darts-championship"
+  },
+  "hash": "a49ac305cce06f5a87e7ce01686099d8105588e8",
+  "modified": "2027-01-01T23:49:29.370770+00:00",
+  "seq": 0,
   "sport": "flechettes"
  },
  "tsdb-2465532": {

@@ -129,11 +129,11 @@
   "joueurs": {
    "Luke Littler": {
     "trouve": "Luke Littler (id 40676)",
-    "matchs": 5
+    "matchs": 6
    }
   },
   "ok": true,
-  "nb_evenements": 5
+  "nb_evenements": 6
  },
  "esport": {
   "jeux": {
@@ -186,15 +186,15 @@
   "nb_evenements": 1
  },
  "_resume": {
-  "genere_le": "2027-01-01T16:46:41.067833+00:00",
-  "total": 231,
+  "genere_le": "2027-01-01T23:49:29.370770+00:00",
+  "total": 232,
   "par_sport": {
    "foot": 29,
    "basket": 63,
    "rugby": 39,
    "hand": 4,
    "volley": 1,
-   "flechettes": 5,
+   "flechettes": 6,
    "esport": 25,
    "biathlon": 64,
    "f1": 1
